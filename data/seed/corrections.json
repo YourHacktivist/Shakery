@@ -1,6 +1,6 @@
 {
   "_comment": "Corrections du référentiel d'ingrédients (D-062), appliquées par scripts/seed/build.ts et, au démarrage, aux bases déjà installées. merge : une marque rejoint la catégorie de produit qui la contient, son nom devient un autre nom de recherche. update : nom, catégorie, autres noms et fiche descriptive d'un ingrédient. add : ingrédients nouveaux. categories : nouveaux noms de catégories. revision : à augmenter quand les classiques livrés changent, pour que les bases installées reprennent ceux qui n'ont jamais été modifiés. Sources des fiches : règlement (UE) 2019/787, cahiers des charges des AOC (BNIC, BNIA, IDAC, AOC Martinique), règlement américain sur l'étiquetage des spiritueux (27 CFR 5), Scotch Whisky Regulations 2009, normes mexicaines NOM-006 et NOM-070, référentiel officiel « Cocktails de référence » 2025.",
-  "revision": 1,
+  "revision": 2,
   "categories": {
     "cat.spirits.calvados": "Eaux-de-vie de pomme et de poire"
   },

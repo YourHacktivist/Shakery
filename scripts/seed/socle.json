@@ -381,7 +381,8 @@
         "Rafraîchir la coupe avec de la glace.",
         "Frapper les ingrédients au shaker avec de la glace.",
         "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie.",
-        "Déposer un demi-fruit de la passion sur le cocktail."
+        "Garnir d'un demi-fruit de la passion.",
+        "Accompagner de champagne servi dans un verre shot."
       ]
     },
     {
@@ -425,10 +426,11 @@
       ],
       "s": [
         "Remplir le verre Rocks de glace.",
-        "Dissoudre le sucre dans le jus de citron dans la petite timbale, puis ajouter le blanc d'œuf et le spiritueux.",
-        "Frapper une première fois sans glace pour émulsionner.",
-        "Ajouter de la glace et frapper de nouveau.",
-        "Égoutter le verre et le compléter de glace, passer le cocktail sur la glace et garnir d'une cerise à l'eau-de-vie."
+        "Verser les ingrédients dans la petite timbale du shaker.",
+        "Égoutter le verre et le compléter de glace.",
+        "Frapper une première fois sans glace (dry shake).",
+        "Remplir la grande timbale de glace, frapper de nouveau, puis passer dans le verre rempli de glace.",
+        "Garnir d'une cerise à l'eau-de-vie."
       ],
       "notes": "Sans émulsifiant, il se sert dans un verre à martini."
     },
@@ -497,9 +499,9 @@
       ],
       "s": [
         "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
-        "Verser le jus de tomate, le jus de citron et la vodka, puis mélanger.",
         "Assaisonner de sel de céleri, de quelques gouttes de Tabasco et d'un trait de sauce Worcestershire.",
-        "Garnir d'une demi-tranche de citron et d'une branche de céleri, ajouter un agitateur."
+        "Verser le jus de tomate, le jus de citron et la vodka, puis mélanger.",
+        "Garnir d'une demi-tranche de citron et d'une branche de céleri (facultative), ajouter un agitateur."
       ],
       "notes": "Variantes : Bull Shot au consommé de bœuf, Bloody Maria à la tequila, Red Snapper au gin, Virgin Mary sans vodka."
     },
@@ -617,8 +619,9 @@
         [100, "ml", "Ginger ale"]
       ],
       "s": [
-        "Placer un long zeste de citron dans le verre Highball, le remplir de glace, l'égoutter et compléter de glace.",
-        "Verser les ingrédients et mélanger."
+        "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+        "Verser les ingrédients et mélanger.",
+        "Garnir d'un long zeste de citron exprimé."
       ]
     },
     {
@@ -787,8 +790,8 @@
       "s": [
         "Remplir le verre Highball de glace pilée, l'égoutter et compléter de glace pilée.",
         "Verser les ingrédients.",
-        "Mélanger au swizzle stick, ou à la cuillère de bar, en le faisant tourner entre les mains jusqu'à givrer le verre.",
-        "Exprimer un zeste d'orange, garnir d'une tête de menthe et ajouter une paille."
+        "Mélanger au swizzle stick, ou à la cuillère de bar.",
+        "Garnir d'un zeste d'orange exprimé et d'une tête de menthe fraîche."
       ],
       "notes": "Toutes les eaux-de-vie vieillies peuvent remplacer le rhum."
     },
