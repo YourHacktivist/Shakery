@@ -100,7 +100,7 @@ describe('recipe build of the extra classics', () => {
     ingredients,
   })
 
-  it('turns a recipe into a classic seed with brand notes, garnish and no link', () => {
+  it('turns a recipe into a classic seed with no brand, a garnish and no link', () => {
     const result = buildExtraClassics(
       [
         raw('Boulevardier', [
@@ -134,7 +134,7 @@ describe('recipe build of the extra classics', () => {
         unit: 'ml',
         is_optional: false,
         is_garnish: false,
-        note: 'Buffalo Trace',
+        note: null,
       },
       {
         ingredient: 'ing.campari',

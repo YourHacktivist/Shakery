@@ -123,6 +123,8 @@ export const bar = {
     flavorsHint: 'Séparé par des virgules (agrume, herbacé, fumé…).',
     aliases: 'Alias',
     aliasesHint: 'Autres noms, séparés par des virgules.',
+    description: 'Fiche produit',
+    descriptionHint: 'Catégorie, mentions d’âge, règles de l’appellation, marques de référence.',
     staple: 'Ingrédient de base, toujours disponible (eau, glace, sucre)',
     save: 'Enregistrer',
     cancel: 'Annuler',

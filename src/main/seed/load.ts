@@ -21,6 +21,7 @@ import {
   type RecipeRow,
 } from '../db/repositories/recipes'
 import { indexEntity, indexValues, INSERT_INDEX_ROW } from '../db/repositories/search-index'
+import { applySeedCorrections, rewriteUntouchedClassics, type SeedCorrections } from './corrections'
 import {
   categories,
   glasses,
@@ -30,6 +31,8 @@ import {
   recipeHistory,
   recipeLines,
   recipes,
+  DRINK_LENGTHS,
+  SERVING_MOMENTS,
 } from '../db/schema'
 
 const seedKey = z.string().regex(/^[a-z][a-z0-9_.-]{1,80}$/)
@@ -81,6 +84,8 @@ export const ingredientSeedSchema = z
     density_g_per_ml: z.number().gt(0).max(5).nullable(),
     allergens: z.array(z.enum(ALLERGEN_CODES)).max(14),
     flavor_tags: z.array(z.string().min(1).max(40)).max(30).default([]),
+    /** Descriptive sheet: category, age statements, reference brands (D-062). */
+    description: z.string().min(1).max(4000).nullable().default(null),
     is_staple: z.boolean(),
     source: z.enum(['seed', 'wikidata']),
     external_ref: z
@@ -125,6 +130,10 @@ export const recipeSeedSchema = z
     ingredient_key: seedKey.nullable(),
     category: seedKey.nullable(),
     lines: z.array(recipeLineSeedSchema).min(1).max(60),
+    /** Profile, length and moment of the cocktails of the official reference list (D-062). */
+    profile: z.string().min(1).max(200).nullable().default(null),
+    drink_length: z.enum(DRINK_LENGTHS).nullable().default(null),
+    serving_moment: z.enum(SERVING_MOMENTS).nullable().default(null),
     needs_review: z.literal(false).optional(),
   })
   .strict()
@@ -136,6 +145,8 @@ export type SeedData = {
   readonly ingredients: ReadonlyArray<z.input<typeof ingredientSeedSchema>>
   /** Preparations first: a cocktail may use one of them. */
   readonly recipes: ReadonlyArray<z.input<typeof recipeSeedSchema>>
+  /** Corrections of what an earlier version wrote (D-062). */
+  readonly corrections?: SeedCorrections
 }
 
 export type SeedReport = {
@@ -362,6 +373,8 @@ export function loadSeedData(db: Db, ids: Ids, data: SeedData): SeedReport {
       report.ice += 1
     }
 
+    if (data.corrections) applySeedCorrections(db.$client, ids, data.corrections)
+
     // Ingredients: a seed_key already present (even deleted) is never written again, and an
     // ingredient the user already has under the same name in the same category is left alone.
     const ingredientKeys = new Set(
@@ -410,6 +423,7 @@ export function loadSeedData(db: Db, ids: Ids, data: SeedData): SeedReport {
           densityGPerMl: item.density_g_per_ml,
           allergens: item.allergens,
           flavorTags: item.flavor_tags,
+          description: item.description,
           isStaple: item.is_staple,
           source: item.source,
           externalRef: item.external_ref,
@@ -428,12 +442,22 @@ export function loadSeedData(db: Db, ids: Ids, data: SeedData): SeedReport {
           })
           .run()
       }
-      indexEntity(db.$client, 'ingredient', id, { title: item.name, aliases: item.aliases }, { fresh: true })
+      indexEntity(
+        db.$client,
+        'ingredient',
+        id,
+        { title: item.name, aliases: item.aliases, body: [item.description] },
+        { fresh: true },
+      )
       report.ingredients += 1
     }
     return report
   })
-  report.recipes = db.transaction(() => loadSeedRecipes(db, ids, checked.recipes))
+  const corrections = data.corrections
+  report.recipes = db.transaction(() => {
+    if (corrections) rewriteUntouchedClassics(db.$client, corrections.revision, ids.now())
+    return loadSeedRecipes(db, ids, checked.recipes)
+  })
   return report
 }
 
@@ -757,9 +781,9 @@ function bulkCocktailWriter(db: Db, ids: Ids) {
         version: 1,
         source: seed.source,
         seedKey: seed.seed_key,
-        drinkLength: null,
-        servingMoment: null,
-        profile: null,
+        drinkLength: seed.drink_length,
+        servingMoment: seed.serving_moment,
+        profile: seed.profile,
         garnishCostHtCents: null,
       }
       const lineRows = lines.map((line, index): typeof recipeLines.$inferSelect => ({

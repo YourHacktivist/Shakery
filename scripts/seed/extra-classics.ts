@@ -6,6 +6,7 @@
  * French reference it stands for, the brand kept as a note and the unit to use without quantity.
  */
 import { normalizeName } from '../../src/core/normalize'
+import { guideOf, withoutSourceName } from './corrections'
 import type { RecipeLineSeed, RecipeSeed, SeedUnit } from './recipes'
 
 /** Address of the export, outside the repository; only a new fetch needs it. */
@@ -298,10 +299,14 @@ export function buildExtraClassics(
   const problems: string[] = []
   const names = new Set(reserved)
   const keys = new Set<string>()
+  const guide = guideOf(raw.map((cocktail) => cocktail.name))
 
   for (const cocktail of raw) {
     const slug = slugOf(cocktail.url)
-    const name = (map.names?.[cocktail.name] ?? cocktail.name).normalize('NFC').trim()
+    const name = withoutSourceName(
+      (map.names?.[cocktail.name] ?? cocktail.name).normalize('NFC').trim(),
+      guide,
+    )
     const normalized = normalizeName(name)
     if (names.has(normalized)) {
       skipped.push(name)
@@ -349,8 +354,8 @@ export function buildExtraClassics(
         problems.push(`${slug}: « ${parsed.label} » gives the unknown ingredient ${entry.i}`)
         continue
       }
+      // The brand named by the export is left out: a classic names products, not brands (D-062).
       const notes: string[] = []
-      if (entry.b) notes.push(entry.b)
       if (entry.n) notes.push(entry.n)
 
       let unit: SeedUnit

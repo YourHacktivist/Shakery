@@ -23,6 +23,7 @@ function summary(id: string, name: string, extra: Partial<RecipeSummary>): Recip
     version: 1,
     isFavorite: false,
     updatedAt: 0,
+    reference: false,
     missingIngredientIds: [],
     ...extra,
   }
@@ -36,7 +37,13 @@ const RECIPES = [
     isFavorite: true,
     updatedAt: 1000,
   }),
-  summary('c', 'Highball yuzu', { status: 'idea', family: 'highball', origin: 'classic', updatedAt: 2000 }),
+  summary('c', 'Highball yuzu', {
+    status: 'idea',
+    family: 'highball',
+    origin: 'classic',
+    reference: true,
+    updatedAt: 2000,
+  }),
   summary('d', 'Old Fashioned miel', { status: 'draft', origin: 'other', version: 3, updatedAt: 500 }),
 ]
 
@@ -90,7 +97,8 @@ describe('filterRecipes', () => {
   it('keeps the creations apart from the classics (D-057)', () => {
     expect(filterRecipes(RECIPES, { view: 'mine' }).map((r) => r.id)).toEqual(['a', 'b', 'd'])
     expect(filterRecipes(RECIPES, { view: 'classics' }).map((r) => r.id)).toEqual(['c'])
-    expect(countByOrigin(RECIPES)).toEqual({ mine: 3, classics: 1 })
+    expect(filterRecipes(RECIPES, { view: 'cocktails' }).map((r) => r.id)).toEqual(['a', 'c', 'b', 'd'])
+    expect(countByOrigin(RECIPES)).toEqual({ mine: 3, cocktails: 4, classics: 1, preps: 0 })
   })
 })
 

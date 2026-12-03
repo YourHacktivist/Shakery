@@ -75,13 +75,13 @@ describe('bundled seed data', () => {
       .get() as { n: number }
     const preps = BUNDLED_SEED.recipes.filter((recipe) => recipe.kind === 'prep').length
     expect(indexed.n).toBe(BUNDLED_SEED.ingredients.length + preps)
-    // Classic recipes are final, marked as IBA, and a cocktail can use a seed preparation.
+    // Classic recipes are final, from the reference list, and a cocktail can use a seed preparation.
     const negroni = sqlite
       .prepare(
-        "SELECT r.status, r.origin, r.source, COUNT(l.id) AS lines FROM recipes r JOIN recipe_lines l ON l.recipe_id = r.id WHERE r.seed_key = 'iba.negroni' GROUP BY r.id",
+        "SELECT r.status, r.origin, r.source, COUNT(l.id) AS lines FROM recipes r JOIN recipe_lines l ON l.recipe_id = r.id WHERE r.seed_key = 'socle.negroni' GROUP BY r.id",
       )
       .get() as { status: string; origin: string; source: string; lines: number }
-    expect(negroni).toEqual({ status: 'final', origin: 'classic', source: 'seed_iba', lines: 3 })
+    expect(negroni).toEqual({ status: 'final', origin: 'classic', source: 'seed', lines: 3 })
     const zombie = sqlite
       .prepare(
         "SELECT COUNT(*) AS n FROM recipe_lines l JOIN ingredients i ON i.id = l.ingredient_id JOIN recipes r ON r.id = l.recipe_id WHERE r.seed_key = 'iba.zombie' AND i.prep_recipe_id IS NOT NULL",

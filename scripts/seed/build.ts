@@ -35,6 +35,7 @@ import { familyOf, typicalSteps, type Classic } from './classics'
 import { buildExtraClassics, EXPORT_CACHE, type ClassicsMap, readExport, slugOf } from './extra-classics'
 import type { IbaCocktail } from './iba'
 import { CACHE_DIR, DATA_DIR, readJson, REVIEW_DIR, SEED_DIR, slugify, writeJson } from './lib'
+import { applyIngredientCorrections, buildSocle, type Corrections, type Socle } from './corrections'
 import { flavorTagsOf } from './profiles'
 import { buildRecipes, type IbaFrench, type IbaMap, type RecipeSeed, type SeedUnit } from './recipes'
 import type { Candidate } from './wikidata'
@@ -89,6 +90,7 @@ export type IngredientSeed = {
   is_staple: boolean
   source: 'wikidata' | 'seed'
   external_ref: string | null
+  description?: string
 }
 
 async function main(): Promise<void> {
@@ -208,6 +210,10 @@ async function main(): Promise<void> {
     if (tags.length > 0) ingredient.flavor_tags = tags
   }
 
+  // Brands merged into their category, renamed products, sheets and new ingredients (D-062).
+  const corrections = await readJson<Corrections>(path.join(DATA_DIR, 'corrections.json'))
+  const formerNames = applyIngredientCorrections(out, corrections)
+
   // Checks of section 9: leaf categories, unique names per category, aliases that do not
   // collide with another ingredient's name, stable unique keys.
   const names = new Map<string, string>()
@@ -251,8 +257,10 @@ async function main(): Promise<void> {
 
   // Recipes: preparations first, each one becoming an ingredient the next ones can use.
   const byName = new Map(out.map((ingredient) => [normalizeName(ingredient.name), ingredient.seed_key]))
+  // A recipe written with the name of a merged brand or a former name finds its ingredient.
+  for (const [name, key] of formerNames) if (!byName.has(name)) byName.set(name, key)
   const recipes: RecipeSeed[] = []
-  for (const prep of preps) {
+  for (const prep of [...preps, ...corrections.preps]) {
     if (!leaves.has(prep.category)) throw new Error(`${prep.name}: ${prep.category} is not a leaf`)
     const ingredientKey = `ing.prep.${slugify(prep.name)}`
     recipes.push({
@@ -298,16 +306,32 @@ async function main(): Promise<void> {
   }
   const empty = iba.recipes.filter((recipe) => recipe.lines.length === 0).map((recipe) => recipe.name)
   if (empty.length > 0) throw new Error(`IBA recipes without lines: ${empty.join(', ')}`)
-  recipes.push(...iba.recipes.sort((a, b) => a.name.localeCompare(b.name, 'fr')))
+  // The 36 cocktails of the official reference list replace the IBA sheet of the same cocktail.
+  const socle = buildSocle(await readJson<Socle>(path.join(SEED_DIR, 'socle.json')), byName)
+  const replaced = new Set(
+    (await readJson<Socle>(path.join(SEED_DIR, 'socle.json'))).cocktails.flatMap((c) =>
+      c.iba ? [`iba.${c.iba}`] : [],
+    ),
+  )
+  const keptIba = iba.recipes.filter((recipe) => !replaced.has(recipe.seed_key))
+  if (keptIba.length !== iba.recipes.length - replaced.size)
+    throw new Error('A socle cocktail replaces an unknown IBA key')
+  recipes.push(...socle.sort((a, b) => a.name.localeCompare(b.name, 'fr')))
+  recipes.push(...keptIba.sort((a, b) => a.name.localeCompare(b.name, 'fr')))
   await writeJson(path.join(DATA_DIR, 'recipes.json'), recipes)
-  console.log(`${preps.length} preparations and ${iba.recipes.length} IBA cocktails written`)
+  console.log(
+    `${preps.length + corrections.preps.length} preparations, ${socle.length} reference cocktails and ${keptIba.length} IBA cocktails written`,
+  )
 
   const rawClassics = readExport(await readFile(path.join(CACHE_DIR, EXPORT_CACHE), 'utf8'))
   const classicsMap = await readJson<ClassicsMap>(path.join(SEED_DIR, 'classics-map.json'))
   const classicsGarnish = await readJson<Record<string, string>>(
     path.join(SEED_DIR, 'classics-garnish-fr.json'),
   )
-  const reserved = new Set(recipes.map((recipe) => normalizeName(recipe.name)))
+  // « Old-Fashioned » of the reference list also reserves « Old Fashioned ».
+  const reserved = new Set(
+    recipes.flatMap((recipe) => [normalizeName(recipe.name), normalizeName(recipe.name.replace(/-/g, ' '))]),
+  )
   const extra = buildExtraClassics(rawClassics, classicsMap, classicsGarnish, byName, reserved)
   if (extra.problems.length > 0) {
     throw new Error(

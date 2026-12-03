@@ -48,10 +48,21 @@ Relevée le 27 novembre 2026 (D-061). `scripts/seed/compositions.json` donne pou
 - **Textes** : nom, famille, méthode, verre, glace, décoration et étapes sont rédigés en français dans `scripts/seed/iba-fr.json`, d'après la méthode IBA mais sans traduction mot à mot.
 - **Recettes de travail** : un jeu de données tiers (`ahcombs/iba-cocktails`, relevé de mars 2023, 90 cocktails) a servi de repère pendant l'écriture ; il n'est pas repris, la source est le site de l'IBA.
 
+### Cocktails du référentiel officiel (D-062)
+
+- **Source** : « Cocktails de référence, référentiel officiel des cocktails classiques », édition 2025 (version finale de décembre 2024), document de l'Éducation nationale pour les formations du bar ([PDF diffusé par l’académie de Versailles](https://www.hotellerie-restauration.ac-versailles.fr/IMG/pdf/socle_des_cocktails_de_re_ference_-_version_finale_-_12-2024.pdf)). 36 cocktails, 18 short drinks et 18 long drinks.
+- **Saisie** : `scripts/seed/socle.json`, relu fiche par fiche : nom d'origine, doses en ml ou en traits, verre, glace, méthode, garniture, étapes. Les marques du document sont ramenées à la catégorie. `build.ts` les écrit en tête de `data/seed/recipes.json` (clé `socle.<slug>`) et retire la fiche IBA qu'ils remplacent.
+
+### Fiches produit et catégories (D-062)
+
+- **Textes** : `data/seed/corrections.json` (rubriques `merge`, `update`, `add`, `preps`), lu au build et livré avec l'application pour corriger un carnet déjà installé.
+- **Règles citées** : règlement (UE) 2019/787 (définitions des boissons spiritueuses et des liqueurs), cahiers des charges des AOC cognac (BNIC), armagnac (BNIA), calvados (IDAC) et rhum agricole de la Martinique, 27 CFR part 5 (bourbon, rye, whiskey de maïs, Tennessee), Scotch Whisky Regulations 2009, normes mexicaines NOM-006-SCFI (tequila) et NOM-070-SCFI (mezcal). Mentions d'âge de l'armagnac XO relevées dans la presse professionnelle ([The Drinks Business, avril 2018](https://www.thedrinksbusiness.com/2018/04/armagnac-xo-age-requirement-increased-to-10-years/)).
+- **Non vérifié** : la durée minimale de l'armagnac VS (site de l'INAO injoignable le 3 décembre 2026) ; la fiche ne la donne pas.
+
 ### Classiques supplémentaires
 
 - **Relevé** : `scripts/seed/extra-classics-fetch.ts` met l'export en cache (`scripts/seed/.cache/classics/recipes.jsonl`, 7 154 recettes, export du 4 novembre 2026 ; l'adresse se donne dans `SHAKERY_CLASSICS_EXPORT_URL`) et écrit `review/classics-labels.json` : 2 404 libellés d'ingrédients distincts, 47 mots d'unité, 116 verres, 6 méthodes, 2 517 textes de décoration.
-- **Lecture des lignes** : `extra-classics.ts` coupe chaque ligne en libellé, quantité (dernière de la ligne, fractions et intervalles compris), unité et texte annexe. `classics-map.json` donne pour chaque libellé l'ingrédient du référentiel, la marque gardée en note de ligne, une note française et l'unité sans quantité ; les unités sans équivalent exact (pincée, part, tasse, pouce) passent en « à goût » avec la quantité d'origine en note, sans conversion inventée. Rapprochement fait par lots relus, puis fusion des ingrédients nouveaux (`classics-ingredients.json`, 469 ingrédients rangés dans une feuille de l'arbre, sans composition).
+- **Lecture des lignes** : `extra-classics.ts` coupe chaque ligne en libellé, quantité (dernière de la ligne, fractions et intervalles compris), unité et texte annexe. `classics-map.json` donne pour chaque libellé l'ingrédient du référentiel, la marque (qui n'est plus reprise dans la fiche depuis D-062), une note française et l'unité sans quantité ; les unités sans équivalent exact (pincée, part, tasse, pouce) passent en « à goût » avec la quantité d'origine en note, sans conversion inventée. Rapprochement fait par lots relus, puis fusion des ingrédients nouveaux (`classics-ingredients.json`, 469 ingrédients rangés dans une feuille de l'arbre, sans composition).
 - **Textes** : noms d'origine (trois noms mal encodés dans l'export réparés), décorations traduites en français (`classics-garnish-fr.json`). L'export ne donne pas d'étapes ni de famille : ces champs restent vides.
 - **Tri** : les recettes qui portent le nom d'un classique IBA et les doublons de nom de l'export sont écartées (90 en tout) ; la version IBA, rédigée en français, est gardée.
 - **Livraison** : `build.ts` écrit `resources/seed/classics.json` (une recette par ligne), lu au démarrage ; `npx tsx scripts/seed/check-seed.ts` vérifie que chaque cocktail se charge, s'ouvre, se calcule et sort en premier quand on tape son nom.

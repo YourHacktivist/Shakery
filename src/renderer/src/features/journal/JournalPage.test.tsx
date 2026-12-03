@@ -50,6 +50,7 @@ describe('TastingDialog', () => {
           version: 2,
           isFavorite: false,
           updatedAt: 0,
+          reference: false,
           missingIngredientIds: [],
         },
       ]),

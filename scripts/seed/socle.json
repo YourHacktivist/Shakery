@@ -1,0 +1,865 @@
+{
+  "_comment": "Les 36 cocktails de référence du référentiel officiel « Cocktails de référence », édition 2025 (version finale de décembre 2024). Nom, doses, ingrédients, verre, méthode, catégorie, moment et profil relevés sur le document ; aucune marque. Étapes reformulées d'après la technique du document. iba : clé de la fiche IBA du même cocktail, remplacée par celle-ci. l : [quantité, unité, ingrédient, note, facultatif]. Une ligne de garniture porte la note « garniture ».",
+  "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+  "cocktails": [
+    {
+      "n": "Aviation",
+      "iba": "aviation",
+      "f": "sour",
+      "m": "shake",
+      "g": "nick_nora",
+      "i": "none",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Floral, acidulé et fruité",
+      "d": "Cerise à l'eau-de-vie",
+      "l": [
+        [10, "ml", "Jus de citron"],
+        [15, "ml", "Marasquin"],
+        [5, "ml", "Crème de violette"],
+        [40, "ml", "Gin"]
+      ],
+      "s": [
+        "Rafraîchir le verre Nick & Nora avec de la glace.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
+        "Garnir d'une cerise à l'eau-de-vie."
+      ]
+    },
+    {
+      "n": "Bamboo",
+      "f": "spirit_forward",
+      "m": "stir",
+      "g": "nick_nora",
+      "i": "none",
+      "len": "short",
+      "mo": "before_dinner",
+      "p": "Vineux, sec et épicé",
+      "d": "Zeste de citron exprimé",
+      "l": [
+        [35, "ml", "Fino"],
+        [35, "ml", "Vermouth sec"],
+        [2, "dash", "Bitters à l'orange"]
+      ],
+      "s": [
+        "Rafraîchir le verre Nick & Nora et le verre à mélange avec de la glace.",
+        "Égoutter le verre à mélange, y verser les ingrédients et mélanger.",
+        "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
+        "Exprimer un zeste de citron au-dessus du verre."
+      ],
+      "notes": "La technique du cuban roll peut aussi servir. Selon les éditions, le rapport entre xérès et vermouth varie."
+    },
+    {
+      "n": "Bramble",
+      "iba": "bramble",
+      "f": "sour",
+      "m": "build",
+      "g": "rocks",
+      "i": "crushed",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Fruité, acidulé et frais",
+      "d": "Demi-tranche de citron et deux mûres",
+      "l": [
+        [5, "ml", "Sirop de sucre"],
+        [15, "ml", "Jus de citron"],
+        [40, "ml", "Gin"],
+        [10, "ml", "Crème de mûre"]
+      ],
+      "s": [
+        "Remplir le verre Rocks de glace pilée pour le rafraîchir, puis l'égoutter.",
+        "Verser tous les ingrédients sauf la crème de mûre et mélanger.",
+        "Compléter de glace pilée.",
+        "Verser la crème de mûre en filet, sans mélanger.",
+        "Garnir d'une demi-tranche de citron et de deux mûres, ajouter une paille courte."
+      ]
+    },
+    {
+      "n": "Caipirinha",
+      "iba": "caipirinha",
+      "f": "sour",
+      "m": "build",
+      "g": "rocks",
+      "i": "crushed",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Puissant, acidulé et frais",
+      "d": null,
+      "l": [
+        [0.5, "piece", "Citron vert", "coupé en morceaux"],
+        [1, "barspoon", "Sucre blanc", "en poudre"],
+        [40, "ml", "Cachaça"]
+      ],
+      "s": [
+        "Rafraîchir le verre Rocks avec de la glace pilée, puis le vider.",
+        "Piler le demi-citron vert en morceaux avec le sucre dans le verre.",
+        "Remplir de glace pilée et verser la cachaça.",
+        "Mélanger, compléter de glace pilée et ajouter une paille courte."
+      ],
+      "notes": "Variantes : Caipirovska avec de la vodka, Caipirissima avec du ron cubain."
+    },
+    {
+      "n": "Cosmopolitan",
+      "iba": "cosmopolitan",
+      "f": "sour",
+      "m": "shake",
+      "g": "coupe",
+      "i": "none",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Fruité, acidulé et gourmand",
+      "d": "Zeste de citron vert exprimé",
+      "l": [
+        [5, "ml", "Jus de citron vert"],
+        [20, "ml", "Jus de canneberge", "nectar"],
+        [15, "ml", "Triple sec"],
+        [30, "ml", "Vodka"]
+      ],
+      "s": [
+        "Rafraîchir la coupe avec de la glace.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie.",
+        "Exprimer un zeste de citron vert au-dessus du verre."
+      ]
+    },
+    {
+      "n": "Daiquiri",
+      "iba": "daiquiri",
+      "f": "sour",
+      "m": "shake",
+      "g": "coupe",
+      "i": "none",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Puissant, acidulé et frais",
+      "d": null,
+      "l": [
+        [1, "barspoon", "Sucre blanc", "en poudre"],
+        [20, "ml", "Jus de citron vert"],
+        [40, "ml", "Ron cubain", "3 años"]
+      ],
+      "s": [
+        "Rafraîchir la coupe avec de la glace.",
+        "Dissoudre le sucre dans le jus de citron vert dans la petite timbale, puis ajouter le ron.",
+        "Frapper au shaker avec de la glace.",
+        "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie."
+      ],
+      "notes": "Variante Hemingway Special : 10 ml de jus de citron vert, 20 ml de jus de pamplemousse, 5 ml de marasquin et le ron, sans sucre."
+    },
+    {
+      "n": "Dry Martini",
+      "iba": "dry-martini",
+      "f": "spirit_forward",
+      "m": "stir",
+      "g": "martini",
+      "i": "none",
+      "len": "short",
+      "mo": "before_dinner",
+      "p": "Sec, puissant et aromatique",
+      "d": "Olive verte ou zeste de citron exprimé",
+      "l": [
+        [15, "ml", "Vermouth sec"],
+        [55, "ml", "Gin"]
+      ],
+      "s": [
+        "Rafraîchir le verre à martini et le verre à mélange avec de la glace.",
+        "Égoutter le verre à mélange, y verser les ingrédients et mélanger.",
+        "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
+        "Garnir d'une olive verte ou d'un zeste de citron exprimé."
+      ],
+      "notes": "Variantes : Vodkatini avec de la vodka, Gibson garni d'un oignon grelot, Dirty Martini avec 15 ml de saumure d'olive à la place du vermouth."
+    },
+    {
+      "n": "Espresso Martini",
+      "iba": "espresso-martini",
+      "f": "other",
+      "m": "shake",
+      "g": "coupe",
+      "i": "none",
+      "len": "short",
+      "mo": "after_dinner",
+      "p": "Gourmand, amer et puissant",
+      "d": "Trois grains de café sur la mousse",
+      "l": [
+        [5, "ml", "Sirop de sucre"],
+        [25, "ml", "Café expresso"],
+        [10, "ml", "Liqueur de café"],
+        [30, "ml", "Vodka"]
+      ],
+      "s": [
+        "Rafraîchir la coupe avec de la glace.",
+        "Frapper énergiquement les ingrédients au shaker avec de la glace.",
+        "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie.",
+        "Déposer trois grains de café sur la mousse."
+      ]
+    },
+    {
+      "n": "Gin Basil Smash",
+      "iba": "gin-basil-smash",
+      "f": "sour",
+      "m": "shake",
+      "g": "rocks",
+      "i": "cubes",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Herbacé, acidulé et frais",
+      "d": "Tête de basilic frais",
+      "l": [
+        [15, "ml", "Sirop de sucre"],
+        [20, "ml", "Jus de citron"],
+        [50, "ml", "Gin"],
+        [10, "leaf", "Basilic"]
+      ],
+      "s": [
+        "Remplir le verre Rocks de glace.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+        "Garnir d'une tête de basilic frais."
+      ]
+    },
+    {
+      "n": "Manhattan",
+      "iba": "manhattan",
+      "f": "spirit_forward",
+      "m": "stir",
+      "g": "nick_nora",
+      "i": "none",
+      "len": "short",
+      "mo": "before_dinner",
+      "p": "Puissant, boisé et épicé",
+      "d": "Cerise à l'eau-de-vie",
+      "l": [
+        [2, "dash", "Bitters aromatiques"],
+        [20, "ml", "Vermouth rouge"],
+        [50, "ml", "Whiskey américain"]
+      ],
+      "s": [
+        "Rafraîchir le verre Nick & Nora et le verre à mélange avec de la glace.",
+        "Égoutter le verre à mélange, y verser les ingrédients et mélanger.",
+        "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
+        "Garnir d'une cerise à l'eau-de-vie."
+      ]
+    },
+    {
+      "n": "Margarita",
+      "iba": "margarita",
+      "f": "sour",
+      "m": "shake",
+      "g": "coupe",
+      "i": "none",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Puissant, acidulé et salin",
+      "d": "Bord du verre givré au sel fin",
+      "l": [
+        [10, "ml", "Jus de citron vert"],
+        [20, "ml", "Triple sec"],
+        [40, "ml", "Tequila"],
+        [null, "to_taste", "Sel fin", "garniture"]
+      ],
+      "s": [
+        "Givrer le bord de la coupe au sel fin, puis la rafraîchir avec de la glace.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Vider la coupe, puis passer le cocktail dans la coupe givrée."
+      ]
+    },
+    {
+      "n": "Mint Julep",
+      "iba": "mint-julep",
+      "f": "spirit_forward",
+      "m": "build",
+      "g": "julep",
+      "i": "crushed",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Puissant, mentholé et frais",
+      "d": "Tête de menthe fraîche",
+      "l": [
+        [10, "leaf", "Menthe verte"],
+        [2, "barspoon", "Sucre blanc", "en poudre"],
+        [50, "ml", "Eau-de-vie brune"]
+      ],
+      "s": [
+        "Rafraîchir la timbale avec de la glace pilée, puis la vider.",
+        "Piler doucement la menthe avec le sucre dans la timbale.",
+        "Remplir de glace pilée et verser l'eau-de-vie.",
+        "Mélanger, compléter de glace pilée, garnir d'une tête de menthe et ajouter une paille courte."
+      ],
+      "notes": "La recette d'origine privilégie le cognac ou le whiskey américain."
+    },
+    {
+      "n": "Negroni",
+      "iba": "negroni",
+      "f": "spirit_forward",
+      "m": "build",
+      "g": "rocks",
+      "i": "cubes",
+      "len": "short",
+      "mo": "before_dinner",
+      "p": "Amer, puissant et aromatique",
+      "d": "Demi-tranche d'orange",
+      "l": [
+        [30, "ml", "Vermouth rouge"],
+        [30, "ml", "Bitter"],
+        [30, "ml", "Gin"]
+      ],
+      "s": [
+        "Remplir le verre Rocks de glace, l'égoutter et compléter de glace.",
+        "Verser les ingrédients et mélanger.",
+        "Garnir d'une demi-tranche d'orange."
+      ],
+      "notes": "Variante White Negroni : 30 ml de vermouth blanc, 30 ml de gentiane et 30 ml de gin."
+    },
+    {
+      "n": "Old-Fashioned",
+      "iba": "old-fashioned",
+      "f": "spirit_forward",
+      "m": "build",
+      "g": "rocks",
+      "i": "cubes",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Puissant, boisé et aromatique",
+      "d": "Zeste d'orange exprimé et cerise à l'eau-de-vie",
+      "l": [
+        [1, "piece", "Sucre roux", "en morceau"],
+        [2, "dash", "Bitters aromatiques"],
+        [50, "ml", "Eau-de-vie brune"]
+      ],
+      "s": [
+        "Rafraîchir le verre Rocks avec de la glace, puis le vider.",
+        "Imbiber le morceau de sucre de bitters et le piler dans le verre.",
+        "Verser 20 ml d'eau-de-vie et mélanger pour dissoudre le sucre.",
+        "Remplir de glace, verser les 30 ml restants et mélanger.",
+        "Exprimer un zeste d'orange et garnir d'une cerise à l'eau-de-vie."
+      ]
+    },
+    {
+      "n": "Penicillin",
+      "iba": "penicillin",
+      "f": "sour",
+      "m": "shake",
+      "g": "rocks",
+      "i": "cubes",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Fumé, acidulé et épicé",
+      "d": "Lamelle de gingembre",
+      "l": [
+        [20, "ml", "Jus de citron"],
+        [10, "ml", "Sirop de miel"],
+        [10, "ml", "Jus de gingembre", "frais"],
+        [40, "ml", "Blended scotch whisky"],
+        [10, "ml", "Whisky tourbé"]
+      ],
+      "s": [
+        "Remplir le verre Rocks de glace.",
+        "Frapper tous les ingrédients sauf le whisky tourbé au shaker avec de la glace.",
+        "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+        "Verser le whisky tourbé en surface, sans mélanger.",
+        "Garnir d'une lamelle de gingembre."
+      ]
+    },
+    {
+      "n": "Pornstar Martini",
+      "iba": "porn-star-martini",
+      "f": "sour",
+      "m": "shake",
+      "g": "coupe",
+      "i": "none",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Fruité, gourmand et acidulé",
+      "d": "Demi-fruit de la passion",
+      "l": [
+        [10, "ml", "Sirop de vanille"],
+        [30, "ml", "Purée de fruit de la passion"],
+        [20, "ml", "Liqueur de fruit de la passion"],
+        [30, "ml", "Vodka aromatisée à la vanille"]
+      ],
+      "s": [
+        "Rafraîchir la coupe avec de la glace.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie.",
+        "Déposer un demi-fruit de la passion sur le cocktail."
+      ]
+    },
+    {
+      "n": "Sidecar",
+      "iba": "sidecar",
+      "f": "sour",
+      "m": "shake",
+      "g": "coupe",
+      "i": "none",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Puissant, acidulé et fruité",
+      "d": null,
+      "l": [
+        [10, "ml", "Jus de citron"],
+        [20, "ml", "Triple sec"],
+        [40, "ml", "Cognac"]
+      ],
+      "s": [
+        "Rafraîchir la coupe avec de la glace.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie."
+      ],
+      "notes": "Variante White Lady : 10 ml de jus de citron, 20 ml de triple sec et 40 ml de gin."
+    },
+    {
+      "n": "Sour",
+      "f": "sour",
+      "m": "dry_shake",
+      "g": "rocks",
+      "i": "cubes",
+      "len": "short",
+      "mo": "all_day",
+      "p": "Acidulé, onctueux et équilibré",
+      "d": "Cerise à l'eau-de-vie",
+      "l": [
+        [1, "barspoon", "Sucre blanc", "en poudre"],
+        [20, "ml", "Jus de citron"],
+        [20, "ml", "Blanc d'œuf", "ou aquafaba"],
+        [50, "ml", "Spiritueux"]
+      ],
+      "s": [
+        "Remplir le verre Rocks de glace.",
+        "Dissoudre le sucre dans le jus de citron dans la petite timbale, puis ajouter le blanc d'œuf et le spiritueux.",
+        "Frapper une première fois sans glace pour émulsionner.",
+        "Ajouter de la glace et frapper de nouveau.",
+        "Égoutter le verre et le compléter de glace, passer le cocktail sur la glace et garnir d'une cerise à l'eau-de-vie."
+      ],
+      "notes": "Sans émulsifiant, il se sert dans un verre à martini."
+    },
+    {
+      "n": "Americano",
+      "iba": "americano",
+      "f": "highball",
+      "m": "build",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "before_dinner",
+      "p": "Amer, frais et pétillant",
+      "d": "Demi-tranche d'orange et demi-tranche de citron",
+      "l": [
+        [20, "ml", "Vermouth rouge"],
+        [50, "ml", "Bitter"],
+        [50, "ml", "Eau gazeuse"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+        "Verser les ingrédients et mélanger.",
+        "Garnir d'une demi-tranche d'orange et d'une demi-tranche de citron."
+      ]
+    },
+    {
+      "n": "Bellini",
+      "iba": "bellini",
+      "f": "other",
+      "m": "build",
+      "g": "flute",
+      "i": "none",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Fruité, doux et pétillant",
+      "d": null,
+      "l": [
+        [40, "ml", "Purée de pêche", "ou nectar de pêche"],
+        [80, "ml", "Champagne"]
+      ],
+      "s": [
+        "Rafraîchir la flûte avec de la glace, puis la vider.",
+        "Verser la purée de pêche, puis le champagne frais.",
+        "Mélanger délicatement."
+      ],
+      "notes": "Variantes : Rossini à la fraise, Fellini à la framboise, Mimosa au jus d'orange frais."
+    },
+    {
+      "n": "Bloody Mary",
+      "iba": "bloody-mary",
+      "f": "other",
+      "m": "build",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "before_dinner",
+      "p": "Épicé, salin et puissant",
+      "d": "Demi-tranche de citron et branche de céleri (facultative)",
+      "l": [
+        [2, "drop", "Tabasco"],
+        [1, "dash", "Sauce Worcestershire"],
+        [10, "ml", "Jus de citron"],
+        [40, "ml", "Vodka"],
+        [70, "ml", "Jus de tomate"],
+        [null, "to_taste", "Sel de céleri"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+        "Verser le jus de tomate, le jus de citron et la vodka, puis mélanger.",
+        "Assaisonner de sel de céleri, de quelques gouttes de Tabasco et d'un trait de sauce Worcestershire.",
+        "Garnir d'une demi-tranche de citron et d'une branche de céleri, ajouter un agitateur."
+      ],
+      "notes": "Variantes : Bull Shot au consommé de bœuf, Bloody Maria à la tequila, Red Snapper au gin, Virgin Mary sans vodka."
+    },
+    {
+      "n": "Champagne Cocktail",
+      "iba": "champagne-cocktail",
+      "f": "other",
+      "m": "build",
+      "g": "flute",
+      "i": "none",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Sec, aromatique et pétillant",
+      "d": "Zeste de citron exprimé",
+      "l": [
+        [1, "piece", "Sucre en morceaux"],
+        [1, "dash", "Bitters aromatiques"],
+        [10, "ml", "Cognac"],
+        [110, "ml", "Champagne"]
+      ],
+      "s": [
+        "Rafraîchir la flûte avec de la glace, puis la vider.",
+        "Déposer le sucre imbibé de bitters au fond de la flûte.",
+        "Verser le cognac, puis le champagne frais.",
+        "Exprimer un zeste de citron au-dessus du verre."
+      ]
+    },
+    {
+      "n": "Dark and Stormy",
+      "iba": "dark-n-stormy",
+      "f": "highball",
+      "m": "build",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Épicé, frais et puissant",
+      "d": "Quartier de citron vert",
+      "l": [
+        [15, "ml", "Jus de citron vert"],
+        [100, "ml", "Ginger beer"],
+        [40, "ml", "Rhum brun"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+        "Verser le jus de citron vert et la ginger beer, puis mélanger.",
+        "Verser le rhum brun en surface, sans mélanger.",
+        "Garnir d'un quartier de citron vert."
+      ]
+    },
+    {
+      "n": "Fizz",
+      "f": "fizz",
+      "m": "shake",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Acidulé, frais et pétillant",
+      "d": "Tranche de citron",
+      "l": [
+        [10, "ml", "Sirop de sucre"],
+        [20, "ml", "Jus de citron"],
+        [40, "ml", "Eau-de-vie"],
+        [50, "ml", "Eau gazeuse"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace.",
+        "Frapper tous les ingrédients sauf l'eau gazeuse au shaker avec de la glace.",
+        "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+        "Compléter d'eau gazeuse fraîche et mélanger.",
+        "Garnir d'une tranche de citron."
+      ],
+      "notes": "Le Tom Collins suit la même recette, préparé directement dans le verre Highball sur glace."
+    },
+    {
+      "n": "French 75",
+      "iba": "french-75",
+      "f": "fizz",
+      "m": "shake",
+      "g": "flute",
+      "i": "none",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Acidulé, sec et pétillant",
+      "d": "Zeste de citron exprimé",
+      "l": [
+        [10, "ml", "Sirop de sucre"],
+        [20, "ml", "Jus de citron"],
+        [40, "ml", "Gin"],
+        [50, "ml", "Champagne"]
+      ],
+      "s": [
+        "Rafraîchir la flûte avec de la glace.",
+        "Frapper tous les ingrédients sauf le champagne au shaker avec de la glace.",
+        "Vider la flûte, puis passer le cocktail dans la flûte rafraîchie.",
+        "Compléter de champagne frais et mélanger délicatement.",
+        "Exprimer un zeste de citron au-dessus du verre."
+      ]
+    },
+    {
+      "n": "Horse's Neck",
+      "iba": "horses-neck",
+      "f": "highball",
+      "m": "build",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Épicé, frais et pétillant",
+      "d": "Long zeste de citron exprimé",
+      "l": [
+        [3, "dash", "Bitters aromatiques"],
+        [40, "ml", "Cognac"],
+        [100, "ml", "Ginger ale"]
+      ],
+      "s": [
+        "Placer un long zeste de citron dans le verre Highball, le remplir de glace, l'égoutter et compléter de glace.",
+        "Verser les ingrédients et mélanger."
+      ]
+    },
+    {
+      "n": "Mai Tai",
+      "iba": "mai-tai",
+      "f": "tiki",
+      "m": "shake",
+      "g": "rocks",
+      "i": "crushed",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Fruité, puissant et amandé",
+      "d": "Demi-tranche de citron vert et tête de menthe fraîche",
+      "l": [
+        [25, "ml", "Jus de citron vert"],
+        [15, "ml", "Sirop d'orgeat"],
+        [15, "ml", "Curaçao", "orange"],
+        [25, "ml", "Rhum agricole vieux"],
+        [25, "ml", "Rhum de la Jamaïque", "vieux"]
+      ],
+      "s": [
+        "Remplir le verre Rocks de glace pilée.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Égoutter le verre et le compléter de glace pilée, puis passer le cocktail sur la glace.",
+        "Garnir d'une demi-tranche de citron vert et d'une tête de menthe, ajouter une paille courte."
+      ]
+    },
+    {
+      "n": "Mojito",
+      "iba": "mojito",
+      "f": "highball",
+      "m": "build",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Mentholé, acidulé et frais",
+      "d": "Tranche de citron vert et tête de menthe fraîche",
+      "l": [
+        [10, "leaf", "Menthe verte"],
+        [1, "barspoon", "Sucre blanc", "en poudre"],
+        [20, "ml", "Jus de citron vert"],
+        [50, "ml", "Ron cubain"],
+        [50, "ml", "Eau gazeuse"]
+      ],
+      "s": [
+        "Rafraîchir le verre Highball avec de la glace, puis le vider.",
+        "Piler légèrement la menthe avec le sucre, verser le jus de citron vert et mélanger pour dissoudre le sucre.",
+        "Remplir de glace, verser le ron puis l'eau gazeuse fraîche, et mélanger.",
+        "Garnir d'une tranche de citron vert et d'une tête de menthe, ajouter une paille."
+      ]
+    },
+    {
+      "n": "Moscow Mule",
+      "iba": "moscow-mule",
+      "f": "highball",
+      "m": "build",
+      "g": "mule",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Épicé, acidulé et frais",
+      "d": "Tranche de citron vert",
+      "l": [
+        [15, "ml", "Jus de citron vert"],
+        [40, "ml", "Vodka"],
+        [100, "ml", "Ginger beer"]
+      ],
+      "s": [
+        "Remplir la timbale de glace, l'égoutter et compléter de glace.",
+        "Verser les ingrédients et mélanger.",
+        "Garnir d'une tranche de citron vert."
+      ],
+      "notes": "Variantes : French Mule au cognac, Mexican Mule à la tequila."
+    },
+    {
+      "n": "Paloma",
+      "iba": "paloma",
+      "f": "highball",
+      "m": "build",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Acidulé, amer et pétillant",
+      "d": "Demi-tranche de pamplemousse, bord givré au sel fin",
+      "l": [
+        [50, "ml", "Jus de pamplemousse"],
+        [10, "ml", "Sirop d'agave"],
+        [10, "ml", "Jus de citron vert"],
+        [40, "ml", "Tequila blanco", "100 % agave"],
+        [50, "ml", "Eau gazeuse"],
+        [null, "to_taste", "Sel fin", "garniture"]
+      ],
+      "s": [
+        "Givrer le bord du verre Highball au sel fin, le remplir de glace, l'égoutter et compléter de glace.",
+        "Verser les ingrédients et mélanger.",
+        "Garnir d'une demi-tranche de pamplemousse."
+      ]
+    },
+    {
+      "n": "Piña Colada",
+      "iba": "pina-colada",
+      "f": "tiki",
+      "m": "shake",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Gourmand, fruité et onctueux",
+      "d": "Quartier d'ananas et cerise à l'eau-de-vie",
+      "l": [
+        [20, "ml", "Crème de coco"],
+        [60, "ml", "Jus d'ananas"],
+        [40, "ml", "Rhum blanc"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+        "Garnir d'un quartier d'ananas et d'une cerise à l'eau-de-vie."
+      ]
+    },
+    {
+      "n": "Planter's Punch",
+      "iba": "planters-punch",
+      "f": "punch",
+      "m": "build",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Fruité, épicé et frais",
+      "d": "Quartier d'ananas et cerise à l'eau-de-vie",
+      "l": [
+        [2, "dash", "Bitters aromatiques"],
+        [40, "ml", "Jus d'orange"],
+        [40, "ml", "Jus d'ananas"],
+        [40, "ml", "Rhum agricole blanc"],
+        [1, "dash", "Rhum agricole ambré"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+        "Verser tous les ingrédients sauf le rhum ambré et mélanger.",
+        "Verser un trait de rhum agricole ambré en surface, sans mélanger.",
+        "Garnir d'un quartier d'ananas et d'une cerise à l'eau-de-vie."
+      ]
+    },
+    {
+      "n": "Rum Swizzle",
+      "f": "punch",
+      "m": "swizzle",
+      "g": "highball",
+      "i": "crushed",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Épicé, fruité et frais",
+      "d": "Zeste d'orange exprimé et tête de menthe fraîche",
+      "l": [
+        [20, "ml", "Sirop de sucre"],
+        [30, "ml", "Jus de citron vert"],
+        [20, "ml", "Falernum"],
+        [50, "ml", "Rhum ambré"],
+        [2, "dash", "Bitters aromatiques"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace pilée, l'égoutter et compléter de glace pilée.",
+        "Verser les ingrédients.",
+        "Mélanger au swizzle stick, ou à la cuillère de bar, en le faisant tourner entre les mains jusqu'à givrer le verre.",
+        "Exprimer un zeste d'orange, garnir d'une tête de menthe et ajouter une paille."
+      ],
+      "notes": "Toutes les eaux-de-vie vieillies peuvent remplacer le rhum."
+    },
+    {
+      "n": "Sex on the Beach",
+      "iba": "sex-on-the-beach",
+      "f": "highball",
+      "m": "shake",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Fruité, doux et frais",
+      "d": "Demi-tranche d'orange",
+      "l": [
+        [40, "ml", "Jus d'orange"],
+        [40, "ml", "Jus de canneberge", "nectar"],
+        [10, "ml", "Liqueur de pêche"],
+        [40, "ml", "Vodka"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace.",
+        "Frapper les ingrédients au shaker avec de la glace.",
+        "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+        "Garnir d'une demi-tranche d'orange."
+      ]
+    },
+    {
+      "n": "Spritz",
+      "iba": "spritz",
+      "f": "highball",
+      "m": "build",
+      "g": "wine",
+      "i": "cubes",
+      "len": "long",
+      "mo": "before_dinner",
+      "p": "Amer, frais et pétillant",
+      "d": "Décoration adaptée au bitter choisi",
+      "l": [
+        [50, "ml", "Bitter", "ou autre spiritueux"],
+        [60, "ml", "Vin mousseux", "blanc"],
+        [20, "ml", "Eau gazeuse"]
+      ],
+      "s": [
+        "Remplir le verre à vin de glace, l'égoutter et compléter de glace.",
+        "Verser les ingrédients et mélanger.",
+        "Garnir d'une décoration adaptée au bitter choisi."
+      ]
+    },
+    {
+      "n": "Tequila Sunrise",
+      "iba": "tequila-sunrise",
+      "f": "highball",
+      "m": "build",
+      "g": "highball",
+      "i": "cubes",
+      "len": "long",
+      "mo": "all_day",
+      "p": "Fruité, doux et frais",
+      "d": "Demi-tranche d'orange et cerise à l'eau-de-vie",
+      "l": [
+        [80, "ml", "Jus d'orange"],
+        [40, "ml", "Tequila"],
+        [1, "dash", "Sirop de grenadine"]
+      ],
+      "s": [
+        "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+        "Verser le jus d'orange et la tequila, puis mélanger.",
+        "Verser un trait de grenadine, sans mélanger, pour qu'elle tombe au fond.",
+        "Garnir d'une demi-tranche d'orange et d'une cerise à l'eau-de-vie."
+      ]
+    }
+  ]
+}

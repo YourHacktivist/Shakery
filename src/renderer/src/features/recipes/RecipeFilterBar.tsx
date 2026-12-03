@@ -11,6 +11,7 @@ import {
   type FilterData,
   type Sort,
   type View,
+  type ViewCounts,
 } from '@renderer/features/recipes/filters'
 import { fr } from '@renderer/i18n/fr'
 import { cn } from '@renderer/lib/cn'
@@ -39,7 +40,7 @@ function byLabel(options: FilterOption<string>[]): FilterOption<string>[] {
 
 type RecipeFilterBarProps = Pick<FilterData, 'facets'> & {
   /** Creations and classics in the whole notebook, shown beside their choice. */
-  counts: { mine: number; classics: number }
+  counts: ViewCounts
 }
 
 /**
@@ -124,7 +125,9 @@ export function RecipeFilterBar({ facets, counts }: RecipeFilterBarProps) {
           }}
           options={[
             { value: 'mine', label: tl.mine, count: formatNumber(counts.mine, 0) },
+            { value: 'cocktails', label: tl.cocktails, count: formatNumber(counts.cocktails, 0) },
             { value: 'classics', label: tl.classics, count: formatNumber(counts.classics, 0) },
+            { value: 'preps', label: tl.preps, count: formatNumber(counts.preps, 0) },
             { value: 'favorites', label: tl.favorites },
             { value: 'makeable', label: tl.makeable },
           ]}

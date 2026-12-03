@@ -67,6 +67,8 @@ const SCREENS: RouteObject[] = [
   { path: '/preps', element: <PrepsPage /> },
   { path: '/collections', element: <CollectionsPage /> },
   { path: '/collections/:id', element: <CollectionPage /> },
+  { path: '/collections/:collectionId/recipes/:id', element: <RecipeDetailPage /> },
+  { path: '/collections/:collectionId/recipes/:id/edit', element: <RecipeEditorPage /> },
   // The revision is a tab of each collection (D-057): the old address leads there.
   { path: '/practice', element: <PracticeRedirect /> },
   { path: '/calculators', element: <CalculatorsPage /> },

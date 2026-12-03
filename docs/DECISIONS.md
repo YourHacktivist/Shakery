@@ -588,6 +588,27 @@ Format de chaque entrée : date, contexte, choix, alternatives écartées, valid
 - **Limite connue** : un sucre en poudre dosé à la cuillère est compté comme du sucre dissous (1 586,8 g/L), soit environ deux fois trop. Le corriger demande une masse volumique apparente pour les poudres, donc un changement de modèle.
 - **Validation** : demande de l'utilisateur du 27 novembre 2026 ; source `reference` validée par l'utilisateur le même jour.
 
+### D-062 Référentiel officiel des cocktails, catégories plutôt que marques
+
+- **Date** : 2026-12-03
+- **Contexte** : l'utilisateur relève des erreurs dans les données livrées (un Bamboo chargé de marques, des marques présentées comme des produits, le calvados hors des eaux-de-vie de pomme, le whisky de maïs à part du bourbon) et demande des sources du métier. Il veut aussi les 36 cocktails du référentiel officiel à part, et les préparations séparées des cocktails dans la liste des fiches.
+- **Choix** :
+  - Les 36 cocktails du « Référentiel officiel des cocktails classiques », édition 2025 (version finale de décembre 2024), sont saisis depuis le document dans `scripts/seed/socle.json` : nom d'origine, doses, verre, méthode, garniture, sans marque. Clé `socle.<slug>`, crédit au référentiel. Chacun remplace la fiche IBA du même cocktail ; le Fizz garde à côté le Gin Fizz de l'IBA.
+  - Liste des fiches : Créations, Tous (tous les cocktails), Classiques (les 36 du référentiel), Préparations, Favoris, Réalisables. Les préparations ne figurent plus que dans leur vue.
+  - Une marque n'est plus un ingrédient quand une catégorie la contient : Cointreau et Grand Marnier deviennent Triple sec, St-Germain la liqueur de fleur de sureau, Campari le Bitter, Aperol l'apéritif amer à l'orange, les amari de marque l'Amaro, et ainsi de suite (`data/seed/corrections.json`). Le nom de la marque reste un autre nom de la catégorie, donc la recherche le trouve. Les liqueurs sans catégorie possible (Chartreuse, Bénédictine, Drambuie, Galliano…) gardent leur nom.
+  - Le whisky de maïs rejoint le bourbon, le calvados passe dans les eaux-de-vie de pomme et de poire. Nouvelles mentions d'âge (cognac, armagnac et calvados VS, VSOP, XO ; tequila blanco à extra añejo ; rhum agricole blanc, ambré, vieux) et nouveaux ingrédients demandés (sirop de plantes, bitters à la noix de coco, Tabasco, émulsifiant végétal, thé vert à la menthe, infusion de menthe), plus deux préparations (sirop de menthe fraîche, sirop de vanille maison).
+  - Une fiche produit (`description`) décrit les spiritueux et liqueurs principaux : règles de l'appellation, mentions d'âge, marques de référence. Elle se modifie dans le dialogue de l'ingrédient. Sources : règlement (UE) 2019/787, cahiers des charges des AOC cognac, armagnac, calvados et rhum agricole de la Martinique, 27 CFR 5 (whiskeys américains), Scotch Whisky Regulations 2009, normes mexicaines NOM-006 et NOM-070. La durée de l'armagnac VS n'a pas pu être vérifiée et n'est pas écrite.
+  - Les marques notées dans les lignes des classiques ajoutés disparaissent, ainsi que le nom du guide d'origine dans leurs noms.
+  - Carnet existant : la fusion d'une marque déplace ses lignes, bouteilles et liens vers la catégorie, puis met la marque à la corbeille. Un nom ou une catégorie ne change que sur une ligne jamais modifiée, une fiche produit ne remplit qu'un champ vide. À chaque révision de `corrections.json`, les cocktails livrés jamais touchés sont réécrits depuis le seed ; un cocktail modifié, noté, en favori, en collection, lié ou parent d'une variante reste tel quel (`src/main/seed/corrections.ts`).
+- **Validation** : demandes de l'utilisateur du 3 décembre 2026.
+
+### D-063 Une fiche ouverte depuis une collection reste dans Collections
+
+- **Date** : 2026-12-03
+- **Contexte** : ouvrir une fiche depuis une collection menait à Fiches ; il fallait revenir à Collections à la main pour continuer.
+- **Choix** : la fiche s'ouvre à l'adresse `/collections/:id/recipes/:recipeId` (et `/edit` pour l'éditeur). Collections reste l'entrée active du menu, le lien de retour porte le nom de la collection et y ramène, de même qu'une suppression. L'enregistrement ou l'annulation de l'éditeur revient à la fiche sous la collection. Ailleurs, rien ne change.
+- **Validation** : demande de l'utilisateur du 3 décembre 2026.
+
 ## À valider plus tard
 
 | Sujet                  | Proposition                                                                           | Échéance        |

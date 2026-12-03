@@ -439,6 +439,2140 @@
     ]
   },
   {
+    "seed_key": "prep.sirop-de-menthe-fraiche",
+    "name": "Sirop de menthe fraîche",
+    "kind": "prep",
+    "source": "seed",
+    "family": null,
+    "method": null,
+    "glass": null,
+    "ice": null,
+    "garnish": null,
+    "steps": [
+      "Chauffer l'eau et y dissoudre le sucre sans faire bouillir.",
+      "Hors du feu, ajouter la menthe fraîche et laisser infuser 20 minutes à couvert.",
+      "Filtrer, laisser refroidir, puis mettre en bouteille propre et fermée."
+    ],
+    "notes": "Une infusion à chaud courte garde le vert de la menthe ; plus longue, elle devient amère.",
+    "credit": null,
+    "yield_ml": null,
+    "ingredient_key": "ing.prep.sirop-de-menthe-fraiche",
+    "category": "cat.preps.syrups",
+    "lines": [
+      {
+        "ingredient": "ing.sucre-blanc",
+        "quantity": 500,
+        "unit": "g",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.eau-plate",
+        "quantity": 500,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q160114",
+        "quantity": 30,
+        "unit": "g",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "prep.sirop-de-vanille-maison",
+    "name": "Sirop de vanille maison",
+    "kind": "prep",
+    "source": "seed",
+    "family": null,
+    "method": null,
+    "glass": null,
+    "ice": null,
+    "garnish": null,
+    "steps": [
+      "Fendre les gousses de vanille, en gratter les graines.",
+      "Chauffer l'eau avec les gousses et les graines, puis y dissoudre le sucre sans faire bouillir.",
+      "Laisser infuser une nuit à couvert, filtrer et mettre en bouteille propre et fermée."
+    ],
+    "notes": null,
+    "credit": null,
+    "yield_ml": null,
+    "ingredient_key": "ing.prep.sirop-de-vanille-maison",
+    "category": "cat.preps.syrups",
+    "lines": [
+      {
+        "ingredient": "ing.sucre-blanc",
+        "quantity": 500,
+        "unit": "g",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.eau-plate",
+        "quantity": 500,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q13241",
+        "quantity": 2,
+        "unit": "piece",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "gousses fendues et grattées"
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.americano",
+    "name": "Americano",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "build",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Demi-tranche d'orange et demi-tranche de citron",
+    "steps": [
+      "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+      "Verser les ingrédients et mélanger.",
+      "Garnir d'une demi-tranche d'orange et d'une demi-tranche de citron."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Amer, frais et pétillant",
+    "drink_length": "long",
+    "serving_moment": "before_dinner",
+    "lines": [
+      {
+        "ingredient": "ing.vermouth-rouge",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.bitter-rouge-italien",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q264554",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.aviation",
+    "name": "Aviation",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "shake",
+    "glass": "glass.nick_nora",
+    "ice": "ice.none",
+    "garnish": "Cerise à l'eau-de-vie",
+    "steps": [
+      "Rafraîchir le verre Nick & Nora avec de la glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
+      "Garnir d'une cerise à l'eau-de-vie."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Floral, acidulé et fruité",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1892360",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.creme-de-violette",
+        "quantity": 5,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q959362",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.bamboo",
+    "name": "Bamboo",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "spirit_forward",
+    "method": "stir",
+    "glass": "glass.nick_nora",
+    "ice": "ice.none",
+    "garnish": "Zeste de citron exprimé",
+    "steps": [
+      "Rafraîchir le verre Nick & Nora et le verre à mélange avec de la glace.",
+      "Égoutter le verre à mélange, y verser les ingrédients et mélanger.",
+      "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
+      "Exprimer un zeste de citron au-dessus du verre."
+    ],
+    "notes": "La technique du cuban roll peut aussi servir. Selon les éditions, le rapport entre xérès et vermouth varie.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Vineux, sec et épicé",
+    "drink_length": "short",
+    "serving_moment": "before_dinner",
+    "lines": [
+      {
+        "ingredient": "ing.q5450908",
+        "quantity": 35,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q26877423",
+        "quantity": 35,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q654895",
+        "quantity": 2,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.bellini",
+    "name": "Bellini",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "other",
+    "method": "build",
+    "glass": "glass.flute",
+    "ice": "ice.none",
+    "garnish": null,
+    "steps": [
+      "Rafraîchir la flûte avec de la glace, puis la vider.",
+      "Verser la purée de pêche, puis le champagne frais.",
+      "Mélanger délicatement."
+    ],
+    "notes": "Variantes : Rossini à la fraise, Fellini à la framboise, Mimosa au jus d'orange frais.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fruité, doux et pétillant",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.puree-de-peche",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "ou nectar de pêche"
+      },
+      {
+        "ingredient": "ing.q134862",
+        "quantity": 80,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.bloody-mary",
+    "name": "Bloody Mary",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "other",
+    "method": "build",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Demi-tranche de citron et branche de céleri (facultative)",
+    "steps": [
+      "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+      "Verser le jus de tomate, le jus de citron et la vodka, puis mélanger.",
+      "Assaisonner de sel de céleri, de quelques gouttes de Tabasco et d'un trait de sauce Worcestershire.",
+      "Garnir d'une demi-tranche de citron et d'une branche de céleri, ajouter un agitateur."
+    ],
+    "notes": "Variantes : Bull Shot au consommé de bœuf, Bloody Maria à la tequila, Red Snapper au gin, Virgin Mary sans vodka.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Épicé, salin et puissant",
+    "drink_length": "long",
+    "serving_moment": "before_dinner",
+    "lines": [
+      {
+        "ingredient": "ing.tabasco",
+        "quantity": 2,
+        "unit": "drop",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.sauce-worcestershire",
+        "quantity": 1,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q374",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q787325",
+        "quantity": 70,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q5057832",
+        "quantity": null,
+        "unit": "to_taste",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.bramble",
+    "name": "Bramble",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "build",
+    "glass": "glass.rocks",
+    "ice": "ice.crushed",
+    "garnish": "Demi-tranche de citron et deux mûres",
+    "steps": [
+      "Remplir le verre Rocks de glace pilée pour le rafraîchir, puis l'égoutter.",
+      "Verser tous les ingrédients sauf la crème de mûre et mélanger.",
+      "Compléter de glace pilée.",
+      "Verser la crème de mûre en filet, sans mélanger.",
+      "Garnir d'une demi-tranche de citron et de deux mûres, ajouter une paille courte."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fruité, acidulé et frais",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1377087",
+        "quantity": 5,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q959362",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q26879673",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.caipirinha",
+    "name": "Caipirinha",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "build",
+    "glass": "glass.rocks",
+    "ice": "ice.crushed",
+    "garnish": null,
+    "steps": [
+      "Rafraîchir le verre Rocks avec de la glace pilée, puis le vider.",
+      "Piler le demi-citron vert en morceaux avec le sucre dans le verre.",
+      "Remplir de glace pilée et verser la cachaça.",
+      "Mélanger, compléter de glace pilée et ajouter une paille courte."
+    ],
+    "notes": "Variantes : Caipirovska avec de la vodka, Caipirissima avec du ron cubain.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Puissant, acidulé et frais",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q13195",
+        "quantity": 0.5,
+        "unit": "piece",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "coupé en morceaux"
+      },
+      {
+        "ingredient": "ing.sucre-blanc",
+        "quantity": 1,
+        "unit": "barspoon",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "en poudre"
+      },
+      {
+        "ingredient": "ing.q744729",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.champagne-cocktail",
+    "name": "Champagne Cocktail",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "other",
+    "method": "build",
+    "glass": "glass.flute",
+    "ice": "ice.none",
+    "garnish": "Zeste de citron exprimé",
+    "steps": [
+      "Rafraîchir la flûte avec de la glace, puis la vider.",
+      "Déposer le sucre imbibé de bitters au fond de la flûte.",
+      "Verser le cognac, puis le champagne frais.",
+      "Exprimer un zeste de citron au-dessus du verre."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Sec, aromatique et pétillant",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.sucre-en-morceaux",
+        "quantity": 1,
+        "unit": "piece",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q542594",
+        "quantity": 1,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q284",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q134862",
+        "quantity": 110,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.cosmopolitan",
+    "name": "Cosmopolitan",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "shake",
+    "glass": "glass.coupe",
+    "ice": "ice.none",
+    "garnish": "Zeste de citron vert exprimé",
+    "steps": [
+      "Rafraîchir la coupe avec de la glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie.",
+      "Exprimer un zeste de citron vert au-dessus du verre."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fruité, acidulé et gourmand",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 5,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q865448",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "nectar"
+      },
+      {
+        "ingredient": "ing.q3539556",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q374",
+        "quantity": 30,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.daiquiri",
+    "name": "Daiquiri",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "shake",
+    "glass": "glass.coupe",
+    "ice": "ice.none",
+    "garnish": null,
+    "steps": [
+      "Rafraîchir la coupe avec de la glace.",
+      "Dissoudre le sucre dans le jus de citron vert dans la petite timbale, puis ajouter le ron.",
+      "Frapper au shaker avec de la glace.",
+      "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie."
+    ],
+    "notes": "Variante Hemingway Special : 10 ml de jus de citron vert, 20 ml de jus de pamplemousse, 5 ml de marasquin et le ron, sans sucre.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Puissant, acidulé et frais",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.sucre-blanc",
+        "quantity": 1,
+        "unit": "barspoon",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "en poudre"
+      },
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.ron-cubain",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "3 años"
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.dark-and-stormy",
+    "name": "Dark and Stormy",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "build",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Quartier de citron vert",
+    "steps": [
+      "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+      "Verser le jus de citron vert et la ginger beer, puis mélanger.",
+      "Verser le rhum brun en surface, sans mélanger.",
+      "Garnir d'un quartier de citron vert."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Épicé, frais et puissant",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.ginger-beer",
+        "quantity": 100,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q26869771",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.dry-martini",
+    "name": "Dry Martini",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "spirit_forward",
+    "method": "stir",
+    "glass": "glass.martini",
+    "ice": "ice.none",
+    "garnish": "Olive verte ou zeste de citron exprimé",
+    "steps": [
+      "Rafraîchir le verre à martini et le verre à mélange avec de la glace.",
+      "Égoutter le verre à mélange, y verser les ingrédients et mélanger.",
+      "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
+      "Garnir d'une olive verte ou d'un zeste de citron exprimé."
+    ],
+    "notes": "Variantes : Vodkatini avec de la vodka, Gibson garni d'un oignon grelot, Dirty Martini avec 15 ml de saumure d'olive à la place du vermouth.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Sec, puissant et aromatique",
+    "drink_length": "short",
+    "serving_moment": "before_dinner",
+    "lines": [
+      {
+        "ingredient": "ing.q26877423",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q959362",
+        "quantity": 55,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.espresso-martini",
+    "name": "Espresso Martini",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "other",
+    "method": "shake",
+    "glass": "glass.coupe",
+    "ice": "ice.none",
+    "garnish": "Trois grains de café sur la mousse",
+    "steps": [
+      "Rafraîchir la coupe avec de la glace.",
+      "Frapper énergiquement les ingrédients au shaker avec de la glace.",
+      "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie.",
+      "Déposer trois grains de café sur la mousse."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Gourmand, amer et puissant",
+    "drink_length": "short",
+    "serving_moment": "after_dinner",
+    "lines": [
+      {
+        "ingredient": "ing.q1377087",
+        "quantity": 5,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.cafe-expresso",
+        "quantity": 25,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q11303423",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q374",
+        "quantity": 30,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.fizz",
+    "name": "Fizz",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "fizz",
+    "method": "shake",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Tranche de citron",
+    "steps": [
+      "Remplir le verre Highball de glace.",
+      "Frapper tous les ingrédients sauf l'eau gazeuse au shaker avec de la glace.",
+      "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+      "Compléter d'eau gazeuse fraîche et mélanger.",
+      "Garnir d'une tranche de citron."
+    ],
+    "notes": "Le Tom Collins suit la même recette, préparé directement dans le verre Highball sur glace.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Acidulé, frais et pétillant",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1377087",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.eau-de-vie",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q264554",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.french-75",
+    "name": "French 75",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "fizz",
+    "method": "shake",
+    "glass": "glass.flute",
+    "ice": "ice.none",
+    "garnish": "Zeste de citron exprimé",
+    "steps": [
+      "Rafraîchir la flûte avec de la glace.",
+      "Frapper tous les ingrédients sauf le champagne au shaker avec de la glace.",
+      "Vider la flûte, puis passer le cocktail dans la flûte rafraîchie.",
+      "Compléter de champagne frais et mélanger délicatement.",
+      "Exprimer un zeste de citron au-dessus du verre."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Acidulé, sec et pétillant",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1377087",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q959362",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q134862",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.gin-basil-smash",
+    "name": "Gin Basil Smash",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "shake",
+    "glass": "glass.rocks",
+    "ice": "ice.cubes",
+    "garnish": "Tête de basilic frais",
+    "steps": [
+      "Remplir le verre Rocks de glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+      "Garnir d'une tête de basilic frais."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Herbacé, acidulé et frais",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1377087",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q959362",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q38859",
+        "quantity": 10,
+        "unit": "leaf",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.horse-s-neck",
+    "name": "Horse's Neck",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "build",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Long zeste de citron exprimé",
+    "steps": [
+      "Placer un long zeste de citron dans le verre Highball, le remplir de glace, l'égoutter et compléter de glace.",
+      "Verser les ingrédients et mélanger."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Épicé, frais et pétillant",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q542594",
+        "quantity": 3,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q284",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1162763",
+        "quantity": 100,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.mai-tai",
+    "name": "Mai Tai",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "tiki",
+    "method": "shake",
+    "glass": "glass.rocks",
+    "ice": "ice.crushed",
+    "garnish": "Demi-tranche de citron vert et tête de menthe fraîche",
+    "steps": [
+      "Remplir le verre Rocks de glace pilée.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Égoutter le verre et le compléter de glace pilée, puis passer le cocktail sur la glace.",
+      "Garnir d'une demi-tranche de citron vert et d'une tête de menthe, ajouter une paille courte."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fruité, puissant et amandé",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 25,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1939771",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q10223",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "orange"
+      },
+      {
+        "ingredient": "ing.rhum-agricole-vieux",
+        "quantity": 25,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.rhum-de-la-jamaique",
+        "quantity": 25,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "vieux"
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.manhattan",
+    "name": "Manhattan",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "spirit_forward",
+    "method": "stir",
+    "glass": "glass.nick_nora",
+    "ice": "ice.none",
+    "garnish": "Cerise à l'eau-de-vie",
+    "steps": [
+      "Rafraîchir le verre Nick & Nora et le verre à mélange avec de la glace.",
+      "Égoutter le verre à mélange, y verser les ingrédients et mélanger.",
+      "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
+      "Garnir d'une cerise à l'eau-de-vie."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Puissant, boisé et épicé",
+    "drink_length": "short",
+    "serving_moment": "before_dinner",
+    "lines": [
+      {
+        "ingredient": "ing.q542594",
+        "quantity": 2,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.vermouth-rouge",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.whiskey-americain",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.margarita",
+    "name": "Margarita",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "shake",
+    "glass": "glass.coupe",
+    "ice": "ice.none",
+    "garnish": "Bord du verre givré au sel fin",
+    "steps": [
+      "Givrer le bord de la coupe au sel fin, puis la rafraîchir avec de la glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Vider la coupe, puis passer le cocktail dans la coupe givrée."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Puissant, acidulé et salin",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q3539556",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q122195",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.sel-fin",
+        "quantity": null,
+        "unit": "to_taste",
+        "is_optional": false,
+        "is_garnish": true,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.mint-julep",
+    "name": "Mint Julep",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "spirit_forward",
+    "method": "build",
+    "glass": "glass.julep",
+    "ice": "ice.crushed",
+    "garnish": "Tête de menthe fraîche",
+    "steps": [
+      "Rafraîchir la timbale avec de la glace pilée, puis la vider.",
+      "Piler doucement la menthe avec le sucre dans la timbale.",
+      "Remplir de glace pilée et verser l'eau-de-vie.",
+      "Mélanger, compléter de glace pilée, garnir d'une tête de menthe et ajouter une paille courte."
+    ],
+    "notes": "La recette d'origine privilégie le cognac ou le whiskey américain.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Puissant, mentholé et frais",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q160114",
+        "quantity": 10,
+        "unit": "leaf",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.sucre-blanc",
+        "quantity": 2,
+        "unit": "barspoon",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "en poudre"
+      },
+      {
+        "ingredient": "ing.eau-de-vie-brune",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.mojito",
+    "name": "Mojito",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "build",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Tranche de citron vert et tête de menthe fraîche",
+    "steps": [
+      "Rafraîchir le verre Highball avec de la glace, puis le vider.",
+      "Piler légèrement la menthe avec le sucre, verser le jus de citron vert et mélanger pour dissoudre le sucre.",
+      "Remplir de glace, verser le ron puis l'eau gazeuse fraîche, et mélanger.",
+      "Garnir d'une tranche de citron vert et d'une tête de menthe, ajouter une paille."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Mentholé, acidulé et frais",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q160114",
+        "quantity": 10,
+        "unit": "leaf",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.sucre-blanc",
+        "quantity": 1,
+        "unit": "barspoon",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "en poudre"
+      },
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.ron-cubain",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q264554",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.moscow-mule",
+    "name": "Moscow Mule",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "build",
+    "glass": "glass.mule",
+    "ice": "ice.cubes",
+    "garnish": "Tranche de citron vert",
+    "steps": [
+      "Remplir la timbale de glace, l'égoutter et compléter de glace.",
+      "Verser les ingrédients et mélanger.",
+      "Garnir d'une tranche de citron vert."
+    ],
+    "notes": "Variantes : French Mule au cognac, Mexican Mule à la tequila.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Épicé, acidulé et frais",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 15,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q374",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.ginger-beer",
+        "quantity": 100,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.negroni",
+    "name": "Negroni",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "spirit_forward",
+    "method": "build",
+    "glass": "glass.rocks",
+    "ice": "ice.cubes",
+    "garnish": "Demi-tranche d'orange",
+    "steps": [
+      "Remplir le verre Rocks de glace, l'égoutter et compléter de glace.",
+      "Verser les ingrédients et mélanger.",
+      "Garnir d'une demi-tranche d'orange."
+    ],
+    "notes": "Variante White Negroni : 30 ml de vermouth blanc, 30 ml de gentiane et 30 ml de gin.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Amer, puissant et aromatique",
+    "drink_length": "short",
+    "serving_moment": "before_dinner",
+    "lines": [
+      {
+        "ingredient": "ing.vermouth-rouge",
+        "quantity": 30,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.bitter-rouge-italien",
+        "quantity": 30,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q959362",
+        "quantity": 30,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.old-fashioned",
+    "name": "Old-Fashioned",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "spirit_forward",
+    "method": "build",
+    "glass": "glass.rocks",
+    "ice": "ice.cubes",
+    "garnish": "Zeste d'orange exprimé et cerise à l'eau-de-vie",
+    "steps": [
+      "Rafraîchir le verre Rocks avec de la glace, puis le vider.",
+      "Imbiber le morceau de sucre de bitters et le piler dans le verre.",
+      "Verser 20 ml d'eau-de-vie et mélanger pour dissoudre le sucre.",
+      "Remplir de glace, verser les 30 ml restants et mélanger.",
+      "Exprimer un zeste d'orange et garnir d'une cerise à l'eau-de-vie."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Puissant, boisé et aromatique",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.sucre-roux",
+        "quantity": 1,
+        "unit": "piece",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "en morceau"
+      },
+      {
+        "ingredient": "ing.q542594",
+        "quantity": 2,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.eau-de-vie-brune",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.paloma",
+    "name": "Paloma",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "build",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Demi-tranche de pamplemousse, bord givré au sel fin",
+    "steps": [
+      "Givrer le bord du verre Highball au sel fin, le remplir de glace, l'égoutter et compléter de glace.",
+      "Verser les ingrédients et mélanger.",
+      "Garnir d'une demi-tranche de pamplemousse."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Acidulé, amer et pétillant",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1138468",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q392001",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.tequila-blanco",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "100 % agave"
+      },
+      {
+        "ingredient": "ing.q264554",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.sel-fin",
+        "quantity": null,
+        "unit": "to_taste",
+        "is_optional": false,
+        "is_garnish": true,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.penicillin",
+    "name": "Penicillin",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "shake",
+    "glass": "glass.rocks",
+    "ice": "ice.cubes",
+    "garnish": "Lamelle de gingembre",
+    "steps": [
+      "Remplir le verre Rocks de glace.",
+      "Frapper tous les ingrédients sauf le whisky tourbé au shaker avec de la glace.",
+      "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+      "Verser le whisky tourbé en surface, sans mélanger.",
+      "Garnir d'une lamelle de gingembre."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fumé, acidulé et épicé",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.prep.sirop-de-miel",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.jus-de-gingembre",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "frais"
+      },
+      {
+        "ingredient": "ing.blended-scotch-whisky",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.whisky-tourbe",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.pina-colada",
+    "name": "Piña Colada",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "tiki",
+    "method": "shake",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Quartier d'ananas et cerise à l'eau-de-vie",
+    "steps": [
+      "Remplir le verre Highball de glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+      "Garnir d'un quartier d'ananas et d'une cerise à l'eau-de-vie."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Gourmand, fruité et onctueux",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.creme-de-coco",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q138541982",
+        "quantity": 60,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q3942613",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.planter-s-punch",
+    "name": "Planter's Punch",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "punch",
+    "method": "build",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Quartier d'ananas et cerise à l'eau-de-vie",
+    "steps": [
+      "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+      "Verser tous les ingrédients sauf le rhum ambré et mélanger.",
+      "Verser un trait de rhum agricole ambré en surface, sans mélanger.",
+      "Garnir d'un quartier d'ananas et d'une cerise à l'eau-de-vie."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fruité, épicé et frais",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q542594",
+        "quantity": 2,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q219059",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q138541982",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.rhum-agricole-blanc",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.rhum-agricole-ambre",
+        "quantity": 1,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.pornstar-martini",
+    "name": "Pornstar Martini",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "shake",
+    "glass": "glass.coupe",
+    "ice": "ice.none",
+    "garnish": "Demi-fruit de la passion",
+    "steps": [
+      "Rafraîchir la coupe avec de la glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie.",
+      "Déposer un demi-fruit de la passion sur le cocktail."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fruité, gourmand et acidulé",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.sirop-de-vanille",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.puree-de-fruit-de-la-passion",
+        "quantity": 30,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.liqueur-de-fruit-de-la-passion",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.vodka-aromatisee-a-la-vanille",
+        "quantity": 30,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.rum-swizzle",
+    "name": "Rum Swizzle",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "punch",
+    "method": "swizzle",
+    "glass": "glass.highball",
+    "ice": "ice.crushed",
+    "garnish": "Zeste d'orange exprimé et tête de menthe fraîche",
+    "steps": [
+      "Remplir le verre Highball de glace pilée, l'égoutter et compléter de glace pilée.",
+      "Verser les ingrédients.",
+      "Mélanger au swizzle stick, ou à la cuillère de bar, en le faisant tourner entre les mains jusqu'à givrer le verre.",
+      "Exprimer un zeste d'orange, garnir d'une tête de menthe et ajouter une paille."
+    ],
+    "notes": "Toutes les eaux-de-vie vieillies peuvent remplacer le rhum.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Épicé, fruité et frais",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1377087",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q5361217",
+        "quantity": 30,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.falernum",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.rhum-ambre",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q542594",
+        "quantity": 2,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.sex-on-the-beach",
+    "name": "Sex on the Beach",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "shake",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Demi-tranche d'orange",
+    "steps": [
+      "Remplir le verre Highball de glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
+      "Garnir d'une demi-tranche d'orange."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fruité, doux et frais",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q219059",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q865448",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "nectar"
+      },
+      {
+        "ingredient": "ing.liqueur-de-peche",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q374",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.sidecar",
+    "name": "Sidecar",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "shake",
+    "glass": "glass.coupe",
+    "ice": "ice.none",
+    "garnish": null,
+    "steps": [
+      "Rafraîchir la coupe avec de la glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
+      "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie."
+    ],
+    "notes": "Variante White Lady : 10 ml de jus de citron, 20 ml de triple sec et 40 ml de gin.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Puissant, acidulé et fruité",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 10,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q3539556",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q284",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.sour",
+    "name": "Sour",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "sour",
+    "method": "dry_shake",
+    "glass": "glass.rocks",
+    "ice": "ice.cubes",
+    "garnish": "Cerise à l'eau-de-vie",
+    "steps": [
+      "Remplir le verre Rocks de glace.",
+      "Dissoudre le sucre dans le jus de citron dans la petite timbale, puis ajouter le blanc d'œuf et le spiritueux.",
+      "Frapper une première fois sans glace pour émulsionner.",
+      "Ajouter de la glace et frapper de nouveau.",
+      "Égoutter le verre et le compléter de glace, passer le cocktail sur la glace et garnir d'une cerise à l'eau-de-vie."
+    ],
+    "notes": "Sans émulsifiant, il se sert dans un verre à martini.",
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Acidulé, onctueux et équilibré",
+    "drink_length": "short",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.sucre-blanc",
+        "quantity": 1,
+        "unit": "barspoon",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "en poudre"
+      },
+      {
+        "ingredient": "ing.q1375049",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.blanc-d-oeuf",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "ou aquafaba"
+      },
+      {
+        "ingredient": "ing.spiritueux",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.spritz",
+    "name": "Spritz",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "build",
+    "glass": "glass.wine",
+    "ice": "ice.cubes",
+    "garnish": "Décoration adaptée au bitter choisi",
+    "steps": [
+      "Remplir le verre à vin de glace, l'égoutter et compléter de glace.",
+      "Verser les ingrédients et mélanger.",
+      "Garnir d'une décoration adaptée au bitter choisi."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Amer, frais et pétillant",
+    "drink_length": "long",
+    "serving_moment": "before_dinner",
+    "lines": [
+      {
+        "ingredient": "ing.bitter-rouge-italien",
+        "quantity": 50,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "ou autre spiritueux"
+      },
+      {
+        "ingredient": "ing.q321263",
+        "quantity": 60,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": "blanc"
+      },
+      {
+        "ingredient": "ing.q264554",
+        "quantity": 20,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
+    "seed_key": "socle.tequila-sunrise",
+    "name": "Tequila Sunrise",
+    "kind": "cocktail",
+    "source": "seed",
+    "family": "highball",
+    "method": "build",
+    "glass": "glass.highball",
+    "ice": "ice.cubes",
+    "garnish": "Demi-tranche d'orange et cerise à l'eau-de-vie",
+    "steps": [
+      "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
+      "Verser le jus d'orange et la tequila, puis mélanger.",
+      "Verser un trait de grenadine, sans mélanger, pour qu'elle tombe au fond.",
+      "Garnir d'une demi-tranche d'orange et d'une cerise à l'eau-de-vie."
+    ],
+    "notes": null,
+    "credit": "Référentiel officiel des cocktails classiques, édition 2025",
+    "yield_ml": null,
+    "ingredient_key": null,
+    "category": null,
+    "profile": "Fruité, doux et frais",
+    "drink_length": "long",
+    "serving_moment": "all_day",
+    "lines": [
+      {
+        "ingredient": "ing.q219059",
+        "quantity": 80,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q122195",
+        "quantity": 40,
+        "unit": "ml",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      },
+      {
+        "ingredient": "ing.q1136498",
+        "quantity": 1,
+        "unit": "dash",
+        "is_optional": false,
+        "is_garnish": false,
+        "note": null
+      }
+    ]
+  },
+  {
     "seed_key": "iba.alexander",
     "name": "Alexander",
     "kind": "cocktail",
@@ -486,52 +2620,6 @@
     ]
   },
   {
-    "seed_key": "iba.americano",
-    "name": "Americano",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.rocks",
-    "ice": "ice.cubes",
-    "garnish": "Demi-tranche d’orange et zeste de citron",
-    "steps": [
-      "Verser le Campari et le vermouth dans un verre rempli de glaçons.",
-      "Ajouter un trait d’eau gazeuse et remuer doucement."
-    ],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.campari",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.vermouth-rouge",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q264554",
-        "quantity": null,
-        "unit": "top",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "un trait"
-      }
-    ]
-  },
-  {
     "seed_key": "iba.angel-face",
     "name": "Angel Face",
     "kind": "cocktail",
@@ -571,60 +2659,6 @@
         "ingredient": "ing.q3268",
         "quantity": 30,
         "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.aviation",
-    "name": "Aviation",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.coupe",
-    "ice": "ice.none",
-    "garnish": "Cerise au marasquin (facultatif)",
-    "steps": [
-      "Frapper tous les ingrédients au shaker avec de la glace concassée.",
-      "Filtrer dans une coupe rafraîchie."
-    ],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q959362",
-        "quantity": 45,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1892360",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1375049",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.creme-de-violette",
-        "quantity": 1,
-        "unit": "barspoon",
         "is_optional": false,
         "is_garnish": false,
         "note": null
@@ -679,45 +2713,6 @@
       {
         "ingredient": "ing.q219059",
         "quantity": 22.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.bellini",
-    "name": "Bellini",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "other",
-    "method": "stir",
-    "glass": "glass.flute",
-    "ice": "ice.none",
-    "garnish": null,
-    "steps": [
-      "Verser la purée de pêche dans un verre à mélange avec de la glace.",
-      "Ajouter le prosecco et remuer délicatement.",
-      "Verser dans une flûte rafraîchie."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.prosecco",
-        "quantity": 100,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.puree-de-peche-blanche",
-        "quantity": 50,
         "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
@@ -815,84 +2810,6 @@
     ]
   },
   {
-    "seed_key": "iba.bloody-mary",
-    "name": "Bloody Mary",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "other",
-    "method": "stir",
-    "glass": "glass.rocks",
-    "ice": "ice.cubes",
-    "garnish": "Branche de céleri et quartier de citron (facultatif)",
-    "steps": [
-      "Remuer délicatement tous les ingrédients dans un verre à mélange avec de la glace.",
-      "Verser dans le verre ; s’il est servi sur glace, prendre un highball."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q374",
-        "quantity": 45,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q787325",
-        "quantity": 90,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1375049",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.sauce-worcestershire",
-        "quantity": 2,
-        "unit": "dash",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.sauce-pimentee",
-        "quantity": null,
-        "unit": "to_taste",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5057832",
-        "quantity": null,
-        "unit": "to_taste",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q22915010",
-        "quantity": null,
-        "unit": "to_taste",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
     "seed_key": "iba.boulevardier",
     "name": "Boulevardier",
     "kind": "cocktail",
@@ -921,7 +2838,7 @@
         "note": null
       },
       {
-        "ingredient": "ing.campari",
+        "ingredient": "ing.bitter-rouge-italien",
         "quantity": 30,
         "unit": "ml",
         "is_optional": false,
@@ -931,61 +2848,6 @@
       {
         "ingredient": "ing.vermouth-rouge",
         "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.bramble",
-    "name": "Bramble",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.rocks",
-    "ice": "ice.crushed",
-    "garnish": "Tranche de citron et mûres (facultatif)",
-    "steps": [
-      "Frapper au shaker tous les ingrédients sauf la crème de mûre.",
-      "Filtrer sur glace pilée dans un verre rafraîchi.",
-      "Verser la crème de mûre en filet sur le dessus."
-    ],
-    "notes": null,
-    "credit": "IBA, New Era Drinks",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q959362",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1375049",
-        "quantity": 25,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.prep.sirop-simple",
-        "quantity": 12.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q26879673",
-        "quantity": 15,
         "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
@@ -1058,52 +2920,6 @@
         "ingredient": "ing.q542594",
         "quantity": 2,
         "unit": "dash",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.caipirinha",
-    "name": "Caipirinha",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "build",
-    "glass": "glass.rocks",
-    "ice": "ice.cracked",
-    "garnish": null,
-    "steps": [
-      "Écraser doucement le citron vert et le sucre au fond du verre.",
-      "Remplir de glace concassée, ajouter la cachaça et remuer."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q744729",
-        "quantity": 60,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q13195",
-        "quantity": 1,
-        "unit": "piece",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "coupé en petits quartiers"
-      },
-      {
-        "ingredient": "ing.sucre-blanc",
-        "quantity": 4,
-        "unit": "tsp",
         "is_optional": false,
         "is_garnish": false,
         "note": null
@@ -1202,7 +3018,7 @@
         "note": null
       },
       {
-        "ingredient": "ing.campari",
+        "ingredient": "ing.bitter-rouge-italien",
         "quantity": 10,
         "unit": "ml",
         "is_optional": false,
@@ -1259,68 +3075,6 @@
         "ingredient": "ing.q654895",
         "quantity": 2,
         "unit": "dash",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.champagne-cocktail",
-    "name": "Champagne Cocktail",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "other",
-    "method": "build",
-    "glass": "glass.flute",
-    "ice": "ice.none",
-    "garnish": "Zeste d’orange et cerise au marasquin",
-    "steps": [
-      "Déposer le morceau de sucre imbibé d’angostura au fond du verre.",
-      "Ajouter le cognac, puis le champagne bien frais en le versant doucement."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q134862",
-        "quantity": 90,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q284",
-        "quantity": 10,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q542594",
-        "quantity": 2,
-        "unit": "dash",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q68218896",
-        "quantity": null,
-        "unit": "drop",
-        "is_optional": true,
-        "is_garnish": false,
-        "note": "quelques gouttes de Grand Marnier"
-      },
-      {
-        "ingredient": "ing.sucre-en-morceaux",
-        "quantity": 1,
-        "unit": "piece",
         "is_optional": false,
         "is_garnish": false,
         "note": null
@@ -1499,60 +3253,6 @@
     ]
   },
   {
-    "seed_key": "iba.cosmopolitan",
-    "name": "Cosmopolitan",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.martini",
-    "ice": "ice.none",
-    "garnish": "Zeste de citron",
-    "steps": [
-      "Frapper tous les ingrédients au shaker avec des glaçons.",
-      "Filtrer dans un grand verre à martini."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.vodka-aromatisee-au-citron",
-        "quantity": 40,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q3539556",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5361217",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q865448",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
     "seed_key": "iba.cuba-libre",
     "name": "Cuba Libre",
     "kind": "cocktail",
@@ -1588,91 +3288,6 @@
       {
         "ingredient": "ing.q5361217",
         "quantity": 10,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.daiquiri",
-    "name": "Daiquiri",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.coupe",
-    "ice": "ice.none",
-    "garnish": null,
-    "steps": [
-      "Dans le shaker, remuer le rhum, le jus de citron vert et le sucre jusqu’à dissolution.",
-      "Ajouter les glaçons et frapper.",
-      "Filtrer dans une coupe rafraîchie."
-    ],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q3942613",
-        "quantity": 60,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5361217",
-        "quantity": 20,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.sucre-blanc",
-        "quantity": 2,
-        "unit": "barspoon",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.dark-n-stormy",
-    "name": "Dark ’n’ Stormy",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.highball",
-    "ice": "ice.cubes",
-    "garnish": "Quartier ou tranche de citron vert",
-    "steps": [
-      "Verser la ginger beer dans un highball rempli de glaçons.",
-      "Faire flotter le rhum sur le dessus."
-    ],
-    "notes": null,
-    "credit": "IBA, New Era Drinks",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q26869771",
-        "quantity": 60,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.ginger-beer",
-        "quantity": 100,
         "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
@@ -1743,98 +3358,6 @@
     ]
   },
   {
-    "seed_key": "iba.dry-martini",
-    "name": "Dry Martini",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "spirit_forward",
-    "method": "stir",
-    "glass": "glass.martini",
-    "ice": "ice.none",
-    "garnish": "Huiles d’un zeste de citron, ou olive verte",
-    "steps": [
-      "Remuer le gin et le vermouth dans un verre à mélange avec des glaçons.",
-      "Filtrer dans un verre à martini rafraîchi."
-    ],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q959362",
-        "quantity": 60,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q26877423",
-        "quantity": 10,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.espresso-martini",
-    "name": "Espresso Martini",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "other",
-    "method": "shake",
-    "glass": "glass.coupe",
-    "ice": "ice.none",
-    "garnish": "Trois grains de café",
-    "steps": [
-      "Frapper vivement tous les ingrédients au shaker avec des glaçons.",
-      "Filtrer dans une coupe rafraîchie."
-    ],
-    "notes": null,
-    "credit": "IBA, New Era Drinks",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q374",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q11303423",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.prep.sirop-simple",
-        "quantity": 10,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.cafe-expresso",
-        "quantity": 1,
-        "unit": "piece",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "serré"
-      }
-    ]
-  },
-  {
     "seed_key": "iba.fernandito",
     "name": "Fernandito",
     "kind": "cocktail",
@@ -1866,61 +3389,6 @@
         "ingredient": "ing.q134041",
         "quantity": null,
         "unit": "top",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.french-75",
-    "name": "French 75",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "fizz",
-    "method": "shake",
-    "glass": "glass.flute",
-    "ice": "ice.none",
-    "garnish": null,
-    "steps": [
-      "Frapper au shaker tous les ingrédients sauf le champagne.",
-      "Filtrer dans une flûte.",
-      "Compléter de champagne et remuer délicatement."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q959362",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1375049",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.prep.sirop-simple",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q134862",
-        "quantity": 60,
-        "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
         "note": null
@@ -2026,7 +3494,7 @@
     "category": null,
     "lines": [
       {
-        "ingredient": "ing.campari",
+        "ingredient": "ing.bitter-rouge-italien",
         "quantity": 45,
         "unit": "ml",
         "is_optional": false,
@@ -2037,60 +3505,6 @@
         "ingredient": "ing.q219059",
         "quantity": 120,
         "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.gin-basil-smash",
-    "name": "Gin Basil Smash",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.rocks",
-    "ice": "ice.cubes",
-    "garnish": null,
-    "steps": [
-      "Frapper énergiquement tous les ingrédients au shaker avec des glaçons.",
-      "Verser dans un verre rafraîchi."
-    ],
-    "notes": null,
-    "credit": "IBA, New Era Drinks",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q959362",
-        "quantity": 60,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1375049",
-        "quantity": 22.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.prep.sirop-simple",
-        "quantity": 22.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q38859",
-        "quantity": 10,
-        "unit": "leaf",
         "is_optional": false,
         "is_garnish": false,
         "note": null
@@ -2337,53 +3751,6 @@
         "quantity": 15,
         "unit": "ml",
         "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.horses-neck",
-    "name": "Horse’s Neck",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.highball",
-    "ice": "ice.cubes",
-    "garnish": "Long ruban de zeste de citron",
-    "steps": [
-      "Placer le ruban de zeste dans un highball avec des glaçons.",
-      "Verser le cognac et le ginger ale, puis remuer doucement.",
-      "Ajouter l’angostura si souhaité."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q284",
-        "quantity": 40,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1162763",
-        "quantity": 120,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q542594",
-        "quantity": 1,
-        "unit": "dash",
-        "is_optional": true,
         "is_garnish": false,
         "note": null
       }
@@ -2700,7 +4067,7 @@
         "note": null
       },
       {
-        "ingredient": "ing.campari",
+        "ingredient": "ing.bitter-rouge-italien",
         "quantity": 22.5,
         "unit": "ml",
         "is_optional": false,
@@ -2958,168 +4325,6 @@
     ]
   },
   {
-    "seed_key": "iba.mai-tai",
-    "name": "Mai Tai",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "tiki",
-    "method": "shake",
-    "glass": "glass.rocks",
-    "ice": "ice.cubes",
-    "garnish": "Lance d’ananas, feuilles de menthe et zeste de citron vert",
-    "steps": [
-      "Frapper tous les ingrédients au shaker avec des glaçons.",
-      "Verser dans un grand verre bas ou un highball."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.rhum-de-la-jamaique",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q83376",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q10223",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1939771",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5361217",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.prep.sirop-simple",
-        "quantity": 7.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.manhattan",
-    "name": "Manhattan",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "spirit_forward",
-    "method": "stir",
-    "glass": "glass.coupe",
-    "ice": "ice.none",
-    "garnish": "Cerise à cocktail",
-    "steps": [
-      "Remuer tous les ingrédients dans un verre à mélange avec des glaçons.",
-      "Filtrer dans une coupe rafraîchie."
-    ],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q2535077",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.vermouth-rouge",
-        "quantity": 20,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q542594",
-        "quantity": 1,
-        "unit": "dash",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.margarita",
-    "name": "Margarita",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.coupe",
-    "ice": "ice.none",
-    "garnish": "Demi-bord givré au sel (facultatif)",
-    "steps": [
-      "Frapper tous les ingrédients au shaker avec des glaçons.",
-      "Filtrer dans une coupe rafraîchie."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q122195",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q3539556",
-        "quantity": 20,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5361217",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
     "seed_key": "iba.martinez",
     "name": "Martinez",
     "kind": "cocktail",
@@ -3266,60 +4471,6 @@
     ]
   },
   {
-    "seed_key": "iba.mint-julep",
-    "name": "Mint Julep",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "spirit_forward",
-    "method": "build",
-    "glass": "glass.julep",
-    "ice": "ice.cracked",
-    "garnish": "Brin de menthe",
-    "steps": [
-      "Dans la timbale, écraser délicatement la menthe avec le sucre et l’eau.",
-      "Remplir de glace concassée, ajouter le bourbon et remuer jusqu’à ce que la timbale se couvre de givre."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q543127",
-        "quantity": 60,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q160114",
-        "quantity": 4,
-        "unit": "piece",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "brins"
-      },
-      {
-        "ingredient": "ing.sucre-glace",
-        "quantity": 1,
-        "unit": "tsp",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.eau-plate",
-        "quantity": 2,
-        "unit": "tsp",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
     "seed_key": "iba.missionarys-downfall",
     "name": "Missionary’s Downfall",
     "kind": "cocktail",
@@ -3390,69 +4541,6 @@
     ]
   },
   {
-    "seed_key": "iba.mojito",
-    "name": "Mojito",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.highball",
-    "ice": "ice.cubes",
-    "garnish": "Brins de menthe et tranche de citron vert",
-    "steps": [
-      "Écraser délicatement la menthe avec le sucre et le jus de citron vert.",
-      "Ajouter un trait d’eau gazeuse, remplir de glaçons et verser le rhum.",
-      "Compléter d’eau gazeuse et remuer légèrement."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q3942613",
-        "quantity": 45,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5361217",
-        "quantity": 20,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q160114",
-        "quantity": 6,
-        "unit": "piece",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "brins"
-      },
-      {
-        "ingredient": "ing.sucre-blanc",
-        "quantity": 2,
-        "unit": "tsp",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q264554",
-        "quantity": null,
-        "unit": "top",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
     "seed_key": "iba.monkey-gland",
     "name": "Monkey Gland",
     "kind": "cocktail",
@@ -3507,52 +4595,6 @@
     ]
   },
   {
-    "seed_key": "iba.moscow-mule",
-    "name": "Moscow Mule",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.mule",
-    "ice": "ice.cubes",
-    "garnish": "Tranche de citron vert",
-    "steps": [
-      "Dans un mug en cuivre rempli de glaçons, verser la vodka et la ginger beer.",
-      "Ajouter le jus de citron vert et remuer doucement."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q374",
-        "quantity": 45,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.ginger-beer",
-        "quantity": 120,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5361217",
-        "quantity": 10,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
     "seed_key": "iba.naked-and-famous",
     "name": "Naked and Famous",
     "kind": "cocktail",
@@ -3589,7 +4631,7 @@
         "note": null
       },
       {
-        "ingredient": "ing.q618238",
+        "ingredient": "ing.aperitif-amer-a-l-orange",
         "quantity": 22.5,
         "unit": "ml",
         "is_optional": false,
@@ -3599,49 +4641,6 @@
       {
         "ingredient": "ing.q5361217",
         "quantity": 22.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.negroni",
-    "name": "Negroni",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "spirit_forward",
-    "method": "build",
-    "glass": "glass.rocks",
-    "ice": "ice.cubes",
-    "garnish": "Demi-tranche d’orange",
-    "steps": ["Verser tous les ingrédients dans un verre rafraîchi rempli de glaçons.", "Remuer doucement."],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q959362",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.campari",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.vermouth-rouge",
-        "quantity": 30,
         "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
@@ -3784,115 +4783,6 @@
     ]
   },
   {
-    "seed_key": "iba.old-fashioned",
-    "name": "Old Fashioned",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "spirit_forward",
-    "method": "build",
-    "glass": "glass.rocks",
-    "ice": "ice.cubes",
-    "garnish": "Tranche ou zeste d’orange et cerise à cocktail",
-    "steps": [
-      "Imbiber le morceau de sucre d’angostura au fond du verre, ajouter quelques traits d’eau et écraser jusqu’à dissolution.",
-      "Remplir de glaçons, ajouter le whiskey et remuer doucement."
-    ],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q543127",
-        "quantity": 45,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.sucre-en-morceaux",
-        "quantity": 1,
-        "unit": "piece",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q542594",
-        "quantity": null,
-        "unit": "dash",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "quelques traits"
-      },
-      {
-        "ingredient": "ing.eau-plate",
-        "quantity": null,
-        "unit": "dash",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "quelques traits"
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.paloma",
-    "name": "Paloma",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.highball",
-    "ice": "ice.cubes",
-    "garnish": "Tranche de citron vert",
-    "steps": [
-      "Verser la tequila dans un highball et y presser le citron vert.",
-      "Ajouter les glaçons et le sel, puis compléter de soda au pamplemousse.",
-      "Remuer doucement."
-    ],
-    "notes": null,
-    "credit": "IBA, New Era Drinks",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q122195",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5361217",
-        "quantity": 5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.sel-fin",
-        "quantity": null,
-        "unit": "to_taste",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "une pincée"
-      },
-      {
-        "ingredient": "ing.soda-au-pamplemousse",
-        "quantity": 100,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
     "seed_key": "iba.paper-plane",
     "name": "Paper Plane",
     "kind": "cocktail",
@@ -3929,7 +4819,7 @@
         "note": null
       },
       {
-        "ingredient": "ing.q618238",
+        "ingredient": "ing.aperitif-amer-a-l-orange",
         "quantity": 30,
         "unit": "ml",
         "is_optional": false,
@@ -3985,115 +4875,6 @@
       {
         "ingredient": "ing.q219059",
         "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.penicillin",
-    "name": "Penicillin",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.rocks",
-    "ice": "ice.large_cube",
-    "garnish": "Tranches de gingembre confit",
-    "steps": [
-      "Écraser le gingembre frais dans le shaker.",
-      "Ajouter les autres ingrédients sauf le whisky d’Islay, frapper avec des glaçons et filtrer finement sur un gros glaçon.",
-      "Faire flotter le whisky d’Islay sur le dessus."
-    ],
-    "notes": null,
-    "credit": "IBA, New Era Drinks",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q382947",
-        "quantity": 60,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q902887",
-        "quantity": 7.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1375049",
-        "quantity": 22.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.prep.sirop-de-miel",
-        "quantity": 22.5,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q15046077",
-        "quantity": 2,
-        "unit": "slice",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "2 ou 3 fines tranches, frais"
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.pina-colada",
-    "name": "Piña Colada",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "tiki",
-    "method": "blend",
-    "glass": "glass.hurricane",
-    "ice": "ice.crushed",
-    "garnish": "Tranche d’ananas et cerise à cocktail",
-    "steps": [
-      "Mixer tous les ingrédients avec de la glace.",
-      "Verser dans un grand verre et servir avec des pailles."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q3942613",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.creme-de-coco",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q138541982",
-        "quantity": 50,
         "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
@@ -4223,115 +5004,6 @@
         "is_optional": false,
         "is_garnish": false,
         "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.planters-punch",
-    "name": "Planter’s Punch",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "punch",
-    "method": "build",
-    "glass": "glass.rocks",
-    "ice": "ice.cubes",
-    "garnish": "Zeste d’orange",
-    "steps": [
-      "Verser tous les ingrédients directement dans un petit gobelet ou un verre en terre cuite.",
-      "Allonger au goût avec de l’eau, de la glace ou des jus frais."
-    ],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.rhum-de-la-jamaique",
-        "quantity": 45,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q5361217",
-        "quantity": 15,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.jus-de-canne-a-sucre",
-        "quantity": 30,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.porn-star-martini",
-    "name": "Porn Star Martini",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.coupe",
-    "ice": "ice.none",
-    "garnish": "Demi-fruit de la passion sucré",
-    "steps": [
-      "Frapper au shaker tous les ingrédients sauf le champagne.",
-      "Filtrer finement dans une grande coupe rafraîchie.",
-      "Servir le champagne à part, dans un petit verre."
-    ],
-    "notes": null,
-    "credit": "IBA, New Era Drinks",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.vodka-aromatisee-a-la-vanille",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.liqueur-de-fruit-de-la-passion",
-        "quantity": 20,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.puree-de-fruit-de-la-passion",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q3492989",
-        "quantity": 2,
-        "unit": "barspoon",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q134862",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": true,
-        "is_garnish": false,
-        "note": "servi à part"
       }
     ]
   },
@@ -4779,57 +5451,6 @@
     ]
   },
   {
-    "seed_key": "iba.sex-on-the-beach",
-    "name": "Sex on the Beach",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.highball",
-    "ice": "ice.cubes",
-    "garnish": "Demi-tranche d’orange",
-    "steps": ["Monter tous les ingrédients dans un highball rempli de glaçons."],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q374",
-        "quantity": 40,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.schnapps-a-la-peche",
-        "quantity": 20,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q219059",
-        "quantity": 40,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q865448",
-        "quantity": 40,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
     "seed_key": "iba.sherry-cobbler",
     "name": "Sherry Cobbler",
     "kind": "cocktail",
@@ -4886,52 +5507,6 @@
         "ingredient": "ing.q1093742",
         "quantity": 0.5,
         "unit": "slice",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.sidecar",
-    "name": "Sidecar",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "sour",
-    "method": "shake",
-    "glass": "glass.coupe",
-    "ice": "ice.none",
-    "garnish": null,
-    "steps": [
-      "Frapper tous les ingrédients au shaker avec des glaçons.",
-      "Filtrer dans une coupe rafraîchie."
-    ],
-    "notes": null,
-    "credit": "IBA, The Unforgettables",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q284",
-        "quantity": 50,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q3539556",
-        "quantity": 20,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1375049",
-        "quantity": 20,
-        "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
         "note": null
@@ -5149,52 +5724,6 @@
     ]
   },
   {
-    "seed_key": "iba.spritz",
-    "name": "Spritz",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.wine",
-    "ice": "ice.cubes",
-    "garnish": "Tranche d’orange",
-    "steps": [
-      "Monter le prosecco, l’Aperol et le trait d’eau gazeuse dans un verre à vin rempli de glaçons.",
-      "Remuer doucement."
-    ],
-    "notes": null,
-    "credit": "IBA, New Era Drinks",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.prosecco",
-        "quantity": 90,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q618238",
-        "quantity": 60,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q264554",
-        "quantity": null,
-        "unit": "top",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": "un trait"
-      }
-    ]
-  },
-  {
     "seed_key": "iba.stinger",
     "name": "Stinger",
     "kind": "cocktail",
@@ -5289,52 +5818,6 @@
         "ingredient": "ing.ginger-beer",
         "quantity": null,
         "unit": "top",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      }
-    ]
-  },
-  {
-    "seed_key": "iba.tequila-sunrise",
-    "name": "Tequila Sunrise",
-    "kind": "cocktail",
-    "source": "seed_iba",
-    "family": "highball",
-    "method": "build",
-    "glass": "glass.highball",
-    "ice": "ice.cubes",
-    "garnish": "Demi-tranche ou zeste d’orange",
-    "steps": [
-      "Verser la tequila et le jus d’orange dans un highball rempli de glaçons.",
-      "Ajouter la grenadine qui coule au fond pour l’effet de lever de soleil, sans remuer."
-    ],
-    "notes": null,
-    "credit": "IBA, Contemporary Classics",
-    "yield_ml": null,
-    "ingredient_key": null,
-    "category": null,
-    "lines": [
-      {
-        "ingredient": "ing.q122195",
-        "quantity": 45,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q219059",
-        "quantity": 90,
-        "unit": "ml",
-        "is_optional": false,
-        "is_garnish": false,
-        "note": null
-      },
-      {
-        "ingredient": "ing.q1136498",
-        "quantity": 15,
-        "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
         "note": null

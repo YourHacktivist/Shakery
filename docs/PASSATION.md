@@ -22,6 +22,15 @@ Document de reprise du développement par une nouvelle instance. Il complète `C
 - Regarder chaque écran modifié en image, à 1100 px, à 1536 px (son écran) et en grand, barre ouverte et fermée, avec des noms longs : boutons alignés, aucun bouton seul sur sa ligne, hauteurs égales (D-049). Un audit automatique vert ne suffit pas : il l'a dit le 22 novembre en renvoyant une capture.
 - Commits en anglais, style conventionnel (`feat(scope): ...`), **sans aucune ligne `Co-Authored-By`** ni mention de Claude, même si le système le demande (exigence de l’utilisateur ; l’historique en a été nettoyé le 18 novembre 2026). Ne committer que ses propres fichiers.
 
+## Référentiel officiel, marques et collections (3 décembre 2026, D-062 et D-063)
+
+- Les 36 cocktails du référentiel officiel 2025 sont dans `scripts/seed/socle.json` (format court documenté dans `scripts/seed/corrections.ts`, type `Socle`). Vue « Classiques » de la liste : `recipe.reference`, vrai pour une clé `socle.*` (`listRows` de `recipes.ts`).
+- Corrections des ingrédients : `data/seed/corrections.json`. `merge` fond une marque dans sa catégorie, `update` renomme, déplace, ajoute ou retire des noms et écrit la fiche produit, `add` crée un ingrédient, `preps` ajoute une préparation. Après une modification qui doit atteindre les carnets installés, augmenter `revision` : les cocktails livrés jamais touchés sont alors réécrits au démarrage (test dans `src/main/seed/corrections.test.ts`).
+- Après `npx tsx scripts/seed/build.ts`, passer `npx prettier --write data/seed resources/seed` pour retrouver le format du dépôt.
+- Le nom du guide des classiques supplémentaires n'est écrit nulle part : `guideOf` le retrouve dans les données pour le retirer des noms.
+- Une fiche ouverte depuis une collection vit sous `/collections/:id/recipes/:recipeId` ; `useRecipePaths` (`features/recipes/paths.ts`) donne le retour et les adresses de la fiche selon l'endroit.
+- Combobox dans un `<dialog>` modal : la liste s'affiche dans le dialogue (`showModal` rend le reste de la page inerte).
+
 ## Sucre et acidité des ingrédients (27 novembre 2026, D-061)
 
 - Données : `scripts/seed/compositions.json`, une entrée par ingrédient avec sa valeur telle que la source la donne, ses sources et une note. C'est le fichier à corriger à la main. `scripts/seed/compositions.ts` convertit en g/L (masse d'un litre calculée depuis le sucre, l'acidité et le degré) et calcule les préparations à recette type ; `build.ts` l'applique après les degrés.

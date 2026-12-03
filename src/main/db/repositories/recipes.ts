@@ -3,7 +3,7 @@
  * statuses, variants, soft delete with undo, quick ideas. A preparation is also an ingredient,
  * and may not use itself, directly or through a chain.
  */
-import { and, asc, desc, eq, inArray, isNotNull, isNull, or } from 'drizzle-orm'
+import { and, asc, desc, eq, inArray, isNotNull, isNull, or, sql } from 'drizzle-orm'
 import { missingIngredients } from '../../../core/availability'
 import { normalizeName } from '../../../core/normalize'
 import {
@@ -84,6 +84,7 @@ export class RecipeRepository {
         kind: recipes.kind,
         status: recipes.status,
         origin: recipes.origin,
+        reference: sql<number>`${recipes.seedKey} LIKE 'socle.%'`.mapWith((value: number) => value === 1),
         family: recipes.family,
         method: recipes.method,
         version: recipes.version,

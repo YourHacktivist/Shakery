@@ -251,6 +251,8 @@ export const recipeSummarySchema = z
     kind: z.enum(['cocktail', 'prep']),
     status: z.enum(STATUS_VALUES),
     origin: z.enum(ORIGIN_VALUES),
+    /** One of the 36 cocktails of the official reference list (« Cocktails de référence » 2025, D-062). */
+    reference: z.boolean(),
     family: z.enum(FAMILY_VALUES).nullable(),
     method: z.enum(METHOD_VALUES).nullable(),
     version: z.number().int(),

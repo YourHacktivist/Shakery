@@ -5,10 +5,11 @@ import type { RecipeSummary } from '@shared/domain/catalog'
 import type { RecipeFacets } from '@shared/domain/facets'
 
 /**
- * What the list shows before any filter: the recipes of the user (every origin but the classics),
- * the classics, the favourites or what the bar can make. `all` is every recipe, for the code only.
+ * What the list shows before any filter. Cocktails and preparations never share a view: the
+ * creations of the user, every cocktail (« Tous »), the reference classics of the IBA, the
+ * preparations, the favourites or what the bar can make. `all` is every recipe, for the code only.
  */
-export type View = 'mine' | 'classics' | 'favorites' | 'makeable' | 'all'
+export type View = 'mine' | 'cocktails' | 'classics' | 'preps' | 'favorites' | 'makeable' | 'all'
 export type Sort = 'activity' | 'name' | 'rating'
 
 export type FilterValues = {
@@ -78,10 +79,21 @@ export function isClassic(recipe: Pick<RecipeSummary, 'origin'>): boolean {
   return recipe.origin === 'classic'
 }
 
-/** Number of creations and of classics, for the choices of the view. */
-export function countByOrigin(recipes: readonly RecipeSummary[]): { mine: number; classics: number } {
-  const classics = recipes.filter(isClassic).length
-  return { mine: recipes.length - classics, classics }
+export type ViewCounts = { mine: number; cocktails: number; classics: number; preps: number }
+
+/** Number of recipes in the views that show one, for the choices of the view. */
+export function countByOrigin(recipes: readonly RecipeSummary[]): ViewCounts {
+  const counts = { mine: 0, cocktails: 0, classics: 0, preps: 0 }
+  for (const recipe of recipes) {
+    if (recipe.kind === 'prep') {
+      counts.preps += 1
+      continue
+    }
+    counts.cocktails += 1
+    if (!isClassic(recipe)) counts.mine += 1
+    else if (recipe.reference) counts.classics += 1
+  }
+  return counts
 }
 
 /** What the filters read beside the summaries; absent while it loads. */
@@ -93,17 +105,20 @@ export type FilterData = {
 const collator = new Intl.Collator('fr', { sensitivity: 'base', numeric: true })
 
 function inView(recipe: RecipeSummary, view: View): boolean {
+  if (view === 'all') return true
+  if (view === 'preps') return recipe.kind === 'prep'
+  if (recipe.kind === 'prep') return false
   switch (view) {
     case 'mine':
       return !isClassic(recipe)
+    case 'cocktails':
+      return true
     case 'classics':
-      return isClassic(recipe)
+      return isClassic(recipe) && recipe.reference
     case 'favorites':
       return recipe.isFavorite
     case 'makeable':
       return recipe.missingIngredientIds.length === 0
-    case 'all':
-      return true
   }
 }
 

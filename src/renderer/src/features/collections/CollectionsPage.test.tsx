@@ -1,6 +1,7 @@
 import { screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { beforeEach, describe, expect, it } from 'vitest'
+import { useRecipePaths } from '@renderer/features/recipes/paths'
 import { fr } from '@renderer/i18n/fr'
 import { installShakery, renderRoutes, type FakeShakery } from '@renderer/test/shakery'
 import type { CollectionDetail, CollectionSummary } from '@shared/domain/workshop'
@@ -9,6 +10,12 @@ import { CollectionPage } from './CollectionPage'
 import { CollectionsPage } from './CollectionsPage'
 
 const t = fr.workshop.collections
+
+/** Stands for the recipe page: where its way back leads, and under which name. */
+function RecipeProbe() {
+  const paths = useRecipePaths()
+  return <p>{`${paths.backLabel} → ${paths.back} · ${paths.edit('negroni')}`}</p>
+}
 
 const SUMMARY: CollectionSummary = {
   id: 'c1',
@@ -93,5 +100,20 @@ describe('CollectionsPage', () => {
       expect(api.collections.exportPdf).toHaveBeenCalledWith({ id: 'c1' })
     })
     expect(await screen.findByText(t.exported)).toBeDefined()
+  })
+
+  it('opens a recipe under the collection, with the way back to it (D-063)', async () => {
+    const user = userEvent.setup()
+    renderRoutes(
+      [
+        { path: '/collections/:id', element: <CollectionPage /> },
+        { path: '/collections/:collectionId/recipes/:id', element: <RecipeProbe /> },
+      ],
+      '/collections/c1',
+    )
+    await user.click(await screen.findByRole('link', { name: 'Negroni' }))
+    expect(
+      await screen.findByText('Carte d’hiver → /collections/c1 · /collections/c1/recipes/negroni/edit'),
+    ).toBeDefined()
   })
 })

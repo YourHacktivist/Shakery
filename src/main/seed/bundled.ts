@@ -7,6 +7,7 @@
  */
 import { readFileSync } from 'node:fs'
 import categories from '../../../data/seed/categories.json'
+import corrections from '../../../data/seed/corrections.json'
 import glasses from '../../../data/seed/glasses.json'
 import ice from '../../../data/seed/ice.json'
 import ingredients from '../../../data/seed/ingredients.json'
@@ -22,6 +23,7 @@ export const BUNDLED_SEED: SeedData = {
   ice: ice,
   ingredients: ingredients as SeedData['ingredients'],
   recipes: recipes as SeedData['recipes'],
+  corrections,
 }
 
 /** The bundled seed followed by the classics read from `file` (validated by loadSeedData). */

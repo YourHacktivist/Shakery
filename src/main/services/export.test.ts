@@ -70,9 +70,9 @@ describe('full export then import', () => {
   it('gives the notebook back in a new install, classics changes and photos included', async () => {
     const source = install(1)
     const recipes = recipesOf(source.db, source.ids)
-    const negroni = idOf(source.db, 'iba.negroni')
-    const daiquiri = idOf(source.db, 'iba.daiquiri')
-    const manhattan = idOf(source.db, 'iba.manhattan')
+    const negroni = idOf(source.db, 'socle.negroni')
+    const daiquiri = idOf(source.db, 'socle.daiquiri')
+    const manhattan = idOf(source.db, 'socle.manhattan')
     const detail = recipes.get(negroni)
     const {
       id: _id,
@@ -145,7 +145,7 @@ describe('full export then import', () => {
     )
 
     const after = recipesOf(target.db, target.ids)
-    const targetNegroni = idOf(target.db, 'iba.negroni')
+    const targetNegroni = idOf(target.db, 'socle.negroni')
     const imported = after.get(targetNegroni)
     expect(imported).toMatchObject({ version: 2, notes: 'Mon twist : vermouth plus sec' })
     expect(imported.lines).toHaveLength(detail.lines.length)
@@ -159,8 +159,8 @@ describe('full export then import', () => {
       ),
     )
     for (const line of firstVersion.lines) expect(known.has(line.ingredientId)).toBe(true)
-    expect(after.get(idOf(target.db, 'iba.daiquiri')).isFavorite).toBe(true)
-    expect(() => after.get(idOf(target.db, 'iba.manhattan'))).toThrow()
+    expect(after.get(idOf(target.db, 'socle.daiquiri')).isFavorite).toBe(true)
+    expect(() => after.get(idOf(target.db, 'socle.manhattan'))).toThrow()
     expect(after.get(own.id).name).toBe('Rhubarbe du soir')
     const photo = target.db.$client
       .prepare('SELECT photo_path AS photo FROM recipes WHERE id = ?')
@@ -195,7 +195,7 @@ describe('full export then import', () => {
     expect(indexed.n).toBe(SEED.recipes.length)
     const manhattanHere = target.db.$client
       .prepare("SELECT COUNT(*) AS n FROM search_index WHERE entity_type = 'recipe' AND entity_id = ?")
-      .get(idOf(target.db, 'iba.manhattan')) as { n: number }
+      .get(idOf(target.db, 'socle.manhattan')) as { n: number }
     expect(manhattanHere.n).toBe(0)
     const imports = new SearchRepository(target.db)
     expect(imports.searchNotes('plus rond')[0]?.entityType).toBe('tasting_note')
@@ -226,8 +226,8 @@ describe('full export then import', () => {
   it('leaves a classic changed on both sides to the chosen strategy', async () => {
     const source = install(3)
     const target = install(4)
-    recipesOf(source.db, source.ids).setFavorite(idOf(source.db, 'iba.negroni'), true)
-    recipesOf(target.db, target.ids).setStatus(idOf(target.db, 'iba.negroni'), 'testing')
+    recipesOf(source.db, source.ids).setFavorite(idOf(source.db, 'socle.negroni'), true)
+    recipesOf(target.db, target.ids).setStatus(idOf(target.db, 'socle.negroni'), 'testing')
     const bundle = await buildExport(
       source.db,
       { kind: 'full' },
@@ -238,7 +238,7 @@ describe('full export then import', () => {
 
     const media = new Map<string, Buffer>()
     await applyImport(target.db, { data, media }, { strategy: 'ignore', ids: target.ids, mediaRoot: dir })
-    const kept = recipesOf(target.db, target.ids).get(idOf(target.db, 'iba.negroni'))
+    const kept = recipesOf(target.db, target.ids).get(idOf(target.db, 'socle.negroni'))
     expect(kept).toMatchObject({ status: 'testing', isFavorite: false })
 
     await applyImport(target.db, { data, media }, { strategy: 'duplicate', ids: target.ids, mediaRoot: dir })
@@ -249,10 +249,10 @@ describe('full export then import', () => {
     const seedKeys = target.db.$client
       .prepare("SELECT seed_key FROM recipes WHERE name = 'Negroni' ORDER BY seed_key")
       .all() as Array<{ seed_key: string | null }>
-    expect(seedKeys.map((r) => r.seed_key)).toEqual([null, 'iba.negroni'])
+    expect(seedKeys.map((r) => r.seed_key)).toEqual([null, 'socle.negroni'])
 
     await applyImport(target.db, { data, media }, { strategy: 'replace', ids: target.ids, mediaRoot: dir })
-    expect(recipesOf(target.db, target.ids).get(idOf(target.db, 'iba.negroni'))).toMatchObject({
+    expect(recipesOf(target.db, target.ids).get(idOf(target.db, 'socle.negroni'))).toMatchObject({
       status: 'final',
       isFavorite: true,
     })

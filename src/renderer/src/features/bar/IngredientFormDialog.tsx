@@ -6,6 +6,7 @@ import { Checkbox } from '@renderer/components/Checkbox'
 import { Dialog } from '@renderer/components/Dialog'
 import { Input } from '@renderer/components/Input'
 import { Select } from '@renderer/components/Select'
+import { Textarea } from '@renderer/components/Textarea'
 import { toast } from '@renderer/components/Toast'
 import { leafCategoryGroups } from '@renderer/features/shared/categories'
 import {
@@ -215,6 +216,15 @@ function IngredientForm({
         <CommaListField control={control} name="aliases" label={tf.aliases} description={tf.aliasesHint} />
         <CommaListField control={control} name="flavorTags" label={tf.flavors} description={tf.flavorsHint} />
       </div>
+      <Textarea
+        label={tf.description}
+        description={tf.descriptionHint}
+        rows={4}
+        maxLength={4000}
+        {...register('description', {
+          setValueAs: (value: string | null) => (value === null || value.trim() === '' ? null : value.trim()),
+        })}
+      />
       <AllergenField control={control} name="allergens" label={tf.allergens} />
       <Checkbox {...register('isStaple')} label={tf.staple} />
       {failure ? (

@@ -9,8 +9,10 @@ export type SceneId = ScreenId | 'detail' | 'editor' | 'guide' | 'prepare'
 
 export function sceneOf(pathname: string): SceneId {
   if (pathname === '/guide') return 'guide'
-  if (pathname === '/recipes/new' || /^\/recipes\/[^/]+\/edit$/.test(pathname)) return 'editor'
-  if (/^\/recipes\/[^/]+$/.test(pathname)) return 'detail'
+  // A recipe opened from a collection keeps its address under it (D-063).
+  const recipe = pathname.replace(/^\/collections\/[^/]+(?=\/recipes\/)/, '')
+  if (recipe === '/recipes/new' || /^\/recipes\/[^/]+\/edit$/.test(recipe)) return 'editor'
+  if (/^\/recipes\/[^/]+$/.test(recipe)) return 'detail'
   return NAV_ITEMS[activeNavIndex(pathname)]?.id ?? 'home'
 }
 

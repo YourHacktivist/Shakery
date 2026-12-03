@@ -34,9 +34,17 @@ export const recipes = topic(
     f.view,
     item(
       f.mine,
-      'Affiche les créations, soit toutes les fiches qui ne sont pas des classiques. La page s’ouvre sur cette vue, et le nombre de fiches suit son nom.',
+      'Affiche les cocktails créés dans le carnet, sans les classiques ni les préparations. La page s’ouvre sur cette vue, et le nombre de fiches suit son nom.',
     ),
-    item(f.classics, 'Affiche les recettes classiques livrées avec Shakery, avec leur nombre.'),
+    item(
+      f.cocktails,
+      'Affiche tous les cocktails : créations, classiques de référence et autres recettes livrées avec Shakery.',
+    ),
+    item(
+      f.classics,
+      'Affiche les 36 cocktails du référentiel officiel « Cocktails de référence » (édition 2025), sous leur nom d’origine, avec les doses, le verre et la garniture du document.',
+    ),
+    item(f.preps, 'Affiche les préparations (sirops, cordiaux, infusions), rangées à part des cocktails.'),
     item(f.favorites, 'Affiche les fiches marquées d’une étoile.'),
     item(
       f.makeable,
@@ -122,8 +130,16 @@ export const recipes = topic(
       'La vue Créations ne compte encore aucune fiche. Idée rapide ou Nouvelle fiche crée la première, et Parcourir les classiques ouvre la vue Classiques.',
     ),
     item(
+      list.emptyView.cocktails.title,
+      'Tous les cocktails du carnet ont été supprimés. Ils restent dans la corbeille des paramètres jusqu’à ce qu’elle soit vidée.',
+    ),
+    item(
       list.emptyView.classics.title,
-      'Les recettes classiques supprimées n’apparaissent plus. Elles restent dans la corbeille des paramètres jusqu’à ce qu’elle soit vidée.',
+      'Les cocktails du référentiel officiel supprimés n’apparaissent plus. Ils restent dans la corbeille des paramètres jusqu’à ce qu’elle soit vidée.',
+    ),
+    item(
+      list.emptyView.preps.title,
+      'Aucune fiche de type Préparation. Un sirop, un cordial ou une infusion se crée avec Nouvelle fiche, type Préparation.',
     ),
     item(
       list.emptyView.favorites.title,

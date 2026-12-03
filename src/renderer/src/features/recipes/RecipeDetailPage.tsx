@@ -34,6 +34,7 @@ import { StatusDot } from '@renderer/components/StatusBadge'
 import { toast } from '@renderer/components/Toast'
 import { ComputedPanel } from '@renderer/features/recipes/ComputedPanel'
 import { detailToInput, formatDose } from '@renderer/features/recipes/model'
+import { useRecipePaths } from '@renderer/features/recipes/paths'
 import { RecipePhoto } from '@renderer/features/recipes/RecipePhoto'
 import { RecipeTastingNote } from '@renderer/features/recipes/RecipeTastingNote'
 import { ShareRecipeDialog } from '@renderer/features/recipes/ShareRecipeDialog'
@@ -77,6 +78,7 @@ const statusOptions = STATUS_VALUES.map((value) => ({ value, label: display.stat
 export function RecipeDetailPage() {
   const { id = '' } = useParams()
   const recipe = useRecipe(id)
+  const paths = useRecipePaths()
   const loaded = recipe.data?.id
   // Opened recipes rank higher in the search (section 12.1).
   useEffect(() => {
@@ -96,7 +98,7 @@ export function RecipeDetailPage() {
         title={td.notFound}
         className="mx-auto min-h-[320px] max-w-page p-8"
         action={
-          <Link to="/recipes" className="text-body font-semibold text-accent-soft hover:text-accent">
+          <Link to={paths.back} className="text-body font-semibold text-accent-soft hover:text-accent">
             {td.backToList}
           </Link>
         }
@@ -112,6 +114,7 @@ export function RecipeDetailPage() {
  */
 function RecipeDetailView({ recipe }: { recipe: RecipeDetail }) {
   const navigate = useNavigate()
+  const paths = useRecipePaths()
   const queryClient = useQueryClient()
   const ingredients = useIngredients()
   const glasses = useGlasses()
@@ -163,7 +166,7 @@ function RecipeDetailView({ recipe }: { recipe: RecipeDetail }) {
       { id: recipe.id },
       {
         onSuccess: () => {
-          void navigate('/recipes')
+          void navigate(paths.back)
           toast.undo(td.deleted(recipe.name), () => {
             restoreRecipe(queryClient, recipe.id).then((restored) => {
               toast.show({ message: td.restored(restored.name) })
@@ -178,11 +181,11 @@ function RecipeDetailView({ recipe }: { recipe: RecipeDetail }) {
   return (
     <div className="@container mx-auto flex w-full max-w-page flex-col">
       <Link
-        to="/recipes"
+        to={paths.back}
         className="inline-flex w-fit items-center gap-1.5 rounded-md text-small font-medium text-fg-secondary hover:text-fg"
       >
         <ArrowLeft size={14} aria-hidden="true" />
-        {td.back}
+        {paths.backLabel}
       </Link>
 
       <header className="flex flex-col border-b border-border pt-3.5 pb-5">
@@ -248,7 +251,7 @@ function RecipeDetailView({ recipe }: { recipe: RecipeDetail }) {
               <span>
                 {`${td.variantOf} `}
                 <Link
-                  to={`/recipes/${parent.id}`}
+                  to={paths.detail(parent.id)}
                   className="font-semibold text-accent-soft transition-colors duration-150 hover:text-accent"
                 >
                   {parent.name}
@@ -268,7 +271,7 @@ function RecipeDetailView({ recipe }: { recipe: RecipeDetail }) {
         <div data-row="actions" className="mt-4 flex flex-wrap items-center gap-2">
           <Button
             icon={<Pencil size={16} aria-hidden="true" />}
-            onClick={() => void navigate(`/recipes/${recipe.id}/edit`)}
+            onClick={() => void navigate(paths.edit(recipe.id))}
           >
             {td.edit}
           </Button>
@@ -758,6 +761,7 @@ function VariantDialog({
 function VariantForm({ recipe, onClose }: { recipe: RecipeDetail; onClose: () => void }) {
   const tv = td.variantDialog
   const navigate = useNavigate()
+  const paths = useRecipePaths()
   const createVariant = useCreateVariant()
   const [name, setName] = useState(tv.defaultName(recipe.name))
   const empty = name.trim() === ''
@@ -774,7 +778,7 @@ function VariantForm({ recipe, onClose }: { recipe: RecipeDetail; onClose: () =>
             onSuccess: (variant) => {
               onClose()
               toast.show({ message: tv.created(variant.name) })
-              void navigate(`/recipes/${variant.id}`)
+              void navigate(paths.detail(variant.id))
             },
             onError: notifyError,
           },

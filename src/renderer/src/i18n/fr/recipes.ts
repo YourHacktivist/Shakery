@@ -172,7 +172,9 @@ export const recipes = {
       allFamilies: 'Toutes familles',
       view: 'Fiches affichées',
       mine: 'Créations',
+      cocktails: 'Tous',
       classics: 'Classiques',
+      preps: 'Préparations',
       favorites: 'Favoris',
       makeable: 'Réalisables',
       method: 'Méthode',
@@ -211,7 +213,8 @@ export const recipes = {
     favorite: 'Favori',
     noFamily: 'Sans famille',
     openHint: 'Entrée ou double-clic ouvre la fiche sélectionnée.',
-    classicsNote: 'Les recettes classiques sont rangées dans leur propre onglet.',
+    classicsNote:
+      'Les 36 cocktails du référentiel officiel sont dans Classiques, toutes les autres recettes livrées dans Tous.',
     browseClassics: 'Parcourir les classiques',
     empty: {
       title: 'Aucune fiche pour l’instant',
@@ -224,9 +227,18 @@ export const recipes = {
         description: (shortcut: string) =>
           `Une idée se note en quelques secondes avec ${shortcut}. Nouvelle fiche ouvre l’éditeur complet, avec les doses et les étapes.`,
       },
+      cocktails: {
+        title: 'Aucun cocktail dans le carnet',
+        description: 'Les cocktails supprimés n’apparaissent plus dans cette liste.',
+      },
       classics: {
         title: 'Aucun classique dans le carnet',
-        description: 'Les recettes classiques supprimées n’apparaissent plus dans cette liste.',
+        description: 'Les cocktails du référentiel officiel supprimés n’apparaissent plus dans cette liste.',
+      },
+      preps: {
+        title: 'Aucune préparation pour l’instant',
+        description:
+          'Une fiche de type Préparation (sirop, cordial, infusion) apparaît ici, à part des cocktails.',
       },
       favorites: {
         title: 'Aucun favori pour l’instant',

@@ -141,6 +141,11 @@ export function Combobox({
   const [query, setQuery] = useState<string | null>(null)
   /** Value of the highlighted item of the list (cmdk value). */
   const [highlighted, setHighlighted] = useState('')
+  /**
+   * The open modal <dialog> holding the field, if any: the list goes inside it, since showModal
+   * makes the rest of the page inert (no wheel, no click) and keeps it under the top layer.
+   */
+  const [container, setContainer] = useState<HTMLElement | null>(null)
 
   const indexed = useMemo<IndexedOption[]>(
     () =>
@@ -177,6 +182,7 @@ export function Combobox({
   }
 
   function openList(text: string | null) {
+    setContainer(frameRef.current?.closest('dialog') ?? null)
     setHighlighted(firstValue(text))
     setOpen(true)
   }
@@ -268,7 +274,7 @@ export function Combobox({
               <ChevronsUpDown size={16} aria-hidden="true" className="shrink-0 text-fg-muted" />
             </div>
           </Popover.Anchor>
-          <Popover.Portal>
+          <Popover.Portal container={container ?? undefined}>
             <Popover.Content
               id={listboxId}
               align="start"

@@ -27,6 +27,7 @@ function summary(id: string, name: string, extra: Partial<RecipeSummary> = {}): 
     version: 2,
     isFavorite: false,
     updatedAt: 1_000,
+    reference: false,
     missingIngredientIds: [],
     ...extra,
   }

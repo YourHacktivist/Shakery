@@ -1,6 +1,6 @@
 import { ArrowDown, ArrowUp, ScrollText, Trash2 } from 'lucide-react'
 import { useMemo, useState, type CSSProperties } from 'react'
-import { Link } from 'react-router'
+import { Link, useParams } from 'react-router'
 import { IconButton } from '@renderer/components/Button'
 import { Combobox } from '@renderer/components/Combobox'
 import { EmptyState } from '@renderer/components/EmptyState'
@@ -115,6 +115,8 @@ function ItemRow({
   last: boolean
   onMove: (step: -1 | 1) => void
 }) {
+  // The recipe opens under the collection, which stays the active screen (D-063).
+  const { id: collectionId = '' } = useParams()
   const update = useUpdateCollectionItem()
   const remove = useRemoveCollectionItem()
   const restore = useRestoreCollectionItem()
@@ -137,7 +139,7 @@ function ItemRow({
       <div className="flex min-w-0 flex-1 basis-48 items-center gap-2">
         {item.recipeId ? (
           <Link
-            to={`/recipes/${item.recipeId}`}
+            to={`/collections/${collectionId}/recipes/${item.recipeId}`}
             className="truncate rounded-sm text-body font-semibold text-fg transition-colors duration-150 hover:text-accent-soft"
           >
             {item.title}

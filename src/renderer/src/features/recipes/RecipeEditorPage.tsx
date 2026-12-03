@@ -31,6 +31,7 @@ import { NumberWithUnit } from '@renderer/components/NumberWithUnit'
 import { SegmentedControl } from '@renderer/components/SegmentedControl'
 import { Select, type SelectGroup, type SelectOption } from '@renderer/components/Select'
 import { toast } from '@renderer/components/Toast'
+import { useRecipePaths } from '@renderer/features/recipes/paths'
 import { ComputedPanel } from '@renderer/features/recipes/ComputedPanel'
 import { CreateIngredientDialog } from '@renderer/features/recipes/CreateIngredientDialog'
 import {
@@ -141,6 +142,7 @@ type Creating = { index: number; name: string }
 
 function RecipeEditor({ recipe }: { recipe: RecipeDetail | null }) {
   const navigate = useNavigate()
+  const paths = useRecipePaths()
   const ingredients = useIngredients()
   const categories = useCategories()
   const glasses = useGlasses()
@@ -230,7 +232,7 @@ function RecipeEditor({ recipe }: { recipe: RecipeDetail | null }) {
           .catch(notifyError)
       }
       toast.show({ message: te.saved(saved.name, fr.components.display.version(saved.version)) })
-      void navigate(`/recipes/${saved.id}`, { replace: true })
+      void navigate(paths.detail(saved.id), { replace: true })
     } catch (error) {
       allowLeave.current = false
       notifyError(error)
@@ -266,7 +268,7 @@ function RecipeEditor({ recipe }: { recipe: RecipeDetail | null }) {
           <div className="flex shrink-0 items-center gap-3">
             <Button
               variant="ghost"
-              onClick={() => void navigate(recipe ? `/recipes/${recipe.id}` : '/recipes')}
+              onClick={() => void navigate(recipe ? paths.detail(recipe.id) : paths.back)}
             >
               {te.cancel}
             </Button>

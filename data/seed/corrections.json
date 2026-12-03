@@ -1,0 +1,492 @@
+{
+  "_comment": "Corrections du référentiel d'ingrédients (D-062), appliquées par scripts/seed/build.ts et, au démarrage, aux bases déjà installées. merge : une marque rejoint la catégorie de produit qui la contient, son nom devient un autre nom de recherche. update : nom, catégorie, autres noms et fiche descriptive d'un ingrédient. add : ingrédients nouveaux. categories : nouveaux noms de catégories. revision : à augmenter quand les classiques livrés changent, pour que les bases installées reprennent ceux qui n'ont jamais été modifiés. Sources des fiches : règlement (UE) 2019/787, cahiers des charges des AOC (BNIC, BNIA, IDAC, AOC Martinique), règlement américain sur l'étiquetage des spiritueux (27 CFR 5), Scotch Whisky Regulations 2009, normes mexicaines NOM-006 et NOM-070, référentiel officiel « Cocktails de référence » 2025.",
+  "revision": 1,
+  "categories": {
+    "cat.spirits.calvados": "Eaux-de-vie de pomme et de poire"
+  },
+  "merge": {
+    "ing.cointreau": "ing.q3539556",
+    "ing.grand-marnier": "ing.q3539556",
+    "ing.st-germain": "ing.liqueur-de-fleur-de-sureau",
+    "ing.campari": "ing.bitter-rouge-italien",
+    "ing.cappelletti": "ing.bitter-rouge-italien",
+    "ing.q618238": "ing.aperitif-amer-a-l-orange",
+    "ing.q790615": "ing.q778524",
+    "ing.q2841250": "ing.q778524",
+    "ing.q2841253": "ing.q778524",
+    "ing.q719468": "ing.q778524",
+    "ing.q1758979": "ing.q778524",
+    "ing.q3415861": "ing.q778524",
+    "ing.q1425215": "ing.q3242283",
+    "ing.china-china": "ing.q1756360",
+    "ing.frangelico": "ing.liqueur-de-noisette",
+    "ing.q661871": "ing.q1883967",
+    "ing.q742408": "ing.q1883967",
+    "ing.q1493247": "ing.q765604",
+    "ing.q612150": "ing.q765604",
+    "ing.pimm-s-no-1": "ing.fruit-cup",
+    "ing.q1350656": "ing.q543127"
+  },
+  "update": {
+    "ing.bitter-rouge-italien": {
+      "name": "Bitter",
+      "aliases": ["Bitter rouge italien", "Bitter italien"],
+      "description": "Apéritif amer italien, rouge, aux écorces d'orange amère, racines et plantes, de 20 à 28 % vol. C'est le « bitter » du Negroni, de l'Americano et du Spritz dans le référentiel officiel. Marques : Campari, Martini Bitter, Contratto, Cappelletti (à base de vin)."
+    },
+    "ing.aperitif-amer-a-l-orange": {
+      "description": "Bitter plus doux et moins alcoolisé, de 11 à 15 % vol., dominé par l'orange douce et la rhubarbe. Marques : Aperol, Select."
+    },
+    "ing.q3539556": {
+      "description": "Liqueur d'écorces d'oranges douces et amères, incolore, de 30 à 40 % vol. C'est une catégorie, pas une marque : Cointreau (40 %), Combier, Giffard, et Grand Marnier, liqueur d'orange à base de cognac. Le curaçao, plus ancien et souvent coloré, en est la famille voisine."
+    },
+    "ing.liqueur-de-fleur-de-sureau": {
+      "aliases": ["Liqueur de sureau"],
+      "description": "Liqueur de fleurs de sureau, florale et sucrée, autour de 20 % vol. Marques : St-Germain, Giffard, Drillaud, Bols."
+    },
+    "ing.q778524": {
+      "description": "Liqueur amère italienne aux plantes, racines et écorces, de 16 à 40 % vol., servie surtout en digestif. Marques : Averna, Montenegro, Nonino, Ramazzotti, Lucano, Braulio, Zucca (à la rhubarbe)."
+    },
+    "ing.q928026": {
+      "name": "Amaro à l'artichaut",
+      "description": "Amaro aux feuilles d'artichaut et aux plantes, autour de 16,5 % vol. Marque : Cynar."
+    },
+    "ing.q402446": {
+      "name": "Fernet",
+      "description": "Amer italien très aromatique (myrrhe, safran, menthe, gentiane), autour de 39 % vol. Marque de référence : Fernet-Branca."
+    },
+    "ing.branca-menta": {
+      "name": "Fernet à la menthe",
+      "description": "Fernet adouci à la menthe poivrée. Marque : Branca Menta."
+    },
+    "ing.q765604": {
+      "name": "Amer aux plantes",
+      "aliases": ["Kräuterbitter", "Bitter aux herbes"],
+      "description": "Amer digestif d'Europe centrale et du Nord, aux herbes et racines, de 35 à 45 % vol. Marques : Unicum, Underberg, Gammel Dansk."
+    },
+    "ing.q1756360": {
+      "name": "Amer",
+      "aliases": ["Amer bière", "Amer français"],
+      "description": "Amer français aux écorces d'orange, à la gentiane et au quinquina, servi surtout avec la bière. Marques : Picon, China-China (liqueur d'écorces d'orange)."
+    },
+    "ing.q3242283": {
+      "name": "Gentiane",
+      "aliases": ["Liqueur de gentiane", "Apéritif à la gentiane"],
+      "description": "Apéritif ou liqueur à la racine de gentiane jaune, amer et terreux, de 15 à 25 % vol. Le référentiel officiel l'emploie dans la variante blanche du Negroni. Marques : Suze, Salers, Avèze."
+    },
+    "ing.liqueur-de-noisette": {
+      "description": "Liqueur de noisettes, souvent vanillée. Marques : Frangelico, Giffard."
+    },
+    "ing.q1883967": {
+      "description": "Liqueur de plantes aromatiques, catégorie large. Exemples : chartreuse, bénédictine, génépi, Jägermeister, Becherovka, Strega, Izarra."
+    },
+    "ing.fruit-cup": {
+      "description": "Apéritif anglais à base de gin, d'épices et de fruits, servi allongé de limonade. Marque de référence : Pimm's No.1."
+    },
+    "ing.amarula": {
+      "name": "Crème de marula",
+      "description": "Liqueur crémeuse au fruit de marula d'Afrique australe, 17 % vol. Marque : Amarula."
+    },
+    "ing.pisang-ambon": {
+      "name": "Liqueur de banane verte",
+      "description": "Liqueur verte à la banane et aux fruits exotiques, 17 à 21 % vol. Marque : Pisang Ambon."
+    },
+    "ing.crodino": {
+      "name": "Apéritif amer sans alcool",
+      "description": "Bitter sans alcool, servi comme un apéritif rouge. Marques : Crodino, Sanbittèr."
+    },
+    "ing.mandarine-napoleon": {
+      "name": "Liqueur de mandarine",
+      "description": "Liqueur de mandarine, parfois à base de cognac, autour de 38 % vol. Marque : Mandarine Napoléon."
+    },
+    "ing.q1644339": {
+      "name": "Vin aromatisé blanc",
+      "aliases": ["Lillet blanc", "Kina blanc"],
+      "description": "Apéritif à base de vin blanc et de liqueurs de fruits, légèrement amer, autour de 17 % vol. Marques : Lillet blanc, Cocchi Americano (plus amer)."
+    },
+    "ing.lillet-rose": {
+      "name": "Vin aromatisé rosé",
+      "aliases": ["Lillet rosé"],
+      "description": "Apéritif à base de vin rosé et de liqueurs de fruits. Marque : Lillet rosé."
+    },
+    "ing.lillet-rouge": {
+      "name": "Vin aromatisé rouge",
+      "aliases": ["Lillet rouge"],
+      "description": "Apéritif à base de vin rouge et de liqueurs de fruits. Marque : Lillet rouge."
+    },
+    "ing.q542594": {
+      "name": "Bitters aromatiques",
+      "aliases": ["Aromatic bitters", "Angostura bitters", "Angostura"],
+      "description": "Bitters concentrés aux épices, à la gentiane et aux écorces, dosés en traits. Les « aromatic bitters » du référentiel officiel. Marques : Angostura (44,7 % vol.), Dr. Adam Elmegirab, The Bitter Truth."
+    },
+    "ing.q654895": {
+      "name": "Bitters à l'orange",
+      "aliases": ["Orange bitters", "Bitters orange"],
+      "description": "Bitters aux écorces d'orange amère, dosés en traits. Marques : Regans', Angostura Orange, The Bitter Truth, Fee Brothers."
+    },
+    "ing.q1892360": {
+      "aliases": ["Maraschino", "Liqueur de marasquin"],
+      "description": "Liqueur de cerises marasques distillées avec leurs noyaux, sèche et florale, de 25 à 32 % vol. Le « maraschino » des recettes. Marques : Luxardo, Maraska, Lazzaroni."
+    },
+    "ing.falernum": {
+      "aliases": ["Velvet Falernum"],
+      "description": "Liqueur ou sirop de la Barbade au citron vert, gingembre, clou de girofle et amande. Le référentiel officiel l'emploie dans le Rum Swizzle. Marque de référence : John D. Taylor's Velvet Falernum (11 % vol.)."
+    },
+    "ing.sauce-pimentee": {
+      "drop_aliases": ["Tabasco"],
+      "description": "Sauce de piments, de vinaigre et de sel, catégorie générale."
+    },
+    "ing.sauce-worcestershire": {
+      "aliases": ["Sauce anglaise"],
+      "description": "Sauce anglaise au vinaigre, à la mélasse, aux anchois et au tamarin. Marque historique : Lea & Perrins."
+    },
+    "ing.q865448": {
+      "aliases": ["Nectar de cranberry", "Jus de cranberry"]
+    },
+    "ing.creme-de-coco": {
+      "aliases": ["Crème de noix de coco"]
+    },
+    "ing.sucre-blanc": {
+      "aliases": ["Sucre en poudre", "Sucre poudre", "Sucre semoule"]
+    },
+    "ing.sucre-roux": {
+      "aliases": ["Sucre brun"]
+    },
+    "ing.q26877423": {
+      "aliases": ["Vermouth dry"],
+      "description": "Vermouth blanc sec, d'au moins 75 % de vin, aromatisé à l'armoise. Marques : Noilly Prat, Dolin, Martini Extra Dry, Cinzano Extra Dry."
+    },
+    "ing.vermouth-rouge": {
+      "description": "Vermouth rouge doux, d'au moins 75 % de vin, aromatisé à l'armoise et sucré, de 14,5 à 22 % vol. comme tous les vermouths. Marques : Martini Rosso, Cinzano Rosso, Carpano Antica Formula, Cocchi Vermouth di Torino."
+    },
+    "ing.q26869771": {
+      "aliases": ["Black rum", "Rhum noir"],
+      "description": "Rhum foncé de mélasse, coloré au caramel ou longuement vieilli, aux notes de mélasse et d'épices. Le « black rum » du Dark and Stormy. Marques : Gosling's Black Seal, Myers's, Kraken."
+    },
+    "ing.sirop-de-vanille": {
+      "category": "cat.sweeteners.syrups",
+      "description": "Sirop de vanille du commerce. Marques : Monin, Giffard, 1883 Maison Routin. Une version maison existe dans les préparations."
+    },
+    "ing.q284": {
+      "description": "Eau-de-vie de vin AOC des Charentes, distillée deux fois en alambic charentais et vieillie au moins 2 ans en fût de chêne, 40 % vol. au minimum. Comptes d'âge du plus jeune assemblage : VS ou *** 2 ans, VSOP ou Réserve 4 ans, XO ou Hors d'âge 10 ans (depuis 2018), XXO 14 ans. Crus : Grande Champagne, Petite Champagne, Borderies, Fins Bois, Bons Bois, Bois ordinaires ; la Fine Champagne assemble Grande et Petite Champagne avec au moins 50 % de Grande Champagne. Cépage principal : ugni blanc. Maisons : Hennessy, Martell, Rémy Martin, Courvoisier, Pierre Ferrand, Frapin."
+    },
+    "ing.q503252": {
+      "description": "Eau-de-vie de vin AOC de Gascogne, distillée le plus souvent une fois en alambic armagnacais à colonne, parfois deux fois en alambic à repasse. Trois zones : Bas-Armagnac, Armagnac-Ténarèze, Haut-Armagnac. Mentions d'âge : VS ou *** pour les plus jeunes, VSOP 4 ans au moins, Napoléon 6 ans, XO et Hors d'âge 10 ans (depuis 2018). Le millésime, fréquent, donne l'année de récolte. La Blanche Armagnac, non vieillie, a sa propre AOC depuis 2014. Maisons : Château de Laubade, Darroze, Delord, Janneau, Castarède, Tariquet."
+    },
+    "ing.q3268": {
+      "aliases": ["Eau-de-vie de cidre"],
+      "description": "Eau-de-vie de cidre de pomme, avec une part de poire, de Normandie, vieillie au moins 2 ans en fût de chêne. Trois AOC : Calvados, Calvados Pays d'Auge (double distillation en alambic à repasse) et Calvados Domfrontais (au moins 30 % de poires, distillation en colonne). Mentions d'âge : Fine, VS ou *** 2 ans, Vieux ou Réserve 3 ans, VO, Vieille Réserve ou VSOP 4 ans, XO, Hors d'âge ou Très vieille réserve 6 ans. Maisons : Christian Drouin, Père Magloire, Boulard, Roger Groult, Pierre Huet, Lecompte."
+    },
+    "ing.eau-de-vie-de-pomme": {
+      "description": "Eau-de-vie de cidre ou de pommes, terme général. Le calvados en est l'appellation normande, l'applejack la version américaine."
+    },
+    "ing.q543127": {
+      "aliases": ["Whisky de maïs", "Corn whiskey", "Bourbon whiskey"],
+      "description": "Whiskey américain de maïs : au moins 51 % de maïs, distillé à 80 % vol. au plus, mis en fût à 62,5 % vol. au plus, vieilli en fûts de chêne neufs brûlés, embouteillé à 40 % vol. au moins, sans arôme ni colorant. Straight bourbon : 2 ans au moins. Bottled in bond : 4 ans, une distillerie, une saison, 50 % vol. Produit dans tous les États-Unis, le Kentucky en tête. Le corn whiskey (au moins 80 % de maïs, fût usagé ou non brûlé) en est la forme la plus proche. Maisons : Buffalo Trace, Maker's Mark, Woodford Reserve, Wild Turkey, Four Roses, Jim Beam, Bulleit."
+    },
+    "ing.q2535077": {
+      "description": "Whiskey de seigle : au moins 51 % de seigle, mêmes règles que le bourbon (fûts de chêne neufs brûlés, distillation à 80 % vol. au plus). Straight rye : 2 ans au moins. Marques : Rittenhouse, Sazerac Rye, Old Overholt, Bulleit Rye, WhistlePig."
+    },
+    "ing.q1088701": {
+      "description": "Whiskey du Tennessee qui suit la définition du bourbon et passe par une filtration sur charbon d'érable avant la mise en fût (Lincoln County Process). Marques : Jack Daniel's, George Dickel."
+    },
+    "ing.q382947": {
+      "description": "Scotch whisky : distillé et vieilli en Écosse, au moins 3 ans en fût de chêne de 700 litres au plus, 40 % vol. au minimum. Cinq catégories : single malt, single grain, blended malt, blended grain, blended scotch. Régions : Highlands, Speyside, Lowlands, Islay, Campbeltown. L'âge affiché est celui du plus jeune whisky de l'assemblage."
+    },
+    "ing.q902887": {
+      "description": "Single malt de l'île d'Islay, souvent très tourbé (notes de fumée, d'iode, d'algue). Distilleries : Laphroaig, Ardbeg, Lagavulin, Caol Ila, Bowmore, Bruichladdich (non tourbé)."
+    },
+    "ing.q909747": {
+      "description": "Irish whiskey : distillé et vieilli en Irlande, au moins 3 ans en fût de bois. Styles : single pot still (orge maltée et non maltée), single malt, single grain, blended. Marques : Jameson, Redbreast, Bushmills, Powers, Teeling."
+    },
+    "ing.q122195": {
+      "description": "Eau-de-vie d'agave bleu (Agave tequilana Weber) d'appellation d'origine mexicaine : Jalisco et des communes du Guanajuato, du Michoacán, du Nayarit et du Tamaulipas. Tequila 100 % agave, ou tequila tout court (mixto) avec au moins 51 % d'agave. Classes : blanco ou plata (repos de 2 mois au plus), joven ou oro, reposado (2 mois au moins en chêne), añejo (1 an au moins en fût de 600 litres au plus), extra añejo (3 ans au moins). Marques : Patrón, Don Julio, Herradura, El Tesoro, Fortaleza, Olmeca Altos."
+    },
+    "ing.q726413": {
+      "description": "Eau-de-vie d'agave d'appellation d'origine mexicaine, Oaxaca en tête, issue d'une quarantaine d'espèces d'agave, l'espadín surtout. Les cœurs d'agave cuits en four de terre lui donnent son goût fumé. Catégories : mezcal, mezcal artesanal, mezcal ancestral. Classes : joven ou blanco, madurado en vidrio, reposado (2 à 12 mois en bois), añejo (12 mois au moins). Marques : Del Maguey, Montelobos, Ilegal, Los Siete Misterios."
+    },
+    "ing.q959362": {
+      "description": "Spiritueux aromatisé aux baies de genièvre, 37,5 % vol. au minimum. Le gin distillé est redistillé avec ses aromates. Le London gin, ou London dry, est un gin distillé sans arôme ni colorant ajouté après distillation, avec 0,1 g de sucre par litre au plus, et peut être produit partout. L'Old Tom est plus doux. Marques : Beefeater, Tanqueray, Gordon's, Bombay Sapphire, Plymouth, Citadelle."
+    },
+    "ing.gin-london-dry": {
+      "description": "Gin distillé sans arôme ni colorant ajouté après la distillation, 0,1 g de sucre par litre au plus. Style de référence des cocktails classiques. Marques : Beefeater, Tanqueray, Gordon's."
+    },
+    "ing.q7085234": {
+      "description": "Gin légèrement sucré des XVIIIe et XIXe siècles, celui du Martinez et du Tom Collins d'origine. Marques : Hayman's, Ransom."
+    },
+    "ing.q374": {
+      "description": "Spiritueux d'origine agricole (céréales, pommes de terre ou autres), rectifié ou filtré pour atténuer le goût des matières premières, 37,5 % vol. au minimum. Marques : Absolut, Belvedere, Grey Goose, Ketel One, Smirnoff, Żubrówka."
+    },
+    "ing.q83376": {
+      "description": "Eau-de-vie de canne à sucre, de mélasse ou de pur jus (rhum agricole), 37,5 % vol. au minimum et 20 g de sucre par litre au plus selon la règle européenne. Grands styles : cubain (léger, colonne), jamaïcain (alambic, riche en esters), demerara, agricole des Antilles françaises. Les mentions d'âge dépendent des appellations."
+    },
+    "ing.q3429796": {
+      "description": "Rhum de pur jus de canne fermenté, distillé en colonne créole, surtout aux Antilles françaises. AOC Martinique depuis 1996 : rhum blanc (au moins 6 semaines de repos), élevé sous bois (au moins 12 mois en fût), vieux (au moins 3 ans en fût de chêne de 650 litres au plus) avec les mentions VO 3 ans, VSOP 4 ans, XO, Hors d'âge ou Très vieux 6 ans. Maisons : Clément, Trois Rivières, Saint James, Depaz, J.M, Neisson, HSE, La Favorite, Damoiseau, Longueteau."
+    },
+    "ing.rhum-de-la-jamaique": {
+      "description": "Rhum de mélasse, souvent distillé en alambic après une longue fermentation, très riche en esters (fruits mûrs, notes « funky »). Marques : Appleton, Hampden, Worthy Park, Smith & Cross, Wray & Nephew (overproof)."
+    },
+    "ing.q744729": {
+      "description": "Eau-de-vie de jus de canne frais du Brésil, de 38 à 48 % vol., blanche ou vieillie en bois brésiliens ou en chêne. Marques : Leblon, Avuá, Abelha, Velho Barreiro."
+    },
+    "ing.q388502": {
+      "description": "Eau-de-vie de raisin du Pérou et du Chili. Au Pérou, distillée une seule fois en alambic, sans eau ajoutée ni passage en bois : pisco puro (un cépage), acholado (assemblage), mosto verde (moût non fini de fermenter). Le pisco chilien peut être réduit et vieilli. Marques : Barsol, Macchu Pisco, Capel, Control C."
+    }
+  },
+  "add": [
+    {
+      "name": "Cognac VS",
+      "category": "cat.spirits.cognac",
+      "aliases": ["Cognac ***", "Cognac trois étoiles"],
+      "default_abv": 40,
+      "description": "Cognac dont la plus jeune eau-de-vie a au moins 2 ans de fût. Le cognac des cocktails classiques."
+    },
+    {
+      "name": "Cognac VSOP",
+      "category": "cat.spirits.cognac",
+      "aliases": ["Cognac Réserve"],
+      "default_abv": 40,
+      "description": "Cognac dont la plus jeune eau-de-vie a au moins 4 ans de fût."
+    },
+    {
+      "name": "Cognac XO",
+      "category": "cat.spirits.cognac",
+      "aliases": ["Cognac Hors d'âge"],
+      "default_abv": 40,
+      "description": "Cognac dont la plus jeune eau-de-vie a au moins 10 ans de fût (6 ans avant 2018). Plutôt servi en dégustation."
+    },
+    {
+      "name": "Armagnac VSOP",
+      "category": "cat.spirits.armagnac",
+      "aliases": [],
+      "default_abv": 40,
+      "description": "Armagnac dont la plus jeune eau-de-vie a au moins 4 ans de fût."
+    },
+    {
+      "name": "Armagnac XO",
+      "category": "cat.spirits.armagnac",
+      "aliases": ["Armagnac Hors d'âge"],
+      "default_abv": 40,
+      "description": "Armagnac dont la plus jeune eau-de-vie a au moins 10 ans de fût depuis 2018."
+    },
+    {
+      "name": "Blanche Armagnac",
+      "category": "cat.spirits.armagnac",
+      "aliases": ["Armagnac blanc"],
+      "default_abv": null,
+      "description": "Eau-de-vie d'armagnac non vieillie, incolore, AOC depuis 2014."
+    },
+    {
+      "name": "Calvados VS",
+      "category": "cat.spirits.calvados",
+      "aliases": ["Calvados Fine", "Calvados ***"],
+      "default_abv": 40,
+      "description": "Calvados d'au moins 2 ans de fût."
+    },
+    {
+      "name": "Calvados VSOP",
+      "category": "cat.spirits.calvados",
+      "aliases": ["Calvados VO", "Calvados Vieille Réserve"],
+      "default_abv": 40,
+      "description": "Calvados d'au moins 4 ans de fût."
+    },
+    {
+      "name": "Calvados XO",
+      "category": "cat.spirits.calvados",
+      "aliases": ["Calvados Hors d'âge", "Calvados Très vieille réserve"],
+      "default_abv": 40,
+      "description": "Calvados d'au moins 6 ans de fût."
+    },
+    {
+      "name": "Calvados Pays d'Auge",
+      "category": "cat.spirits.calvados",
+      "aliases": [],
+      "default_abv": 40,
+      "description": "AOC du pays d'Auge : cidre de pommes du terroir, double distillation en alambic à repasse, au moins 2 ans de fût."
+    },
+    {
+      "name": "Rhum agricole blanc",
+      "category": "cat.spirits.rum.agricole",
+      "aliases": ["Rhum blanc agricole"],
+      "default_abv": 50,
+      "description": "Rhum de pur jus de canne non vieilli, reposé quelques semaines en cuve. En AOC Martinique, au moins 6 semaines de repos. Souvent à 50 ou 55 % vol."
+    },
+    {
+      "name": "Rhum agricole ambré",
+      "category": "cat.spirits.rum.agricole",
+      "aliases": ["Rhum agricole élevé sous bois", "Rhum ambré agricole"],
+      "default_abv": 40,
+      "description": "Rhum agricole élevé sous bois, au moins 12 mois en fût en AOC Martinique."
+    },
+    {
+      "name": "Rhum agricole vieux",
+      "category": "cat.spirits.rum.agricole",
+      "aliases": ["Rhum vieux agricole"],
+      "default_abv": 40,
+      "description": "Rhum agricole d'au moins 3 ans en fût de chêne. Mentions AOC Martinique : VO 3 ans, VSOP 4 ans, XO, Hors d'âge ou Très vieux 6 ans."
+    },
+    {
+      "name": "Ron cubain",
+      "category": "cat.spirits.rum.molasses",
+      "aliases": ["Rhum cubain", "Ron de Cuba"],
+      "default_abv": 40,
+      "description": "Ron léger de mélasse distillé en colonne, filtré et vieilli à Cuba. « 3 años » désigne un ron blanc de 3 ans. Le style du Daiquiri et du Mojito. Marques : Havana Club, Santiago de Cuba, Cubay."
+    },
+    {
+      "name": "Tequila blanco",
+      "category": "cat.spirits.tequila",
+      "aliases": ["Tequila plata", "Tequila silver", "Tequila blanche"],
+      "default_abv": 40,
+      "description": "Tequila non vieillie, ou reposée 2 mois au plus. Choisie 100 % agave dans le référentiel officiel."
+    },
+    {
+      "name": "Tequila reposado",
+      "category": "cat.spirits.tequila",
+      "aliases": [],
+      "default_abv": 40,
+      "description": "Tequila d'au moins 2 mois en fût de chêne."
+    },
+    {
+      "name": "Tequila añejo",
+      "category": "cat.spirits.tequila",
+      "aliases": ["Tequila anejo"],
+      "default_abv": 40,
+      "description": "Tequila d'au moins 1 an en fût de chêne de 600 litres au plus."
+    },
+    {
+      "name": "Tequila extra añejo",
+      "category": "cat.spirits.tequila",
+      "aliases": ["Tequila extra anejo"],
+      "default_abv": 40,
+      "description": "Tequila d'au moins 3 ans en fût de chêne."
+    },
+    {
+      "name": "Whiskey américain",
+      "category": "cat.spirits.whisky.american",
+      "aliases": ["American whiskey", "Whisky américain"],
+      "default_abv": 40,
+      "description": "Whiskey des États-Unis, terme général : bourbon, rye, Tennessee whiskey. Le référentiel officiel l'emploie dans le Manhattan."
+    },
+    {
+      "name": "Blended scotch whisky",
+      "category": "cat.spirits.whisky.scotch",
+      "aliases": ["Blend whisky", "Blended whisky", "Scotch blend"],
+      "default_abv": 40,
+      "description": "Assemblage de whiskies de malt et de grain de plusieurs distilleries écossaises, la plus grande part du scotch vendu. Marques : Johnnie Walker, Chivas Regal, Dewar's, Famous Grouse, Ballantine's."
+    },
+    {
+      "name": "Whisky tourbé",
+      "category": "cat.spirits.whisky.scotch",
+      "aliases": ["Peated whisky", "Whisky fumé"],
+      "default_abv": 43,
+      "description": "Whisky dont le malt a séché à la fumée de tourbe : notes fumées et médicinales, mesurées en ppm de phénols. Islay en est la région emblématique, mais les Highlands et les îles en produisent aussi. Distilleries : Laphroaig, Ardbeg, Lagavulin, Talisker."
+    },
+    {
+      "name": "Eau-de-vie brune",
+      "category": "cat.spirits.world",
+      "aliases": ["Spiritueux brun", "Eau-de-vie vieillie"],
+      "default_abv": 40,
+      "description": "Eau-de-vie vieillie en fût, terme du référentiel officiel : cognac, armagnac, calvados, whiskey, rhum vieux. Pour le Mint Julep, la recette d'origine préfère le cognac ou le whiskey américain."
+    },
+    {
+      "name": "Eau-de-vie",
+      "category": "cat.spirits.world",
+      "aliases": [],
+      "default_abv": 40,
+      "description": "Spiritueux au choix, terme du référentiel officiel pour le Fizz : gin, cognac, whiskey, rhum."
+    },
+    {
+      "name": "Spiritueux",
+      "category": "cat.spirits.world",
+      "aliases": ["Spiritueux de base"],
+      "default_abv": 40,
+      "description": "Spiritueux au choix, terme du référentiel officiel pour le Sour : whiskey, pisco, gin, rhum, cognac."
+    },
+    {
+      "name": "Liqueur de pêche",
+      "category": "cat.liqueurs.fruit",
+      "aliases": ["Peach liqueur"],
+      "default_abv": 18,
+      "description": "Liqueur de pêche, moins sucrée qu'une crème de pêche (au moins 100 g de sucre par litre contre 250 g pour une crème)."
+    },
+    {
+      "name": "Bitters à la noix de coco",
+      "category": "cat.bitters.aromatic",
+      "aliases": ["Coconut bitters", "Bitters coco"],
+      "default_abv": null,
+      "description": "Bitters à la noix de coco grillée, dosés en traits."
+    },
+    {
+      "name": "Tabasco",
+      "category": "cat.seasonings.condiments",
+      "aliases": ["Sauce Tabasco"],
+      "default_abv": 0,
+      "description": "Sauce pimentée de Louisiane : piments tabasco, vinaigre et sel, vieillie en fût. Le référentiel officiel la dose en gouttes dans le Bloody Mary."
+    },
+    {
+      "name": "Émulsifiant végétal",
+      "category": "cat.dairy.emulsifiers",
+      "aliases": ["Agent moussant végétal", "Vegan foamer", "Mousse végétale"],
+      "default_abv": 0,
+      "description": "Émulsifiant d'origine végétale (saponines de quillaja, protéines de pois ou de pomme de terre) qui remplace le blanc d'œuf pour la mousse d'un sour, dosé en gouttes ou en traits."
+    },
+    {
+      "name": "Nectar de pêche",
+      "category": "cat.juices.bottled",
+      "aliases": ["Peach nectar"],
+      "default_abv": 0,
+      "description": "Nectar de pêche, alternative à la purée dans le Bellini selon le référentiel officiel."
+    },
+    {
+      "name": "Sirop de plantes",
+      "category": "cat.sweeteners.syrups",
+      "aliases": ["Sirop aux plantes"],
+      "default_abv": 0,
+      "description": "Sirop du commerce aux plantes aromatiques."
+    },
+    {
+      "name": "Thé vert à la menthe",
+      "category": "cat.coffee_tea.tea",
+      "aliases": ["Thé à la menthe", "Thé vert menthe"],
+      "default_abv": 0,
+      "description": "Thé vert infusé avec de la menthe fraîche."
+    },
+    {
+      "name": "Infusion de menthe",
+      "category": "cat.coffee_tea.tea",
+      "aliases": ["Tisane de menthe", "Infusion menthe"],
+      "default_abv": 0,
+      "description": "Infusion de feuilles de menthe, sans thé."
+    }
+  ],
+  "preps": [
+    {
+      "name": "Sirop de menthe fraîche",
+      "category": "cat.preps.syrups",
+      "lines": [
+        { "ingredient": "Sucre blanc", "quantity": 500, "unit": "g" },
+        { "ingredient": "Eau plate", "quantity": 500, "unit": "ml" },
+        { "ingredient": "Menthe verte", "quantity": 30, "unit": "g" }
+      ],
+      "steps": [
+        "Chauffer l'eau et y dissoudre le sucre sans faire bouillir.",
+        "Hors du feu, ajouter la menthe fraîche et laisser infuser 20 minutes à couvert.",
+        "Filtrer, laisser refroidir, puis mettre en bouteille propre et fermée."
+      ],
+      "notes": "Une infusion à chaud courte garde le vert de la menthe ; plus longue, elle devient amère."
+    },
+    {
+      "name": "Sirop de vanille maison",
+      "category": "cat.preps.syrups",
+      "lines": [
+        { "ingredient": "Sucre blanc", "quantity": 500, "unit": "g" },
+        { "ingredient": "Eau plate", "quantity": 500, "unit": "ml" },
+        { "ingredient": "Vanille", "quantity": 2, "unit": "piece", "note": "gousses fendues et grattées" }
+      ],
+      "steps": [
+        "Fendre les gousses de vanille, en gratter les graines.",
+        "Chauffer l'eau avec les gousses et les graines, puis y dissoudre le sucre sans faire bouillir.",
+        "Laisser infuser une nuit à couvert, filtrer et mettre en bouteille propre et fermée."
+      ]
+    }
+  ]
+}

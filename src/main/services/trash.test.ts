@@ -159,7 +159,7 @@ describe('trash (D-043)', () => {
   })
 
   it('never lets an emptied classic come back at the next start', () => {
-    const negroni = classicId('iba.negroni')
+    const negroni = classicId('socle.negroni')
     recipes.delete(negroni)
     trash.empty()
 
