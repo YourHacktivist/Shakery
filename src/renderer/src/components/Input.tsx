@@ -93,9 +93,12 @@ export function fieldFrameClass({
   )
 }
 
-/** Inner input of a field frame: the frame draws the border and the focus ring. */
+/**
+ * Inner input of a field frame: the frame draws the border and the focus ring. A value longer than
+ * the field ends with an ellipsis while the field is not being edited.
+ */
 export const fieldInputClass =
-  'h-full min-w-0 flex-1 bg-transparent text-body text-fg outline-none placeholder:text-fg-muted disabled:cursor-not-allowed'
+  'h-full min-w-0 flex-1 text-ellipsis bg-transparent text-body text-fg outline-none placeholder:text-fg-muted disabled:cursor-not-allowed'
 
 /** A click on the frame padding, an icon or a unit focuses the input, as on a native field. */
 export function focusFieldInput(event: MouseEvent<HTMLElement>) {

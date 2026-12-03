@@ -789,6 +789,72 @@
       ],
       "note": "Sucre et acidité de l’aliment « Eau de vie de vin, type armagnac, cognac » de la table Ciqual 2020."
     },
+    "Armagnac VS": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1023 « Eau de vie de vin, type armagnac, cognac »",
+          "url": "https://ciqual.anses.fr/#/aliments/1023"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie de vin, type armagnac, cognac » de la table Ciqual 2020."
+    },
+    "Armagnac VSOP": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1023 « Eau de vie de vin, type armagnac, cognac »",
+          "url": "https://ciqual.anses.fr/#/aliments/1023"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie de vin, type armagnac, cognac » de la table Ciqual 2020."
+    },
+    "Armagnac XO": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1023 « Eau de vie de vin, type armagnac, cognac »",
+          "url": "https://ciqual.anses.fr/#/aliments/1023"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie de vin, type armagnac, cognac » de la table Ciqual 2020."
+    },
     "Arrack de Batavia": {
       "sugar": {
         "value": 0.0,
@@ -3441,6 +3507,28 @@
       ],
       "note": "Sucre et acidité de l’aliment « Oeuf, blanc (blanc d'oeuf), en poudre » de la table Ciqual 2020."
     },
+    "Blanche Armagnac": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1023 « Eau de vie de vin, type armagnac, cognac »",
+          "url": "https://ciqual.anses.fr/#/aliments/1023"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie de vin, type armagnac, cognac » de la table Ciqual 2020."
+    },
     "Blanquette de Limoux": {
       "sugar": {
         "value": 1.4,
@@ -3486,6 +3574,28 @@
         }
       ],
       "note": "Sucre de l’aliment « Vin blanc mousseux » de Ciqual 2020 ; acidité médiane de six champagnes mesurés par Alko et Vinmonopolet, exprimée en acide tartrique. Les autres effervescents de méthode traditionnelle sont comptés comme le champagne. Valeur estimée."
+    },
+    "Blended scotch whisky": {
+      "sugar": {
+        "value": 0.096,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1005 « Whisky »",
+          "url": "https://ciqual.anses.fr/#/aliments/1005"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Whisky » de la table Ciqual 2020."
     },
     "Boisson aux fruits": {
       "sugar": {
@@ -3864,6 +3974,94 @@
       "note": "Sucre de l’aliment « Café, poudre soluble » de la table Ciqual 2020, qui ne relève que des traces d’acides organiques, comptées 0."
     },
     "Calvados": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1024 « Eau de vie, type calvados »",
+          "url": "https://ciqual.anses.fr/#/aliments/1024"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie, type calvados » de la table Ciqual 2020."
+    },
+    "Calvados Pays d'Auge": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1024 « Eau de vie, type calvados »",
+          "url": "https://ciqual.anses.fr/#/aliments/1024"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie, type calvados » de la table Ciqual 2020."
+    },
+    "Calvados VS": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1024 « Eau de vie, type calvados »",
+          "url": "https://ciqual.anses.fr/#/aliments/1024"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie, type calvados » de la table Ciqual 2020."
+    },
+    "Calvados VSOP": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1024 « Eau de vie, type calvados »",
+          "url": "https://ciqual.anses.fr/#/aliments/1024"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie, type calvados » de la table Ciqual 2020."
+    },
+    "Calvados XO": {
       "sugar": {
         "value": 0.0,
         "unit": "g/100g"
@@ -4486,6 +4684,72 @@
       "note": "Sucre de l’aliment « Clou de girofle » de la table Ciqual 2020, qui ne relève que des traces d’acides organiques, comptées 0."
     },
     "Cognac": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1023 « Eau de vie de vin, type armagnac, cognac »",
+          "url": "https://ciqual.anses.fr/#/aliments/1023"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie de vin, type armagnac, cognac » de la table Ciqual 2020."
+    },
+    "Cognac VS": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1023 « Eau de vie de vin, type armagnac, cognac »",
+          "url": "https://ciqual.anses.fr/#/aliments/1023"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie de vin, type armagnac, cognac » de la table Ciqual 2020."
+    },
+    "Cognac VSOP": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1023 « Eau de vie de vin, type armagnac, cognac »",
+          "url": "https://ciqual.anses.fr/#/aliments/1023"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie de vin, type armagnac, cognac » de la table Ciqual 2020."
+    },
+    "Cognac XO": {
       "sugar": {
         "value": 0.0,
         "unit": "g/100g"
@@ -6067,6 +6331,50 @@
         }
       ],
       "note": "Sucre de l’aliment « Tonic ou bitter, sucré » de Ciqual 2020 ; acidité mesurée par Alko sur le Schweppes Indian Tonic, seule mesure publiée. Valeur estimée pour une autre marque."
+    },
+    "Eau-de-vie": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1001 « Eau de vie »",
+          "url": "https://ciqual.anses.fr/#/aliments/1001"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie » de la table Ciqual 2020."
+    },
+    "Eau-de-vie brune": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1001 « Eau de vie »",
+          "url": "https://ciqual.anses.fr/#/aliments/1001"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie » de la table Ciqual 2020, qui vaut pour une eau-de-vie sans sucre ajouté. La bouteille réelle peut s’en écarter, d’où une valeur estimée."
     },
     "Eau-de-vie d'abricot": {
       "sugar": {
@@ -7699,6 +8007,28 @@
         }
       ],
       "note": "Sucre de l’aliment « Thé infusé, non sucré » de la table Ciqual 2020, qui ne relève que des traces d’acides organiques, comptées 0."
+    },
+    "Infusion de menthe": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 18022 « Tisane infusée, non sucrée »",
+          "url": "https://ciqual.anses.fr/#/aliments/18022"
+        }
+      ],
+      "note": "Sucre de l’aliment « Tisane infusée, non sucrée » de la table Ciqual 2020, qui ne relève que des traces d’acides organiques, comptées 0."
     },
     "Infusion de rooibos": {
       "sugar": {
@@ -9994,6 +10324,36 @@
       ],
       "note": "Sucre mesuré par le laboratoire d’Alko sur Bols Watermelon. Aucune acidité publiée : celle du fruit macéré, faible devant le sucre, est comptée 0 comme pour la crème de cassis dans Ciqual 2020. La bouteille réelle peut s’en écarter, d’où une valeur estimée."
     },
+    "Liqueur de pêche": {
+      "sugar": {
+        "value": 278.5,
+        "unit": "g/L"
+      },
+      "acid": {
+        "value": 0,
+        "unit": "g/L",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "reference",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Alko, De Kuyper The Original Peachtree : 291 g/L de sucres",
+          "url": "https://www.alko.fi/en/products/922885"
+        },
+        {
+          "title": "Alko, Bols Peach : 266 g/L de sucres",
+          "url": "https://www.alko.fi/en/products/919656"
+        },
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1021 « Crème de cassis » : 0 g d’acides organiques",
+          "url": "https://ciqual.anses.fr/#/aliments/1021"
+        }
+      ],
+      "note": "Sucre médian de 2 bouteilles mesurées par Alko. Aucune acidité publiée : celle du fruit macéré, faible devant le sucre, est comptée 0 comme pour la crème de cassis dans Ciqual 2020. La bouteille réelle peut s’en écarter, d’où une valeur estimée."
+    },
     "Liqueur de piment": {
       "sugar": {
         "value": 232.0,
@@ -11183,6 +11543,24 @@
         }
       ],
       "note": "Sucre de l’aliment « Nectar de banane », acidité de l’aliment « Nectar de poire » de la table Ciqual 2020. L’acidité vient d’un aliment voisin, d’où une valeur estimée."
+    },
+    "Nectar de pêche": {
+      "sugar": {
+        "value": 11.9,
+        "unit": "g/100g"
+      },
+      "acid": null,
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 2371 « Nectar de pêche »",
+          "url": "https://ciqual.anses.fr/#/aliments/2371"
+        }
+      ],
+      "note": "Sucre de l’aliment « Nectar de pêche » de la table Ciqual 2020, qui ne donne pas ses acides organiques."
     },
     "Nectarine": {
       "sugar": {
@@ -13193,6 +13571,72 @@
       ],
       "note": "Sucre et acidité de l’aliment « Rhum » de la table Ciqual 2020."
     },
+    "Rhum agricole ambré": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1004 « Rhum »",
+          "url": "https://ciqual.anses.fr/#/aliments/1004"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Rhum » de la table Ciqual 2020."
+    },
+    "Rhum agricole blanc": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1004 « Rhum »",
+          "url": "https://ciqual.anses.fr/#/aliments/1004"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Rhum » de la table Ciqual 2020."
+    },
+    "Rhum agricole vieux": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1004 « Rhum »",
+          "url": "https://ciqual.anses.fr/#/aliments/1004"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Rhum » de la table Ciqual 2020."
+    },
     "Rhum ambré": {
       "sugar": {
         "value": 8.5,
@@ -13586,6 +14030,28 @@
         }
       ],
       "note": "Sucre médian de 7 bouteilles mesurées par Alko. Aucune acidité publiée : un spiritueux distillé ne contient pas d’acide non volatil, d’où 0 comme pour l’eau-de-vie dans Ciqual 2020. La bouteille réelle peut s’en écarter, d’où une valeur estimée."
+    },
+    "Ron cubain": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1004 « Rhum »",
+          "url": "https://ciqual.anses.fr/#/aliments/1004"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Rhum » de la table Ciqual 2020."
     },
     "Roquette": {
       "sugar": {
@@ -19334,6 +19800,28 @@
       ],
       "note": "Sucre mesuré par le laboratoire d’Alko sur Southern Comfort. Aucune acidité publiée : celle du fruit macéré, faible devant le sucre, est comptée 0 comme pour la crème de cassis dans Ciqual 2020."
     },
+    "Spiritueux": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1001 « Eau de vie »",
+          "url": "https://ciqual.anses.fr/#/aliments/1001"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie » de la table Ciqual 2020, qui vaut pour une eau-de-vie sans sucre ajouté. La bouteille réelle peut s’en écarter, d’où une valeur estimée."
+    },
     "St-Germain": {
       "sugar": {
         "value": 360.0,
@@ -19547,6 +20035,116 @@
         }
       ],
       "note": "Sucre et acidité de l’aliment « Eau de vie » de la table Ciqual 2020. L’aliment de la table est voisin de l’ingrédient, d’où une valeur estimée."
+    },
+    "Tequila añejo": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1001 « Eau de vie »",
+          "url": "https://ciqual.anses.fr/#/aliments/1001"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie » de la table Ciqual 2020. L’aliment de la table est voisin de l’ingrédient, d’où une valeur estimée."
+    },
+    "Tequila blanco": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1001 « Eau de vie »",
+          "url": "https://ciqual.anses.fr/#/aliments/1001"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie » de la table Ciqual 2020. L’aliment de la table est voisin de l’ingrédient, d’où une valeur estimée."
+    },
+    "Tequila extra añejo": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1001 « Eau de vie »",
+          "url": "https://ciqual.anses.fr/#/aliments/1001"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie » de la table Ciqual 2020. L’aliment de la table est voisin de l’ingrédient, d’où une valeur estimée."
+    },
+    "Tequila reposado": {
+      "sugar": {
+        "value": 0.0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1001 « Eau de vie »",
+          "url": "https://ciqual.anses.fr/#/aliments/1001"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Eau de vie » de la table Ciqual 2020. L’aliment de la table est voisin de l’ingrédient, d’où une valeur estimée."
+    },
+    "Thé vert à la menthe": {
+      "sugar": {
+        "value": 0,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.25,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "estimated",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 18155 « Thé vert, infusé, non sucré »",
+          "url": "https://ciqual.anses.fr/#/aliments/18155"
+        }
+      ],
+      "note": "Acidité de l’aliment « Thé vert, infusé, non sucré » de la table Ciqual 2020, qui ne relève que des traces de sucres, comptées 0."
     },
     "Thym": {
       "sugar": {
@@ -21290,6 +21888,28 @@
       ],
       "note": "Sucre médian des 31 produits de la catégorie « Flavoured vodka » mesurés par le laboratoire d’Alko. Aucune acidité publiée : un spiritueux distillé ne contient pas d’acide non volatil, d’où 0 comme pour l’eau-de-vie dans Ciqual 2020. Les vodkas aromatisées varient d’un parfum et d’une marque à l’autre. La bouteille réelle peut s’en écarter, d’où une valeur estimée."
     },
+    "Whiskey américain": {
+      "sugar": {
+        "value": 0.096,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1005 « Whisky »",
+          "url": "https://ciqual.anses.fr/#/aliments/1005"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Whisky » de la table Ciqual 2020."
+    },
     "Whiskey irlandais": {
       "sugar": {
         "value": 0.096,
@@ -21511,6 +22131,28 @@
       "note": "Sucre et acidité de l’aliment « Whisky » de la table Ciqual 2020."
     },
     "Whisky écossais": {
+      "sugar": {
+        "value": 0.096,
+        "unit": "g/100g"
+      },
+      "acid": {
+        "value": 0.0,
+        "unit": "g/100g",
+        "as": "organic_acids_total"
+      },
+      "density_g_per_ml": null,
+      "recipe": null,
+      "source": "ciqual",
+      "confidence": "sourced",
+      "refs": [
+        {
+          "title": "Table Ciqual 2020 (Anses), aliment 1005 « Whisky »",
+          "url": "https://ciqual.anses.fr/#/aliments/1005"
+        }
+      ],
+      "note": "Sucre et acidité de l’aliment « Whisky » de la table Ciqual 2020."
+    },
+    "Whisky tourbé": {
       "sugar": {
         "value": 0.096,
         "unit": "g/100g"

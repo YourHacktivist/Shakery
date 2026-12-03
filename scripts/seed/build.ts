@@ -202,7 +202,15 @@ async function main(): Promise<void> {
   }
 
   const { preps } = await readJson<{ preps: PrepEntry[] }>(path.join(SEED_DIR, 'preps.json'))
-  addCompositions(out, await readJson<CompositionTable>(path.join(SEED_DIR, 'compositions.json')), preps)
+  const corrections = await readJson<Corrections>(path.join(DATA_DIR, 'corrections.json'))
+  // An ingredient added by the corrections gets its sugar and acid once it exists, further down.
+  const table = await readJson<CompositionTable>(path.join(SEED_DIR, 'compositions.json'))
+  const added = new Set(corrections.add.map((item) => item.name))
+  const compositionsOf = (late: boolean): CompositionTable => ({
+    ...table,
+    values: Object.fromEntries(Object.entries(table.values).filter(([name]) => added.has(name) === late)),
+  })
+  addCompositions(out, compositionsOf(false), preps)
 
   addAllergens(out, await readJson<AllergenTable>(path.join(SEED_DIR, 'allergens.json')))
   for (const ingredient of out) {
@@ -211,8 +219,8 @@ async function main(): Promise<void> {
   }
 
   // Brands merged into their category, renamed products, sheets and new ingredients (D-062).
-  const corrections = await readJson<Corrections>(path.join(DATA_DIR, 'corrections.json'))
   const formerNames = applyIngredientCorrections(out, corrections)
+  addCompositions(out, compositionsOf(true), preps)
 
   // Checks of section 9: leaf categories, unique names per category, aliases that do not
   // collide with another ingredient's name, stable unique keys.

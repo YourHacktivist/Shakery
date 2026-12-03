@@ -1,17 +1,17 @@
-L'interface est réorganisée. La barre latérale range les écrans en trois groupes, Création, Bar et Outils, et Paramètres descend en bas. Chaque écran n'a plus qu'un seul bouton principal.
+Les 36 cocktails du référentiel officiel des cocktails classiques, édition 2025, sont livrés sous leur nom d'origine, avec les doses, le verre, la méthode et la garniture du document, sans marque.
 
-La page Fiches s'ouvre sur les créations, et les classiques ont leur propre onglet. Trois filtres restent visibles, les autres se trouvent sous « Plus de filtres ».
+La liste des fiches compte six onglets : Créations, Tous, Classiques (les 36 cocktails du référentiel), Préparations, Favoris et Réalisables. Les préparations ne se mélangent plus aux cocktails.
 
-La fiche d'un cocktail reprend la présentation du mode préparation. Les actions plus rares, suppression comprise, passent dans le menu « Plus ».
+Les marques ne sont plus des ingrédients quand une catégorie les contient : Cointreau et Grand Marnier deviennent Triple sec, St-Germain la liqueur de fleur de sureau. Le nom de la marque reste trouvable par la recherche.
 
-Mon bar s'appelle désormais Ingrédients, avec une case par ligne pour indiquer ce qui est au bar. Le Carnet s'appelle Notes, et la révision se lance depuis chaque collection.
+Le whisky de maïs rejoint le bourbon et le calvados les eaux-de-vie de pomme. Les cognac, armagnac et calvados ont leurs mentions d'âge (VS, VSOP, XO), et les principaux spiritueux une fiche produit fondée sur les règles de leur appellation.
 
-Les préparations maison se lisent en liste, avec les lots en cours en tête. Les paramètres ont un sommaire.
+Nouveaux ingrédients : bitters à la noix de coco, sirop de plantes, Tabasco, émulsifiant végétal, thé vert à la menthe et infusion de menthe. Deux préparations s'ajoutent : sirop de menthe fraîche et sirop de vanille maison.
 
-Les textes de l'interface ne tutoient plus et ne s'adressent plus à personne en particulier.
+La plupart des ingrédients livrés ont désormais leur sucre et leur acidité, tirés de sources publiées. L'équilibre d'une fiche est donc complet bien plus souvent.
 
-Les volumes servis s'affichent arrondis à 5 ml près.
+Une fiche ouverte depuis une collection reste dans Collections, et le lien de retour ramène à la collection.
 
-La fiche imprimée gagne un en-tête clair et indique la famille, la catégorie (short drink ou long drink), le moment et l'origine du cocktail.
+La recherche de la fenêtre « Nouvelle dégustation » fonctionne de nouveau.
 
-Les dessins de fond sont plus discrets et ne gênent plus la lecture. Le réglage « Effet de verre » disparaît, car le flou ne concerne plus que les fenêtres flottantes.
+Les cocktails livrés jamais modifiés sont remplacés par leur version corrigée. Une fiche modifiée, notée, en favori ou rangée dans une collection reste telle quelle.

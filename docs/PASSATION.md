@@ -30,6 +30,10 @@ Document de reprise du développement par une nouvelle instance. Il complète `C
 - Le nom du guide des classiques supplémentaires n'est écrit nulle part : `guideOf` le retrouve dans les données pour le retirer des noms.
 - Une fiche ouverte depuis une collection vit sous `/collections/:id/recipes/:recipeId` ; `useRecipePaths` (`features/recipes/paths.ts`) donne le retour et les adresses de la fiche selon l'endroit.
 - Combobox dans un `<dialog>` modal : la liste s'affiche dans le dialogue (`showModal` rend le reste de la page inerte).
+- Armagnac : 1 an de fût au moins (donc VS) et repos de 3 mois de la Blanche Armagnac lus dans le cahier des charges de l'AOC du 27 mars 2025 ; l'armagnac VS est ajouté. Les ingrédients ajoutés par `corrections.json` prennent leur sucre et leur acidité dans `compositions.json`, appliqué une seconde fois après les corrections (`build.ts`).
+- Un champ de saisie trop court pour sa valeur la termine par « … » hors édition (`fieldInputClass`), comme le titre du référentiel dans « Origine et crédit » à 1100 px.
+- Les tests e2e suivent D-062 : le Campari se cherche par son nom de marque et s'affiche « Bitter », les filtres se vérifient dans la vue « Tous ».
+- Publié en version 0.3.0 le 3 décembre, à la demande de l'utilisateur.
 
 ## Sucre et acidité des ingrédients (27 novembre 2026, D-061)
 

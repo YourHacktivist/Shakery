@@ -170,7 +170,7 @@
       "description": "Eau-de-vie de vin AOC des Charentes, distillée deux fois en alambic charentais et vieillie au moins 2 ans en fût de chêne, 40 % vol. au minimum. Comptes d'âge du plus jeune assemblage : VS ou *** 2 ans, VSOP ou Réserve 4 ans, XO ou Hors d'âge 10 ans (depuis 2018), XXO 14 ans. Crus : Grande Champagne, Petite Champagne, Borderies, Fins Bois, Bons Bois, Bois ordinaires ; la Fine Champagne assemble Grande et Petite Champagne avec au moins 50 % de Grande Champagne. Cépage principal : ugni blanc. Maisons : Hennessy, Martell, Rémy Martin, Courvoisier, Pierre Ferrand, Frapin."
     },
     "ing.q503252": {
-      "description": "Eau-de-vie de vin AOC de Gascogne, distillée le plus souvent une fois en alambic armagnacais à colonne, parfois deux fois en alambic à repasse. Trois zones : Bas-Armagnac, Armagnac-Ténarèze, Haut-Armagnac. Mentions d'âge : VS ou *** pour les plus jeunes, VSOP 4 ans au moins, Napoléon 6 ans, XO et Hors d'âge 10 ans (depuis 2018). Le millésime, fréquent, donne l'année de récolte. La Blanche Armagnac, non vieillie, a sa propre AOC depuis 2014. Maisons : Château de Laubade, Darroze, Delord, Janneau, Castarède, Tariquet."
+      "description": "Eau-de-vie de vin AOC de Gascogne, distillée le plus souvent une fois en alambic armagnacais à colonne, parfois deux fois en alambic à repasse. Trois zones : Bas-Armagnac, Armagnac-Ténarèze, Haut-Armagnac. Vieillie au moins 1 an en fût de chêne. Mentions d'âge de la plus jeune eau-de-vie : VS ou *** 1 an, VSOP 4 ans, Napoléon 6 ans, Hors d'âge 10 ans, XO 10 ans depuis avril 2018 (6 ans avant). Le millésime, fréquent, donne l'année de récolte. La Blanche Armagnac, incolore, repose au moins 3 mois en récipient inerte, sans passer par le fût. Maisons : Château de Laubade, Darroze, Delord, Janneau, Castarède, Tariquet."
     },
     "ing.q3268": {
       "aliases": ["Eau-de-vie de cidre"],
@@ -255,6 +255,13 @@
       "description": "Cognac dont la plus jeune eau-de-vie a au moins 10 ans de fût (6 ans avant 2018). Plutôt servi en dégustation."
     },
     {
+      "name": "Armagnac VS",
+      "category": "cat.spirits.armagnac",
+      "aliases": ["Armagnac ***", "Armagnac trois étoiles"],
+      "default_abv": 40,
+      "description": "Armagnac dont la plus jeune eau-de-vie a au moins 1 an de fût, la durée minimale de l'appellation."
+    },
+    {
       "name": "Armagnac VSOP",
       "category": "cat.spirits.armagnac",
       "aliases": [],
@@ -266,14 +273,14 @@
       "category": "cat.spirits.armagnac",
       "aliases": ["Armagnac Hors d'âge"],
       "default_abv": 40,
-      "description": "Armagnac dont la plus jeune eau-de-vie a au moins 10 ans de fût depuis 2018."
+      "description": "Armagnac dont la plus jeune eau-de-vie a au moins 10 ans de fût depuis avril 2018 (6 ans avant)."
     },
     {
       "name": "Blanche Armagnac",
       "category": "cat.spirits.armagnac",
       "aliases": ["Armagnac blanc"],
       "default_abv": null,
-      "description": "Eau-de-vie d'armagnac non vieillie, incolore, AOC depuis 2014."
+      "description": "Eau-de-vie d'armagnac non vieillie et incolore : elle repose au moins 3 mois en récipient inerte, sans passer par le fût."
     },
     {
       "name": "Calvados VS",

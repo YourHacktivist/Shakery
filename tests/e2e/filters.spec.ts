@@ -22,8 +22,8 @@ test('the filters of the recipes combine, and « without » never shows the alle
       location.hash = '#/recipes'
     })
     const group = page.getByRole('group', { name: 'Filtres des fiches' })
-    // The page opens on the creations (D-057): the classics have their own choice.
-    await group.getByRole('radio', { name: /^Classiques/ }).click()
+    // The page opens on the creations (D-057); « Tous » holds every cocktail of the base (D-062).
+    await group.getByRole('radio', { name: /^Tous/ }).click()
     await expect(group.getByRole('button', { name: /^Spiritueux de base/ })).toBeVisible()
 
     await choose(page, /^Spiritueux de base/, 'Gin et genièvre')

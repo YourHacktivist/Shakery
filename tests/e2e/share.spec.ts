@@ -24,7 +24,7 @@ test('the whole notebook exported then imported again, a recipe copied as Markdo
     await expect(page.getByText('Fiche copiée en Markdown.')).toBeVisible()
     const copied = await app.evaluate(({ clipboard }) => clipboard.readText())
     expect(copied).toMatch(/^# Negroni\n/)
-    expect(copied).toContain('Campari')
+    expect(copied).toMatch(/30\sml\sBitter\n/)
     await page.keyboard.press('Escape')
 
     // Full export: the save dialog of the main process answers with a temporary file.
