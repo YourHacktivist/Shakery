@@ -609,6 +609,13 @@ Format de chaque entrée : date, contexte, choix, alternatives écartées, valid
 - **Choix** : la fiche s'ouvre à l'adresse `/collections/:id/recipes/:recipeId` (et `/edit` pour l'éditeur). Collections reste l'entrée active du menu, le lien de retour porte le nom de la collection et y ramène, de même qu'une suppression. L'enregistrement ou l'annulation de l'éditeur revient à la fiche sous la collection. Ailleurs, rien ne change.
 - **Validation** : demande de l'utilisateur du 3 décembre 2026.
 
+### D-064 Audit de la CI : exception limitée à tar, outil de construction
+
+- **Date** : 2026-12-09
+- **Contexte** : `npm audit --audit-level=high` bloquait la CI sur tar. Toutes les versions 7 de tar sont touchées, la première version corrigée est la 8.0.2. electron-builder 26.18 et node-gyp 13.1, dans leur dernière version, exigent tar 7, et tar 8 retire les flux Node dont node-gyp se sert pour extraire les en-têtes de Node. Forcer tar 8 risquerait de casser la recompilation de better-sqlite3 lors des versions publiées. tar ne sert qu'à la construction, sur des archives officielles d'Electron et de Node, et n'est pas livré avec Shakery. cross-spawn, critique, a été corrigé par `npm audit fix`.
+- **Choix** : l'étape d'audit lance `scripts/ci/audit.ts`. Les dépendances livrées (`npm audit --omit=dev`) ne tolèrent aucune alerte élevée ou critique. Sur l'arbre complet, seuls les paquets de la liste `ACCEPTED` du script passent, pour une alerte élevée seulement, avec leur raison ; une alerte critique bloque toujours. La liste ne contient que tar. Le script signale une exception devenue inutile, à retirer dès qu'electron-builder et node-gyp acceptent tar 8.
+- **Validation** : choix de l'utilisateur du 9 décembre 2026.
+
 ## À valider plus tard
 
 | Sujet                  | Proposition                                                                           | Échéance        |

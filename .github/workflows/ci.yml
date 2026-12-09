@@ -45,8 +45,8 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Audit (high and critical)
-        run: npm audit --audit-level=high
+      - name: Audit (high and critical, D-064)
+        run: npx tsx scripts/ci/audit.ts
 
       - name: End-to-end tests
         if: runner.os == 'Windows'
