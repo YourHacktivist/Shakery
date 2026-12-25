@@ -616,6 +616,13 @@ Format de chaque entrée : date, contexte, choix, alternatives écartées, valid
 - **Choix** : l'étape d'audit lance `scripts/ci/audit.ts`. Les dépendances livrées (`npm audit --omit=dev`) ne tolèrent aucune alerte élevée ou critique. Sur l'arbre complet, seuls les paquets de la liste `ACCEPTED` du script passent, pour une alerte élevée seulement, avec leur raison ; une alerte critique bloque toujours. La liste ne contient que tar. Le script signale une exception devenue inutile, à retirer dès qu'electron-builder et node-gyp acceptent tar 8.
 - **Validation** : choix de l'utilisateur du 9 décembre 2026.
 
+### D-065 Fiches du référentiel : profils, étapes et variantes repris du document
+
+- **Date** : 2026-12-25
+- **Contexte** : l'utilisateur signale un Manhattan à un trait de bitters quand le référentiel en donne deux. Le trait unique est celui de la fiche IBA, affichée jusqu'à la version 0.2.4 ; la 0.3.0 montre déjà deux traits. La relecture des 36 fiches contre le PDF confirme toutes les doses, les verres, les méthodes et les garnitures, mais 30 profils gustatifs ne venaient pas du document, contrairement à ce qu'indiquait `socle.json`.
+- **Choix** : les 36 profils sont ceux du document. Étapes complétées ou ramenées au document pour onze cocktails (sucre dissous avant le dry shake du Sour, verre à moitié rempli de glace pour l'Old-Fashioned, agitateur ou paille du Dark and Stormy, du Planter's Punch, du Rum Swizzle et du Tequila Sunrise, gestes ajoutés à tort retirés ailleurs). Variantes et remarques du document ajoutées aux notes. `corrections.json` passe en révision 3 : un carnet installé reçoit les fiches corrigées, sauf celles modifiées, notées ou rangées par l'utilisateur.
+- **Validation** : demande de l'utilisateur du 25 décembre 2026.
+
 ## À valider plus tard
 
 | Sujet                  | Proposition                                                                           | Échéance        |

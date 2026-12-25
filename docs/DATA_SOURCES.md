@@ -52,7 +52,7 @@ Relevée le 27 novembre 2026 (D-061). `scripts/seed/compositions.json` donne pou
 ### Cocktails du référentiel officiel (D-062)
 
 - **Source** : « Cocktails de référence, référentiel officiel des cocktails classiques », édition 2025 (version finale de décembre 2024), document de l'Éducation nationale pour les formations du bar ([PDF diffusé par l’académie de Versailles](https://www.hotellerie-restauration.ac-versailles.fr/IMG/pdf/socle_des_cocktails_de_re_ference_-_version_finale_-_12-2024.pdf)). 36 cocktails, 18 short drinks et 18 long drinks.
-- **Saisie** : `scripts/seed/socle.json`, relu fiche par fiche : nom d'origine, doses en ml ou en traits, verre, glace, méthode, garniture, étapes. Les marques du document sont ramenées à la catégorie. `build.ts` les écrit en tête de `data/seed/recipes.json` (clé `socle.<slug>`) et retire la fiche IBA qu'ils remplacent.
+- **Saisie** : `scripts/seed/socle.json`, relu fiche par fiche : nom d'origine, doses en ml ou en traits, profil gustatif, verre, glace, méthode, garniture, étapes, variantes. Seconde relecture contre le PDF le 25 décembre 2026 (D-065). Les marques du document sont ramenées à la catégorie. `build.ts` les écrit en tête de `data/seed/recipes.json` (clé `socle.<slug>`) et retire la fiche IBA qu'ils remplacent.
 
 ### Fiches produit et catégories (D-062)
 

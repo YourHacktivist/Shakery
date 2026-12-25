@@ -552,7 +552,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Amer, frais et pétillant",
+    "profile": "Vineux, amer et désaltérant",
     "drink_length": "long",
     "serving_moment": "before_dinner",
     "lines": [
@@ -705,14 +705,14 @@
     "steps": [
       "Rafraîchir la flûte avec de la glace, puis la vider.",
       "Verser la purée de pêche, puis le champagne frais.",
-      "Mélanger délicatement."
+      "Mélanger."
     ],
     "notes": "Variantes : Rossini à la fraise, Fellini à la framboise, Mimosa au jus d'orange frais.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Fruité, doux et pétillant",
+    "profile": "Vineux, fruité et désaltérant",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -722,7 +722,7 @@
         "unit": "ml",
         "is_optional": false,
         "is_garnish": false,
-        "note": "ou nectar de pêche"
+        "note": "blanche, ou nectar"
       },
       {
         "ingredient": "ing.q134862",
@@ -750,12 +750,12 @@
       "Verser le jus de tomate, le jus de citron et la vodka, puis mélanger.",
       "Garnir d'une demi-tranche de citron et d'une branche de céleri (facultative), ajouter un agitateur."
     ],
-    "notes": "Variantes : Bull Shot au consommé de bœuf, Bloody Maria à la tequila, Red Snapper au gin, Virgin Mary sans vodka.",
+    "notes": "Variantes : Bull Shot au consommé de bœuf, Bloody Maria à la tequila, Red Snapper au gin, Virgin Mary sans vodka. L'assaisonnement s'ajuste au goût du client.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Épicé, salin et puissant",
+    "profile": "Savoureux, gourmand et acidulé",
     "drink_length": "long",
     "serving_moment": "before_dinner",
     "lines": [
@@ -823,7 +823,7 @@
       "Remplir le verre Rocks de glace pilée pour le rafraîchir, puis l'égoutter.",
       "Verser tous les ingrédients sauf la crème de mûre et mélanger.",
       "Compléter de glace pilée.",
-      "Verser la crème de mûre en filet, sans mélanger.",
+      "Verser la crème de mûre, sans mélanger.",
       "Garnir d'une demi-tranche de citron et de deux mûres, ajouter une paille courte."
     ],
     "notes": null,
@@ -941,7 +941,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Sec, aromatique et pétillant",
+    "profile": "Vineux, complexe et boisé",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -1103,14 +1103,14 @@
       "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
       "Verser le jus de citron vert et la ginger beer, puis mélanger.",
       "Verser le rhum brun en surface, sans mélanger.",
-      "Garnir d'un quartier de citron vert."
+      "Garnir d'un quartier de citron vert, ajouter un agitateur."
     ],
     "notes": null,
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Épicé, frais et puissant",
+    "profile": "Acidulé, boisé et épicé",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -1156,12 +1156,12 @@
       "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
       "Garnir d'une olive verte ou d'un zeste de citron exprimé."
     ],
-    "notes": "Variantes : Vodkatini avec de la vodka, Gibson garni d'un oignon grelot, Dirty Martini avec 15 ml de saumure d'olive à la place du vermouth.",
+    "notes": "Variantes : Vodkatini avec de la vodka, Tequini avec de la tequila, Gibson garni d'un oignon grelot, Dirty Martini avec 15 ml de saumure d'olive à la place du vermouth, Martinez avec du vermouth rouge, de la liqueur de marasquin, deux traits de bitters aromatiques et une cerise à l'eau-de-vie.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Sec, puissant et aromatique",
+    "profile": "Puissant, vineux et sec",
     "drink_length": "short",
     "serving_moment": "before_dinner",
     "lines": [
@@ -1195,7 +1195,7 @@
     "garnish": "Trois grains de café sur la mousse",
     "steps": [
       "Rafraîchir la coupe avec de la glace.",
-      "Frapper énergiquement les ingrédients au shaker avec de la glace.",
+      "Frapper les ingrédients au shaker avec de la glace.",
       "Vider la coupe, puis passer le cocktail dans la coupe rafraîchie.",
       "Déposer trois grains de café sur la mousse."
     ],
@@ -1204,7 +1204,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Gourmand, amer et puissant",
+    "profile": "Corsé, complexe et gourmand",
     "drink_length": "short",
     "serving_moment": "after_dinner",
     "lines": [
@@ -1259,12 +1259,12 @@
       "Compléter d'eau gazeuse fraîche et mélanger.",
       "Garnir d'une tranche de citron."
     ],
-    "notes": "Le Tom Collins suit la même recette, préparé directement dans le verre Highball sur glace.",
+    "notes": "Le Tom Collins suit la même recette, préparé directement dans le verre Highball sur glace. Toutes les eaux-de-vie conviennent. Servi sans glace à l'origine, il se sert aujourd'hui sur glace.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Acidulé, frais et pétillant",
+    "profile": "Frais, désaltérant et acidulé",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -1316,7 +1316,7 @@
       "Rafraîchir la flûte avec de la glace.",
       "Frapper tous les ingrédients sauf le champagne au shaker avec de la glace.",
       "Vider la flûte, puis passer le cocktail dans la flûte rafraîchie.",
-      "Compléter de champagne frais et mélanger délicatement.",
+      "Compléter de champagne frais et mélanger.",
       "Exprimer un zeste de citron au-dessus du verre."
     ],
     "notes": null,
@@ -1324,7 +1324,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Acidulé, sec et pétillant",
+    "profile": "Puissant, frais et acidulé",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -1383,7 +1383,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Herbacé, acidulé et frais",
+    "profile": "Frais, acidulé et végétal",
     "drink_length": "short",
     "serving_moment": "all_day",
     "lines": [
@@ -1441,7 +1441,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Épicé, frais et pétillant",
+    "profile": "Puissant, complexe et désaltérant",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -1492,7 +1492,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Fruité, puissant et amandé",
+    "profile": "Puissant, acidulé et gourmand",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -1554,12 +1554,12 @@
       "Vider le verre, puis passer le cocktail dans le verre rafraîchi.",
       "Garnir d'une cerise à l'eau-de-vie."
     ],
-    "notes": null,
+    "notes": "Variante Rob Roy : bitters aromatiques, 15 ml de vermouth rouge et 55 ml de scotch whisky, garni d'une cerise à l'eau-de-vie.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Puissant, boisé et épicé",
+    "profile": "Puissant, vineux et complexe",
     "drink_length": "short",
     "serving_moment": "before_dinner",
     "lines": [
@@ -1604,12 +1604,12 @@
       "Frapper les ingrédients au shaker avec de la glace.",
       "Vider la coupe, puis passer le cocktail dans la coupe givrée."
     ],
-    "notes": null,
+    "notes": "Variante Tommy's Margarita : sirop d'agave à la place du triple sec. Le givrage au sel se propose à la prise de commande.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Puissant, acidulé et salin",
+    "profile": "Puissant, acidulé et frais",
     "drink_length": "short",
     "serving_moment": "all_day",
     "lines": [
@@ -1659,7 +1659,7 @@
     "garnish": "Tête de menthe fraîche",
     "steps": [
       "Rafraîchir la timbale avec de la glace pilée, puis la vider.",
-      "Piler doucement la menthe avec le sucre dans la timbale.",
+      "Piler la menthe avec le sucre dans la timbale.",
       "Remplir de glace pilée et verser l'eau-de-vie.",
       "Mélanger, compléter de glace pilée, garnir d'une tête de menthe et ajouter une paille courte."
     ],
@@ -1668,7 +1668,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Puissant, mentholé et frais",
+    "profile": "Puissant, frais et parfumé",
     "drink_length": "short",
     "serving_moment": "all_day",
     "lines": [
@@ -1719,7 +1719,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Mentholé, acidulé et frais",
+    "profile": "Frais, acidulé et désaltérant",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -1780,12 +1780,12 @@
       "Verser les ingrédients et mélanger.",
       "Garnir d'une tranche de citron vert."
     ],
-    "notes": "Variantes : French Mule au cognac, Mexican Mule à la tequila.",
+    "notes": "Variantes : French Mule avec du cognac, Mexican Mule avec de la tequila, Gin-Gin Mule avec du gin et de la menthe fraîche, Chilcano de Pisco avec du pisco et de l'amargo chuncho à la place des bitters aromatiques. Deux traits de bitters aromatiques peuvent être proposés à la prise de commande.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Épicé, acidulé et frais",
+    "profile": "Frais, acidulé et épicé",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -1830,12 +1830,12 @@
       "Verser les ingrédients et mélanger.",
       "Garnir d'une demi-tranche d'orange."
     ],
-    "notes": "Variante White Negroni : 30 ml de vermouth blanc, 30 ml de gentiane et 30 ml de gin.",
+    "notes": "Variantes : Negroni Sbagliato avec du prosecco à la place du gin, Boulevardier avec du bourbon à la place du gin, Cardinale avec du vermouth sec à la place du vermouth rouge, White Negroni avec 30 ml de vermouth blanc, 30 ml de gentiane et 30 ml de gin.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Amer, puissant et aromatique",
+    "profile": "Puissant, vineux et amer",
     "drink_length": "short",
     "serving_moment": "before_dinner",
     "lines": [
@@ -1878,16 +1878,16 @@
     "steps": [
       "Rafraîchir le verre Rocks avec de la glace, puis le vider.",
       "Imbiber le morceau de sucre de bitters et le piler dans le verre.",
-      "Verser 20 ml d'eau-de-vie et mélanger pour dissoudre le sucre.",
-      "Remplir de glace, verser les 30 ml restants et mélanger.",
+      "Remplir le verre à moitié de glace, verser 20 ml d'eau-de-vie et mélanger.",
+      "Compléter de glace, verser les 30 ml restants et mélanger.",
       "Exprimer un zeste d'orange et garnir d'une cerise à l'eau-de-vie."
     ],
-    "notes": null,
+    "notes": "Toutes les eaux-de-vie vieillies conviennent. La recette d'origine privilégie le whiskey américain.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Puissant, boisé et aromatique",
+    "profile": "Puissant, boisé et complexe",
     "drink_length": "short",
     "serving_moment": "all_day",
     "lines": [
@@ -1932,12 +1932,12 @@
       "Verser les ingrédients et mélanger.",
       "Garnir d'une demi-tranche de pamplemousse."
     ],
-    "notes": null,
+    "notes": "Le jus de pamplemousse et l'eau gazeuse peuvent être remplacés par un soda au pamplemousse, comme dans la recette d'origine.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Acidulé, amer et pétillant",
+    "profile": "Fruité, acidulé et désaltérant",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -2008,12 +2008,12 @@
       "Verser le whisky tourbé en surface, sans mélanger.",
       "Garnir d'une lamelle de gingembre."
     ],
-    "notes": null,
+    "notes": "Le jus de gingembre peut être remplacé par trois tranches de gingembre frais pilées.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Fumé, acidulé et épicé",
+    "profile": "Tourbé, acidulé et épicé",
     "drink_length": "short",
     "serving_moment": "all_day",
     "lines": [
@@ -2075,12 +2075,12 @@
       "Égoutter le verre et le compléter de glace, puis passer le cocktail sur la glace.",
       "Garnir d'un quartier d'ananas et d'une cerise à l'eau-de-vie."
     ],
-    "notes": null,
+    "notes": "Variantes : Chichi avec de la vodka à la place du rhum, Blue Hawaiian avec 15 ml de curaçao bleu en plus, Apple Colada avec du jus de pomme trouble à la place du jus d'ananas.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Gourmand, fruité et onctueux",
+    "profile": "Exotique, fruité et gourmand",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -2124,14 +2124,14 @@
       "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
       "Verser tous les ingrédients sauf le rhum ambré et mélanger.",
       "Verser un trait de rhum agricole ambré en surface, sans mélanger.",
-      "Garnir d'un quartier d'ananas et d'une cerise à l'eau-de-vie."
+      "Garnir d'un quartier d'ananas et d'une cerise à l'eau-de-vie, ajouter un agitateur."
     ],
     "notes": null,
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Fruité, épicé et frais",
+    "profile": "Exotique, fruité et complexe",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -2194,12 +2194,12 @@
       "Garnir d'un demi-fruit de la passion.",
       "Accompagner de champagne servi dans un verre shot."
     ],
-    "notes": null,
+    "notes": "Le sirop de vanille peut être remplacé par une cuillère de bar de sucre vanillé.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Fruité, gourmand et acidulé",
+    "profile": "Acidulé, fruité et gourmand",
     "drink_length": "short",
     "serving_moment": "all_day",
     "lines": [
@@ -2251,14 +2251,14 @@
       "Remplir le verre Highball de glace pilée, l'égoutter et compléter de glace pilée.",
       "Verser les ingrédients.",
       "Mélanger au swizzle stick, ou à la cuillère de bar.",
-      "Garnir d'un zeste d'orange exprimé et d'une tête de menthe fraîche."
+      "Garnir d'un zeste d'orange exprimé et d'une tête de menthe fraîche, ajouter une paille."
     ],
     "notes": "Toutes les eaux-de-vie vieillies peuvent remplacer le rhum.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Épicé, fruité et frais",
+    "profile": "Puissant, acidulé et épicé",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -2325,7 +2325,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Fruité, doux et frais",
+    "profile": "Rond, fruité et gourmand",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [
@@ -2383,7 +2383,7 @@
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Puissant, acidulé et fruité",
+    "profile": "Puissant, acidulé et frais",
     "drink_length": "short",
     "serving_moment": "all_day",
     "lines": [
@@ -2425,18 +2425,18 @@
     "garnish": "Cerise à l'eau-de-vie",
     "steps": [
       "Remplir le verre Rocks de glace.",
-      "Verser les ingrédients dans la petite timbale du shaker.",
+      "Verser les ingrédients dans la petite timbale du shaker et mélanger quelques secondes à la cuillère de bar pour dissoudre le sucre.",
       "Égoutter le verre et le compléter de glace.",
       "Frapper une première fois sans glace (dry shake).",
       "Remplir la grande timbale de glace, frapper de nouveau, puis passer dans le verre rempli de glace.",
       "Garnir d'une cerise à l'eau-de-vie."
     ],
-    "notes": "Sans émulsifiant, il se sert dans un verre à martini.",
+    "notes": "Tous les spiritueux conviennent. Le reverse dry shake est aussi possible. Sans émulsifiant, il se sert dans un verre à martini.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Acidulé, onctueux et équilibré",
+    "profile": "Puissant, acidulé et frais",
     "drink_length": "short",
     "serving_moment": "all_day",
     "lines": [
@@ -2489,12 +2489,12 @@
       "Verser les ingrédients et mélanger.",
       "Garnir d'une décoration adaptée au bitter choisi."
     ],
-    "notes": null,
+    "notes": "Le prosecco est à privilégier. La marque du spiritueux choisi précède le mot Spritz dans le nom du cocktail.",
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Amer, frais et pétillant",
+    "profile": "Fruité, vineux et désaltérant",
     "drink_length": "long",
     "serving_moment": "before_dinner",
     "lines": [
@@ -2538,14 +2538,14 @@
       "Remplir le verre Highball de glace, l'égoutter et compléter de glace.",
       "Verser le jus d'orange et la tequila, puis mélanger.",
       "Verser un trait de grenadine, sans mélanger, pour qu'elle tombe au fond.",
-      "Garnir d'une demi-tranche d'orange et d'une cerise à l'eau-de-vie."
+      "Garnir d'une demi-tranche d'orange et d'une cerise à l'eau-de-vie, ajouter un agitateur."
     ],
     "notes": null,
     "credit": "Référentiel officiel des cocktails classiques, édition 2025",
     "yield_ml": null,
     "ingredient_key": null,
     "category": null,
-    "profile": "Fruité, doux et frais",
+    "profile": "Acidulé, fruité et gourmand",
     "drink_length": "long",
     "serving_moment": "all_day",
     "lines": [

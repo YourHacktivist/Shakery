@@ -1,17 +1,7 @@
-Les 36 cocktails du référentiel officiel des cocktails classiques, édition 2025, sont livrés sous leur nom d'origine, avec les doses, le verre, la méthode et la garniture du document, sans marque.
+Les 36 cocktails du référentiel officiel ont été relus une seconde fois contre le document. Les doses, les verres, les méthodes et les garnitures étaient justes. Les profils gustatifs de 30 fiches ne l'étaient pas : ils reprennent maintenant ceux du document.
 
-La liste des fiches compte six onglets : Créations, Tous, Classiques (les 36 cocktails du référentiel), Préparations, Favoris et Réalisables. Les préparations ne se mélangent plus aux cocktails.
+Les étapes de onze fiches suivent mieux la technique officielle. Le sucre du Sour se dissout avant le premier passage au shaker, et l'Old-Fashioned commence dans un verre à moitié rempli de glace.
 
-Les marques ne sont plus des ingrédients quand une catégorie les contient : Cointreau et Grand Marnier deviennent Triple sec, St-Germain la liqueur de fleur de sureau. Le nom de la marque reste trouvable par la recherche.
-
-Le whisky de maïs rejoint le bourbon et le calvados les eaux-de-vie de pomme. Les cognac, armagnac et calvados ont leurs mentions d'âge (VS, VSOP, XO), et les principaux spiritueux une fiche produit fondée sur les règles de leur appellation.
-
-Nouveaux ingrédients : bitters à la noix de coco, sirop de plantes, Tabasco, émulsifiant végétal, thé vert à la menthe et infusion de menthe. Deux préparations s'ajoutent : sirop de menthe fraîche et sirop de vanille maison.
-
-La plupart des ingrédients livrés ont désormais leur sucre et leur acidité, tirés de sources publiées. L'équilibre d'une fiche est donc complet bien plus souvent.
-
-Une fiche ouverte depuis une collection reste dans Collections, et le lien de retour ramène à la collection.
-
-La recherche de la fenêtre « Nouvelle dégustation » fonctionne de nouveau.
+Les variantes et les remarques du document figurent dans les notes des fiches : Rob Roy, Boulevardier, Cardinale, Tommy's Margarita, Gin-Gin Mule, Chichi et d'autres.
 
 Les cocktails livrés jamais modifiés sont remplacés par leur version corrigée. Une fiche modifiée, notée, en favori ou rangée dans une collection reste telle quelle.
